@@ -1,0 +1,4725 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": 1,
+ "generatedAt": "2026-12-25T19:52:41.732Z",
+ "latestFriday": "2026-12-25",
+ "watchlist": [
+  "Bonez MC",
+  "CANEY030",
+  "CESO",
+  "Koushino",
+  "LACAZETTE",
+  "RAF Camora",
+  "Stito"
+ ],
+ "fridays": [
+  {
+   "date": "2026-12-25",
+   "count": 145,
+   "releases": [
+    {
+     "id": 24,
+     "artist": "$NOT",
+     "title": "SHYNE 4EVER",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7n5eHiIENi4XgJ1hydFKyy",
+     "watchlist": false
+    },
+    {
+     "id": 368,
+     "artist": "1oftheothers",
+     "title": "ruin me",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6hMafTodSb1TezSe7J9S65",
+     "watchlist": false
+    },
+    {
+     "id": 348,
+     "artist": "2Spade, Ian Jeffrey Thomas",
+     "title": "Bring 2 Life",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5AuBFWW1QsYs9GaWNEB6GV",
+     "watchlist": false
+    },
+    {
+     "id": 412,
+     "artist": "51 June",
+     "title": "Word 2 Wayne",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2VLa0kjxf5Byq5jnZp2MIX",
+     "watchlist": false
+    },
+    {
+     "id": 403,
+     "artist": "AAMO, $CO",
+     "title": "KEYSER SÖZE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7oRnf1V1nyXORGEWNzWLvB",
+     "watchlist": false
+    },
+    {
+     "id": 54,
+     "artist": "Alok, Natiruts",
+     "title": "Tudo Vai Dar Certo",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0PubfG9M3wDW3ExKcxjk0T",
+     "watchlist": false
+    },
+    {
+     "id": 4,
+     "artist": "Anonym",
+     "title": "Abschiedsbrief",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3qbqazq7nbbDA4Sdq9apyu",
+     "watchlist": false
+    },
+    {
+     "id": 359,
+     "artist": "BEXY",
+     "title": "Slow Down Child",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2SjbMwViHkAOtI5GzR30b3",
+     "watchlist": false
+    },
+    {
+     "id": 378,
+     "artist": "BRANNY",
+     "title": "fairy tales",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5lS8us9RtxcMd2QgDcIT46",
+     "watchlist": false
+    },
+    {
+     "id": 333,
+     "artist": "Betterov",
+     "title": "Nadelstreifen",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/77ApPxxJ0syj4nGAx8fPQ9",
+     "watchlist": false
+    },
+    {
+     "id": 382,
+     "artist": "Bonez MC, RAF Camora",
+     "title": "TANNEN AUS PLASTIK 2",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6qGzp0hJAeggsvfG32U42m",
+     "watchlist": true
+    },
+    {
+     "id": 330,
+     "artist": "Bonez MC, RAF Camora, Maxwell",
+     "title": "CHAMPIONS",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3J707OjlNg9UR47MTAIO9o",
+     "watchlist": true
+    },
+    {
+     "id": 361,
+     "artist": "Bravo the Bagchaser",
+     "title": "Get Up Wit Me",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0Rc7tX4HBrojfSXjddlfLg",
+     "watchlist": false
+    },
+    {
+     "id": 2,
+     "artist": "CALO",
+     "title": "GOTTES PLAN",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6xOXXUwDUDKhy8pvfJzm50",
+     "watchlist": false
+    },
+    {
+     "id": 405,
+     "artist": "COBRO, Zoxea",
+     "title": "VÉRitÉ",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0QoCwQU6ai6qGTakhme1Sa",
+     "watchlist": false
+    },
+    {
+     "id": 29,
+     "artist": "Caleb Avery",
+     "title": "UP TO ME",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5eXddVzpiloER4OLUsNYKa",
+     "watchlist": false
+    },
+    {
+     "id": 395,
+     "artist": "Califone",
+     "title": "Deceleration Three",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3OJHWzGfJgOETBSvdom9Tw",
+     "watchlist": false
+    },
+    {
+     "id": 353,
+     "artist": "Carter Ace, G10, PABON",
+     "title": "momma raised a star*",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2AD7XuybhQJvmhSa0ex7R9",
+     "watchlist": false
+    },
+    {
+     "id": 383,
+     "artist": "Cave",
+     "title": "DEMO (unzensiert)",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0tGVH4upj7JzP4Ghuktzkf",
+     "watchlist": false
+    },
+    {
+     "id": 384,
+     "artist": "Cave, CANEY030, GANGSTA RALPH",
+     "title": "STRASSE - RMX",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/334Wre3YCk0tns8IjslWJt",
+     "watchlist": true
+    },
+    {
+     "id": 44,
+     "artist": "Charley Crockett",
+     "title": "Amarillo Slim",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6diryvMcIclTm2HopFg0QU",
+     "watchlist": false
+    },
+    {
+     "id": 410,
+     "artist": "Chris Patrick",
+     "title": "Don't Trust Em",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4rx0xcFRjSbg64lcA2YiZ5",
+     "watchlist": false
+    },
+    {
+     "id": 337,
+     "artist": "Clave Especial",
+     "title": "SIETE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0bo1esRcY72bU3d9QpEy5W",
+     "watchlist": false
+    },
+    {
+     "id": 56,
+     "artist": "Cumbiafrica, R3HAB",
+     "title": "Madre Vida (R3HAB Remix)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0Wqn6lhO7jxvqs2Ktrikbf",
+     "watchlist": false
+    },
+    {
+     "id": 357,
+     "artist": "CupidSZN",
+     "title": "EGO",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4F7AxAAlzCqmVxol495t9v",
+     "watchlist": false
+    },
+    {
+     "id": 416,
+     "artist": "DXVE",
+     "title": "SinTgoOOoo",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2mOwSaZSnP8SjfccP9knLV",
+     "watchlist": false
+    },
+    {
+     "id": 370,
+     "artist": "Double Gee2x",
+     "title": "Melissa",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2l6MNdIon2o2ClgxwnFYnE",
+     "watchlist": false
+    },
+    {
+     "id": 339,
+     "artist": "Drayton Farley, Charles Wesley Godwin",
+     "title": "Enough Rope",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1awuyNWHw9FL2p3Tr8l6mD",
+     "watchlist": false
+    },
+    {
+     "id": 9,
+     "artist": "Drocetti",
+     "title": "MAYBACH",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5jPnEMftNqA2Yugs20aXYM",
+     "watchlist": false
+    },
+    {
+     "id": 347,
+     "artist": "Dumebi",
+     "title": "Tuesday's Child",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2u1toEQKR2Fjotv1mrIDtj",
+     "watchlist": false
+    },
+    {
+     "id": 8,
+     "artist": "Echo 149",
+     "title": "Drogendealer Szene",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2uSOHJeAGY1Hdzneo201Mu",
+     "watchlist": false
+    },
+    {
+     "id": 396,
+     "artist": "Ed Gumbrecht",
+     "title": "Tall Tales",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4MPmcI4aVIYLV4cWLzBEJF",
+     "watchlist": false
+    },
+    {
+     "id": 342,
+     "artist": "Ed Prosek",
+     "title": "As Tall As I Can - Outro",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7FAd5PRD0KF32Vm61D08m0",
+     "watchlist": false
+    },
+    {
+     "id": 407,
+     "artist": "Ekloz",
+     "title": "Dix Milles Heures",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/45sT9Rk426Mm7ww2N7Mgrj",
+     "watchlist": false
+    },
+    {
+     "id": 37,
+     "artist": "F3miii",
+     "title": "MISS GORGEOUS",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ",
+     "watchlist": false
+    },
+    {
+     "id": 417,
+     "artist": "FEDX",
+     "title": "egal wer redet",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1SHDT3uCA5T3FkXBrFe2tt",
+     "watchlist": false
+    },
+    {
+     "id": 45,
+     "artist": "Fat Dog",
+     "title": "Get Ur Freak On - triple j Like A Version",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6oYP9qa5fL191iVfthezcO",
+     "watchlist": false
+    },
+    {
+     "id": 390,
+     "artist": "Frost Children, Kim Petras",
+     "title": "FC vs. KP",
+     "category": "pop",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt",
+     "watchlist": false
+    },
+    {
+     "id": 400,
+     "artist": "Gallows",
+     "title": "CHAOS & ROT",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs",
+     "watchlist": false
+    },
+    {
+     "id": 406,
+     "artist": "Gambino",
+     "title": "Coup D’avance",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2Jn2o6esOIiH2p9PsZX4Ib",
+     "watchlist": false
+    },
+    {
+     "id": 48,
+     "artist": "Gazo, Freeze corleone",
+     "title": "CODE NOIR",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2b3OF4HMvEiRPna1wIhEro",
+     "watchlist": false
+    },
+    {
+     "id": 334,
+     "artist": "Gola Gianni",
+     "title": "SOULJA",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0cWDqTDBwEC5MlOvGjQqMw",
+     "watchlist": false
+    },
+    {
+     "id": 377,
+     "artist": "Gomey",
+     "title": "Co-Pilot",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/66AKYwAC5b1lJVXajXJAsA",
+     "watchlist": false
+    },
+    {
+     "id": 38,
+     "artist": "Greg Shilling",
+     "title": "Meant 4 Me",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3VK3UpoLykzztrDjO46EHr",
+     "watchlist": false
+    },
+    {
+     "id": 351,
+     "artist": "Grupo Firme",
+     "title": "Sinceramente, No",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1g4ICICkzGjNh18oD99JyJ",
+     "watchlist": false
+    },
+    {
+     "id": 34,
+     "artist": "HOSHI",
+     "title": "TTEOKBOKKI",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf",
+     "watchlist": false
+    },
+    {
+     "id": 5,
+     "artist": "Haiyti",
+     "title": "Oubliette, Vol. 3",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0fXyD6sGYLWPgcD4O96npL",
+     "watchlist": false
+    },
+    {
+     "id": 375,
+     "artist": "Heembeezy",
+     "title": "If I Was A Yimp",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4aQSkGYgjtjkj6SH6uKQf6",
+     "watchlist": false
+    },
+    {
+     "id": 358,
+     "artist": "How Much Art",
+     "title": "How Much Art (II)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0",
+     "watchlist": false
+    },
+    {
+     "id": 16,
+     "artist": "Hurricane Wisdom",
+     "title": "NIL",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4tP24sHsA5SKwVUE0XO76A",
+     "watchlist": false
+    },
+    {
+     "id": 367,
+     "artist": "Hyunjin",
+     "title": "DANG",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE",
+     "watchlist": false
+    },
+    {
+     "id": 340,
+     "artist": "ICEFAN",
+     "title": "Obi",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0sYUoMKWmsFPc2LSX7awVN",
+     "watchlist": false
+    },
+    {
+     "id": 6,
+     "artist": "Ikkimel",
+     "title": "POPPSTAR IN CONCERT",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4tclaf6iT1RKadPJGyKIEL",
+     "watchlist": false
+    },
+    {
+     "id": 389,
+     "artist": "Ill-Lyricus",
+     "title": "Krippe Kreuz Krone",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0JkbHAdZRNOYOIurURM1Qg",
+     "watchlist": false
+    },
+    {
+     "id": 40,
+     "artist": "Iz Divyn",
+     "title": "Selfish",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/24EXF7O3OcJmVLJxclKpOO",
+     "watchlist": false
+    },
+    {
+     "id": 21,
+     "artist": "Jay Worthy, YG Hootie, LNDN DRGS",
+     "title": "SÉANCE",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5RlcAtzGs3ZkN5andG9dEx",
+     "watchlist": false
+    },
+    {
+     "id": 14,
+     "artist": "Jeystone, Red Flag Music, MoH",
+     "title": "TOXISCH MASKULIN",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3AAfO0pK2Pzml40cUHrV6Z",
+     "watchlist": false
+    },
+    {
+     "id": 354,
+     "artist": "July Talk",
+     "title": "Love's Not Dead",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1fgZz30NTAijULNQLicG1M",
+     "watchlist": false
+    },
+    {
+     "id": 52,
+     "artist": "Justin Quiles, Espacio Sonoro",
+     "title": "JUSTIN QUILES | Espacio Sonoro",
+     "category": "weitere",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5HFukIiqjMl0A8boKBxdQg",
+     "watchlist": false
+    },
+    {
+     "id": 349,
+     "artist": "KINGS",
+     "title": "GOD'S LIPS",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0BhnIaggV4gvItcNKCveOQ",
+     "watchlist": false
+    },
+    {
+     "id": 18,
+     "artist": "KXLLSWXTCH",
+     "title": "BREATHE",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4zmCP2UKZUycz7dGr6NdLq",
+     "watchlist": false
+    },
+    {
+     "id": 401,
+     "artist": "Kalash, Aknose, Kny factory",
+     "title": "DOSE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4NphE5YECpIXNRjEBGXF91",
+     "watchlist": false
+    },
+    {
+     "id": 12,
+     "artist": "Kidd Dyoz, bby Dyoz",
+     "title": "Für die Gang",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5I4mb3C2sQMxCBpDJGbofb",
+     "watchlist": false
+    },
+    {
+     "id": 355,
+     "artist": "Klanglos",
+     "title": "Prisoner",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0oXXfFh4AQR9d3XOkA3RhH",
+     "watchlist": false
+    },
+    {
+     "id": 13,
+     "artist": "Knackpunkt",
+     "title": "Einzelkämpfer",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6tZdSFTXaZGH9FHADtXKRV",
+     "watchlist": false
+    },
+    {
+     "id": 394,
+     "artist": "Kurupt, Hus KingPin",
+     "title": "Kingpins Theory",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/41bM8nTtg2yLT3j8uMup4k",
+     "watchlist": false
+    },
+    {
+     "id": 49,
+     "artist": "L'Allemand",
+     "title": "Le Deutch, Vol. 2",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/76KILovyP09fb9rVOzII2x",
+     "watchlist": false
+    },
+    {
+     "id": 53,
+     "artist": "Lacrim",
+     "title": "JNG",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4QPSG9YoEkiZ3sQEUW6yPI",
+     "watchlist": false
+    },
+    {
+     "id": 343,
+     "artist": "Ladrones, Prayers",
+     "title": "Perdido",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn",
+     "watchlist": false
+    },
+    {
+     "id": 385,
+     "artist": "Lenny Legend",
+     "title": "Das Ordnungsamt",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6UIsrZp7i5OuiKSGBYGb9y",
+     "watchlist": false
+    },
+    {
+     "id": 332,
+     "artist": "Leon Blane",
+     "title": "Wish You Were Here",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7bB0zj9vwUzkt1mKqI2ivW",
+     "watchlist": false
+    },
+    {
+     "id": 352,
+     "artist": "Lonesome Ace Stringband, John Showman, Chris Coole",
+     "title": "One Thing I Can Count On",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1pBUPqf7gzWVqUlf5hs7Y2",
+     "watchlist": false
+    },
+    {
+     "id": 335,
+     "artist": "Lord Of The Lost",
+     "title": "Meine Königin",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3CQWQVat5vkqLTFxSxOcJf",
+     "watchlist": false
+    },
+    {
+     "id": 1,
+     "artist": "Lucio101, Levin Liam",
+     "title": "Winter in Berlin",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4n2e6ZFlTUhXgriy88PrBT",
+     "watchlist": false
+    },
+    {
+     "id": 344,
+     "artist": "Luhh Dyl",
+     "title": "Young and Dumb",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1QjWM5F2I1s6RffYtCLIVT",
+     "watchlist": false
+    },
+    {
+     "id": 338,
+     "artist": "M-High",
+     "title": "On da Block",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5SiMLU420kYSrjLtziqycN",
+     "watchlist": false
+    },
+    {
+     "id": 331,
+     "artist": "MADE, AVDYLMUSIC",
+     "title": "Wo du bist",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3RRRTO5O5Qo7pE46E1CHnN",
+     "watchlist": false
+    },
+    {
+     "id": 409,
+     "artist": "MIKE",
+     "title": "the miserable",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/05YSfdgLvtwcdU9tXaK6ew",
+     "watchlist": false
+    },
+    {
+     "id": 51,
+     "artist": "Manntra",
+     "title": "Wild Hunt",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5JtIfwfSFOGV7trFPThZrW",
+     "watchlist": false
+    },
+    {
+     "id": 55,
+     "artist": "Marchi, MC GP, Brenninho VJ, DJ GR",
+     "title": "Pra Chamar a Atenção",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4FAVa1zv4ztMo1wsmC7Cnf",
+     "watchlist": false
+    },
+    {
+     "id": 391,
+     "artist": "Mathea",
+     "title": "Postergirl",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0crB7Hl7U2D8CigaAmlC3Z",
+     "watchlist": false
+    },
+    {
+     "id": 15,
+     "artist": "Meek Mill",
+     "title": "AK47",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2SR95rjtZTmLlJhUXnj9KE",
+     "watchlist": false
+    },
+    {
+     "id": 404,
+     "artist": "Missan",
+     "title": "Mode De Vie",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3HZfnHvQQX0sFb2c9N9soi",
+     "watchlist": false
+    },
+    {
+     "id": 365,
+     "artist": "Molly Erickson",
+     "title": "Whole Again",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/286oaSIRkI84FjUYYpglv2",
+     "watchlist": false
+    },
+    {
+     "id": 27,
+     "artist": "Mulaa Joans",
+     "title": "To Speak or To Die",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x",
+     "watchlist": false
+    },
+    {
+     "id": 3,
+     "artist": "Musso",
+     "title": "ATEMWEG",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1YuNgD5lHLUP45I1bWH0EQ",
+     "watchlist": false
+    },
+    {
+     "id": 41,
+     "artist": "Myke Towers",
+     "title": "El Padrino",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0QImpiPi8pMx3B5Ovn3w7F",
+     "watchlist": false
+    },
+    {
+     "id": 31,
+     "artist": "Mykyl",
+     "title": "My Forever",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7xxtjKhGsYCcyPh5B1aHin",
+     "watchlist": false
+    },
+    {
+     "id": 387,
+     "artist": "MØGLI",
+     "title": "Herz gegen Verstand",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5ZwcNYp9tO74n4L2IamfU7",
+     "watchlist": false
+    },
+    {
+     "id": 28,
+     "artist": "Niamh McCrystal",
+     "title": "The Bar",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC",
+     "watchlist": false
+    },
+    {
+     "id": 42,
+     "artist": "Nora En Pure",
+     "title": "In the Palm of My Hand",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1rsf96UGjorA71WNsUPQxV",
+     "watchlist": false
+    },
+    {
+     "id": 414,
+     "artist": "Number_i",
+     "title": "A.T.W",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6UyQEtrdEsCdd8ADAahRrA",
+     "watchlist": false
+    },
+    {
+     "id": 380,
+     "artist": "Olivia Rodrigo, Chappell Roan",
+     "title": "expectations (feat. Chappell Roan)",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD",
+     "watchlist": false
+    },
+    {
+     "id": 46,
+     "artist": "Olli Schulz",
+     "title": "Keine Angst vor der Angst",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7KIWFR4GDpVYEiZmm5NPKN",
+     "watchlist": false
+    },
+    {
+     "id": 393,
+     "artist": "Petey USA",
+     "title": "oooo",
+     "category": "pop",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/55qpabVO4a5KO8CMjymo6z",
+     "watchlist": false
+    },
+    {
+     "id": 356,
+     "artist": "Pouya",
+     "title": "Prevent This Tragedy",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4TDH0VFNsRZwGV4gZj4mp3",
+     "watchlist": false
+    },
+    {
+     "id": 374,
+     "artist": "PureSnow",
+     "title": "Drained",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/78DbS7IPaEoJjZUqnyoiOw",
+     "watchlist": false
+    },
+    {
+     "id": 369,
+     "artist": "Puzzle",
+     "title": "Business Of Aggression",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5Bs00wW9Gt75hUHaBHgLVy",
+     "watchlist": false
+    },
+    {
+     "id": 415,
+     "artist": "Rebzyyx",
+     "title": "last time",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5pZXB2ERAIPjCjtaL2FwNo",
+     "watchlist": false
+    },
+    {
+     "id": 30,
+     "artist": "Renee Christine",
+     "title": "Fairfield",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3WCyNbxkxKaVEO7CMM3Ce0",
+     "watchlist": false
+    },
+    {
+     "id": 35,
+     "artist": "Rob Eberle",
+     "title": "Imaginary Traffic",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/37aR2KywZjIKuF4GdNfUXu",
+     "watchlist": false
+    },
+    {
+     "id": 402,
+     "artist": "Rohff",
+     "title": "J'l'appelle Madame",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5z6uMm54evz5omGwWdCUwV",
+     "watchlist": false
+    },
+    {
+     "id": 392,
+     "artist": "SAULT",
+     "title": "UNTITLED (Courage)",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW",
+     "watchlist": false
+    },
+    {
+     "id": 7,
+     "artist": "SCAPECHER, Silla",
+     "title": "Süchtig",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/43i9wUE6cJDNLRTPA5nXko",
+     "watchlist": false
+    },
+    {
+     "id": 11,
+     "artist": "SCHLASS, Crusherz, Schlasherz",
+     "title": "OPPA",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0TWznn4clAK8zmUIRILzVR",
+     "watchlist": false
+    },
+    {
+     "id": 371,
+     "artist": "STAR BANDZ",
+     "title": "Bad Habit",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2wQ7cWu6oa9bAdkKcJlzez",
+     "watchlist": false
+    },
+    {
+     "id": 47,
+     "artist": "STILLZ",
+     "title": "HOMELESS",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ",
+     "watchlist": false
+    },
+    {
+     "id": 23,
+     "artist": "Sada Baby",
+     "title": "Eight Brazy Nites",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5p4lVhY1Vg8YXyn8RMH8o4",
+     "watchlist": false
+    },
+    {
+     "id": 388,
+     "artist": "Schädelsang",
+     "title": "Tross der Verwirrten",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6N7qZet0sRxVfzXzYqEBYK",
+     "watchlist": false
+    },
+    {
+     "id": 418,
+     "artist": "Seso",
+     "title": "XMAS",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4mBeACCBW7xclgZqIUMbDR",
+     "watchlist": false
+    },
+    {
+     "id": 413,
+     "artist": "Sevyn Streeter, P-Valley",
+     "title": "Way Up There",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1O8WgqA8k2P18l0siPUxAT",
+     "watchlist": false
+    },
+    {
+     "id": 26,
+     "artist": "ShapeShifters",
+     "title": "Fake The Funk",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/635tvIEMIn49EXELlkuDmB",
+     "watchlist": false
+    },
+    {
+     "id": 32,
+     "artist": "Shye",
+     "title": "hardly here",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ",
+     "watchlist": false
+    },
+    {
+     "id": 43,
+     "artist": "Skinny Fabulous, DING DONG, Aicon",
+     "title": "Great Escape",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1V6A9nPbZP5ssj01xPg6aE",
+     "watchlist": false
+    },
+    {
+     "id": 50,
+     "artist": "Sonnyjim, Rillflyninja",
+     "title": "Heavy Marinara",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2Oi0NucymnYqAWkW8IKp1o",
+     "watchlist": false
+    },
+    {
+     "id": 386,
+     "artist": "Stan Fröhlich",
+     "title": "Kein Versprechen für Morgen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5bP4wf2SLimPEaaNZoqAOX",
+     "watchlist": false
+    },
+    {
+     "id": 350,
+     "artist": "TIMELAPSE, Yulia Niko",
+     "title": "Got Your Love",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6wcZSFhgH2mDjiWBZLEmQK",
+     "watchlist": false
+    },
+    {
+     "id": 10,
+     "artist": "Tante F, MAC Hammer, M.O.E",
+     "title": "Balenciaga",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3h5Xkciazwu8yNtpnGx7mR",
+     "watchlist": false
+    },
+    {
+     "id": 381,
+     "artist": "Tate McRae",
+     "title": "Housewife",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+     "watchlist": false
+    },
+    {
+     "id": 22,
+     "artist": "Tezzus, DJ Drama",
+     "title": "THE RESURRECTIØN 2",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1s0QMDEPuoCCBIeaOxSj8I",
+     "watchlist": false
+    },
+    {
+     "id": 20,
+     "artist": "The Alchemist",
+     "title": "The Alchemist Museum Of Sound",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/28FgsZZxPoeakUAQRt3t7s",
+     "watchlist": false
+    },
+    {
+     "id": 345,
+     "artist": "The Paradox",
+     "title": "A Thousand Miles",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7dH5ZE4SqM75UtoRwVputr",
+     "watchlist": false
+    },
+    {
+     "id": 398,
+     "artist": "This Is Lorelei",
+     "title": "Chestnut and Dust in the Wine",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76",
+     "watchlist": false
+    },
+    {
+     "id": 341,
+     "artist": "Tones And I",
+     "title": "Hold on Tight (Zac Power Soundtrack)",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0YIpREXCFe4GSBsQPokEeJ",
+     "watchlist": false
+    },
+    {
+     "id": 346,
+     "artist": "Toyé, OMAH LAY",
+     "title": "MOKOLE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/05HcZt1Ao8d4mt4oCfVbiZ",
+     "watchlist": false
+    },
+    {
+     "id": 39,
+     "artist": "Trevor Jackson",
+     "title": "Close",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/76BBMXZi6X4OQv3OinyJOJ",
+     "watchlist": false
+    },
+    {
+     "id": 36,
+     "artist": "Two Feet",
+     "title": "2026. July-November",
+     "category": "pop",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1gjfZhLOZF74Of4W8QavqE",
+     "watchlist": false
+    },
+    {
+     "id": 336,
+     "artist": "Victony, Rema",
+     "title": "SLICK Afro Remix (with Rema)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0ltHYt5FZuXqG1N0EIREMj",
+     "watchlist": false
+    },
+    {
+     "id": 397,
+     "artist": "Villager",
+     "title": "NOWHERE FM: GOAT TACTICS",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5m6ebOJf4BnDiDWlqfSmhV",
+     "watchlist": false
+    },
+    {
+     "id": 376,
+     "artist": "VonOff1700",
+     "title": "Rn",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2XqO4zt2kU0YUkZfyGYAzE",
+     "watchlist": false
+    },
+    {
+     "id": 364,
+     "artist": "We Came As Romans",
+     "title": "two-way mirror",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0vuHWx9QED7KG3Qk1lBzgE",
+     "watchlist": false
+    },
+    {
+     "id": 362,
+     "artist": "YOVNGCHIMI",
+     "title": "Me Cago En Tu Madre",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1kh4I5pro5M6zkOUyKeTeD",
+     "watchlist": false
+    },
+    {
+     "id": 17,
+     "artist": "YS, Trapland Pat",
+     "title": "Belt To Ass",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1CQ8wA04S62knthHldEGmQ",
+     "watchlist": false
+    },
+    {
+     "id": 408,
+     "artist": "Yodox",
+     "title": "BRÆTH",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5zldioi1Du44dAdE1J6yHx",
+     "watchlist": false
+    },
+    {
+     "id": 366,
+     "artist": "Young Jesus",
+     "title": "Fever",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1UvZ94D3YknqZFh6DkQCNo",
+     "watchlist": false
+    },
+    {
+     "id": 19,
+     "artist": "blxty",
+     "title": "to death",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1zWDBIKmWH8frNzhMQop7m",
+     "watchlist": false
+    },
+    {
+     "id": 399,
+     "artist": "bunii",
+     "title": "A Solo Trip",
+     "category": "pop",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/09sGw5AK6Zef5uE6guVmpZ",
+     "watchlist": false
+    },
+    {
+     "id": 372,
+     "artist": "funeral",
+     "title": "covered",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5Sl4DeAaUENrlwJf7vzlm3",
+     "watchlist": false
+    },
+    {
+     "id": 25,
+     "artist": "holottacheese, MULA, Sexyy Red",
+     "title": "BFF4L REMIX",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4qtbMXcf1ezrfP24RFxFCH",
+     "watchlist": false
+    },
+    {
+     "id": 363,
+     "artist": "meat computer",
+     "title": "trust in me",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3ZQmwKt4k5UIKF99xLhxPx",
+     "watchlist": false
+    },
+    {
+     "id": 379,
+     "artist": "notcam",
+     "title": "PB GLOCK",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6k8aTd0QCQjRKPFcySOmRO",
+     "watchlist": false
+    },
+    {
+     "id": 411,
+     "artist": "tana",
+     "title": "Speakers",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4Ztayp5qGiIJX66FMd0rFb",
+     "watchlist": false
+    },
+    {
+     "id": 33,
+     "artist": "tripleS",
+     "title": "Lit Pop",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1DOe8vFeQE8U3qzvXG4x4y",
+     "watchlist": false
+    },
+    {
+     "id": 360,
+     "artist": "worm",
+     "title": "scorch",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3DYQDm3UAJuBHnXjzd4Wb5",
+     "watchlist": false
+    },
+    {
+     "id": 373,
+     "artist": "yukan",
+     "title": "Kate Moss Core",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2xW1gol9EmSPB08lFgRVmV",
+     "watchlist": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "count": 200,
+   "releases": [
+    {
+     "id": 136,
+     "artist": "2DEAD BOYZ",
+     "title": "NO1LIVESFOREVER",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4zBTBDNCf34aFGJNYkLgOG",
+     "watchlist": false
+    },
+    {
+     "id": 132,
+     "artist": "2slimey",
+     "title": "Straight Edge",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6c3xfRdo4xnowB1tkiBE5V",
+     "watchlist": false
+    },
+    {
+     "id": 465,
+     "artist": "448 Brad, 38 Spesh, Daniel Son",
+     "title": "Cross Border",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2X8lUCYCQ3xvfs0h8qNHLJ",
+     "watchlist": false
+    },
+    {
+     "id": 62,
+     "artist": "AK AUSSERKONTROLLE",
+     "title": "Nicht das Gleiche",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6ANLJmGPyXOcAMi1c432ig",
+     "watchlist": false
+    },
+    {
+     "id": 112,
+     "artist": "ALYZAH",
+     "title": "SCHALLDÄMPFERRAP",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5jUT4llSaIBZ1UgTYbS8PD",
+     "watchlist": false
+    },
+    {
+     "id": 98,
+     "artist": "AchtVier",
+     "title": "Wo die Reise hingeht",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1wVKTG632gFIxoQbzVTZ4P",
+     "watchlist": false
+    },
+    {
+     "id": 438,
+     "artist": "Ado",
+     "title": "La Gata Bajo La Lluvia",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2WH630wcguG0gnIn7xUq0k",
+     "watchlist": false
+    },
+    {
+     "id": 111,
+     "artist": "Akim4t4",
+     "title": "Y&Y (sag nochmal)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5nTEfSBDwGqVeVjKbFG37a",
+     "watchlist": false
+    },
+    {
+     "id": 205,
+     "artist": "Alok, Cat Dealers",
+     "title": "Shawty (Low Low Low)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5lWyDlirGE61IGNLlcFZpB",
+     "watchlist": false
+    },
+    {
+     "id": 103,
+     "artist": "Alpa Gun",
+     "title": "Regenbogen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5OahDQWBhRR4ijw3uKLDIe",
+     "watchlist": false
+    },
+    {
+     "id": 155,
+     "artist": "Anna Grey",
+     "title": "Aschemeer",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/75XgVYJkl3tAGcanmSUU71",
+     "watchlist": false
+    },
+    {
+     "id": 429,
+     "artist": "Argy, Omiki",
+     "title": "TIKA",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/02RCXv5MGJ1L4JfbMzX0Ix",
+     "watchlist": false
+    },
+    {
+     "id": 194,
+     "artist": "Armin van Buuren, AVIRA, Joe T Vannelli",
+     "title": "Play With The Voice",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5t9h3ZSqTlwEG3FNefU7sU",
+     "watchlist": false
+    },
+    {
+     "id": 90,
+     "artist": "Azzi Memo",
+     "title": "Keiner",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7Fl566SFYuut0b6pygTAUh",
+     "watchlist": false
+    },
+    {
+     "id": 157,
+     "artist": "BANNERS",
+     "title": "Unrequited Love Song",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6RltLCps5CMwUuGta8fAdb",
+     "watchlist": false
+    },
+    {
+     "id": 421,
+     "artist": "BENNETT",
+     "title": "Need You",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/33jTyqG9h7RBXHa7p0ZUuV",
+     "watchlist": false
+    },
+    {
+     "id": 130,
+     "artist": "BIG30",
+     "title": "For Entertainment Purposes Only",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5wkXOi3QiISf9h5AKZZ7ZJ",
+     "watchlist": false
+    },
+    {
+     "id": 195,
+     "artist": "BLOND:ISH",
+     "title": "glory (new life)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO",
+     "watchlist": false
+    },
+    {
+     "id": 131,
+     "artist": "Baby Keem",
+     "title": "Apple Music Live",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 124,
+     "artist": "Bambita",
+     "title": "Hiobsbotschaft",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1h8WES4Wy1Otpxw1ddb2GH",
+     "watchlist": false
+    },
+    {
+     "id": 445,
+     "artist": "Bellah",
+     "title": "Back To You",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/531x5RdKJwuKgMzsu7P4YD",
+     "watchlist": false
+    },
+    {
+     "id": 422,
+     "artist": "Blackout Problems",
+     "title": "SPINE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0xBwbgQHxf0kjpF49CMWJ5",
+     "watchlist": false
+    },
+    {
+     "id": 197,
+     "artist": "Boris Brejcha, bankr",
+     "title": "Finer Things",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2upQgDg0owaqePBmqjHCOj",
+     "watchlist": false
+    },
+    {
+     "id": 113,
+     "artist": "Bvn47",
+     "title": "Abschied",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4FjMjZd9cCF4IPn3OUZ1zZ",
+     "watchlist": false
+    },
+    {
+     "id": 460,
+     "artist": "CAIRO!",
+     "title": "EVERYWHERE I GO",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0tmcnj8KdU607aCtLSflw9",
+     "watchlist": false
+    },
+    {
+     "id": 123,
+     "artist": "CC SHAWTY, Tyaz",
+     "title": "dezember",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3NFsrcAraSx3ZPhPKpUZ3H",
+     "watchlist": false
+    },
+    {
+     "id": 455,
+     "artist": "Caleb Hearn",
+     "title": "Overtime",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz",
+     "watchlist": false
+    },
+    {
+     "id": 60,
+     "artist": "Capital Bra, Samra",
+     "title": "Keine reichen Kinder",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1clxk8SOLddAjyvHK2Qxix",
+     "watchlist": false
+    },
+    {
+     "id": 171,
+     "artist": "Carrie Okay, salem ilese, Alna, LØLØ",
+     "title": "Dogfight",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej",
+     "watchlist": false
+    },
+    {
+     "id": 61,
+     "artist": "Celo & Abdi, Summer Cem, Pajel",
+     "title": "So So Def II",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5EvbasjNfdJ4diAFdBePgq",
+     "watchlist": false
+    },
+    {
+     "id": 145,
+     "artist": "Chance the Rapper, Jeremih, Sonyae",
+     "title": "Gloria",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 447,
+     "artist": "Charlotte Plank, jigitz",
+     "title": "everything everywhere all at once - jigitz edit",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/14A8UJlv7HWxH16qIBizHs",
+     "watchlist": false
+    },
+    {
+     "id": 164,
+     "artist": "Christin Nichols",
+     "title": "Not My Kind",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6WktjeYAXYayz5tlrZrDoH",
+     "watchlist": false
+    },
+    {
+     "id": 140,
+     "artist": "Chuckyy",
+     "title": "Gang Unit",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5nOamZNlv6lnrskeggyDQR",
+     "watchlist": false
+    },
+    {
+     "id": 204,
+     "artist": "Corridos del Rey, Mike Bahía",
+     "title": "El Mensaje",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2BqnGSX0wC4pcVkbjnTqi1",
+     "watchlist": false
+    },
+    {
+     "id": 152,
+     "artist": "Cozz",
+     "title": "These days",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3NC3lxv8nEuJCWF7MBigGq",
+     "watchlist": false
+    },
+    {
+     "id": 432,
+     "artist": "DJ Ötzi",
+     "title": "Steig ein",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4jNkr3b8bmigjbk8vnco8n",
+     "watchlist": false
+    },
+    {
+     "id": 92,
+     "artist": "DXVE",
+     "title": "WAS HÄLT DICH NACHTS WACH",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3Tvj7bh2q0JKadV9xjJuIM",
+     "watchlist": false
+    },
+    {
+     "id": 126,
+     "artist": "Damī, a2wice",
+     "title": "Marcins Testament",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5YsqjIbUaJI2ENn3tFoCed",
+     "watchlist": false
+    },
+    {
+     "id": 108,
+     "artist": "Data Luv, Buggz192",
+     "title": "Alprazolam",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5HgRYG2R3LaIz1DaslEI4p",
+     "watchlist": false
+    },
+    {
+     "id": 191,
+     "artist": "David Guetta, Seth Hills",
+     "title": "Gimme That Shit Hard",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql",
+     "watchlist": false
+    },
+    {
+     "id": 96,
+     "artist": "Dea Bbz, Asadjohn",
+     "title": "Kann es sein?",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2hwLyRdIfW1b52J86NJ0xd",
+     "watchlist": false
+    },
+    {
+     "id": 104,
+     "artist": "Dendemann",
+     "title": "Träumchen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5g61vNlv5j6TfokQjqEwZc",
+     "watchlist": false
+    },
+    {
+     "id": 160,
+     "artist": "Dews Pegahorn",
+     "title": "deserve your Love",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4ffKkPe2tBLCJwVeDh60HQ",
+     "watchlist": false
+    },
+    {
+     "id": 114,
+     "artist": "Dilla",
+     "title": "Das Ende",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1a4SixpdF5M9YS6YqkdTBO",
+     "watchlist": false
+    },
+    {
+     "id": 148,
+     "artist": "Doodie Lo, A Boogie Wit da Hoodie",
+     "title": "Think Of Me",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2QebYh6pzE39TSWuviJeGd",
+     "watchlist": false
+    },
+    {
+     "id": 110,
+     "artist": "ELIJAH PRESLY, Die P",
+     "title": "Du bist gut genug",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7fPO0FoeojF9NuiQot71FG",
+     "watchlist": false
+    },
+    {
+     "id": 167,
+     "artist": "EMI WIDE",
+     "title": "Good Luck",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo",
+     "watchlist": false
+    },
+    {
+     "id": 188,
+     "artist": "EZMNY, Ty Dolla $ign, Joyce Wrice, Keith Turner",
+     "title": "EZ(MNY)",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0",
+     "watchlist": false
+    },
+    {
+     "id": 88,
+     "artist": "Eddin",
+     "title": "Checkout",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7",
+     "watchlist": false
+    },
+    {
+     "id": 156,
+     "artist": "Ella Boh",
+     "title": "Your Eyes - From “Until Dawn 2”",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2",
+     "watchlist": false
+    },
+    {
+     "id": 71,
+     "artist": "Eno",
+     "title": "Solid Plug",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6hNK06cmErHgVcQ78TsvNQ",
+     "watchlist": false
+    },
+    {
+     "id": 436,
+     "artist": "FEDX",
+     "title": "Tattoos",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/725P9nPxfvmV4HP8ysPEyS",
+     "watchlist": false
+    },
+    {
+     "id": 134,
+     "artist": "Fergie Baby",
+     "title": "GOD IS FROM HARLEM, HARLEM IS HEAVEN.",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2BlTlfG6ydItPb9WDXdcHw",
+     "watchlist": false
+    },
+    {
+     "id": 141,
+     "artist": "Fetty P Franklin",
+     "title": "Trappin",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0ogwSrENK1Fryc0BMKTrw1",
+     "watchlist": false
+    },
+    {
+     "id": 437,
+     "artist": "Finessim",
+     "title": "Toxic Love",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3GgEZsobJfMSsvW4cYlngC",
+     "watchlist": false
+    },
+    {
+     "id": 151,
+     "artist": "Fivio Foreign, The Fire Choir",
+     "title": "Yeshua",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3Zpww1niBnB7StJa4kGJQ2",
+     "watchlist": false
+    },
+    {
+     "id": 428,
+     "artist": "Flash Forward, Mallory Knox",
+     "title": "IN MY HEART",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6VMLzbhAmlhHwqRMErQIna",
+     "watchlist": false
+    },
+    {
+     "id": 66,
+     "artist": "Fler, Sido",
+     "title": "Panorama",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6xab5K6X5GMvdcOpsCQcEa",
+     "watchlist": false
+    },
+    {
+     "id": 101,
+     "artist": "GIB IBAN, Francesco Wilking, Retrogott",
+     "title": "Ohne Ahnung",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1oEQbkXh7tXrr0sl1W6jvg",
+     "watchlist": false
+    },
+    {
+     "id": 73,
+     "artist": "Haaland936",
+     "title": "Achraf Hakimi (RV)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1Q2fcgHfJaSsyvfjWCbZMN",
+     "watchlist": false
+    },
+    {
+     "id": 57,
+     "artist": "Haftbefehl",
+     "title": "Gottlos",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
+     "watchlist": false
+    },
+    {
+     "id": 58,
+     "artist": "Haftbefehl",
+     "title": "Licht",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7CRzRqPiJtAxIbwYsr7MIU",
+     "watchlist": false
+    },
+    {
+     "id": 467,
+     "artist": "Haftbefehl, Azet, NGEE",
+     "title": "Bete für mich",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1gh1JndQsoiRxMr11fTm38",
+     "watchlist": false
+    },
+    {
+     "id": 468,
+     "artist": "Haftbefehl, Samra",
+     "title": "Eminem",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/77yFZ51O3llxaT42hFZgfC",
+     "watchlist": false
+    },
+    {
+     "id": 182,
+     "artist": "Haley Smalls",
+     "title": "STUPID AND DUMB",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7CPDw9Sml8oum3iqq8OjFT",
+     "watchlist": false
+    },
+    {
+     "id": 143,
+     "artist": "Hawsa",
+     "title": "Yallâh",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/28RETl5tXBj0jC10p5e8aL",
+     "watchlist": false
+    },
+    {
+     "id": 196,
+     "artist": "Headie One, Mavo",
+     "title": "Make Money",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3lOnQyTOw49lzccJmFDUA9",
+     "watchlist": false
+    },
+    {
+     "id": 86,
+     "artist": "IBRA",
+     "title": "weil ich anders bin.",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr",
+     "watchlist": false
+    },
+    {
+     "id": 163,
+     "artist": "IDER",
+     "title": "How Do You Know",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7fxhVj4tvjEE180UppMngu",
+     "watchlist": false
+    },
+    {
+     "id": 469,
+     "artist": "Ikkimel",
+     "title": "FÜR SVENNI (LIVE)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2WMGkpVlgpaLDXXPMgfYS1",
+     "watchlist": false
+    },
+    {
+     "id": 169,
+     "artist": "Imagine Dragons",
+     "title": "Don't Forget Where You Came From",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4x4XiUFc4EjdRMPT2CXm6Z",
+     "watchlist": false
+    },
+    {
+     "id": 161,
+     "artist": "Isaac Levi",
+     "title": "Obvious",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6soJ7Du51wA2xzQ93UPDK1",
+     "watchlist": false
+    },
+    {
+     "id": 452,
+     "artist": "Isabella Contadini",
+     "title": "Bullet Through My Chest",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3BKurfqQc6cRjOSXtGRz98",
+     "watchlist": false
+    },
+    {
+     "id": 128,
+     "artist": "Jeezy, Metro Boomin",
+     "title": "Abominable",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0",
+     "watchlist": false
+    },
+    {
+     "id": 184,
+     "artist": "Jeremih",
+     "title": "Jeremih: The 5 Senses of Rhythm",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2I0SAecOwRo1luRvR95r1v",
+     "watchlist": false
+    },
+    {
+     "id": 102,
+     "artist": "Jurij Gold, Jero19",
+     "title": "Klassenfahrt",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4KlXLiiIvKqtjJadG0M7sy",
+     "watchlist": false
+    },
+    {
+     "id": 63,
+     "artist": "KALIM, Shindy",
+     "title": "FOREIGN",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4VmIq1sQ7upYCB0fQpw3oa",
+     "watchlist": false
+    },
+    {
+     "id": 138,
+     "artist": "KARRAHBOOO",
+     "title": "OUT YO LEAGUE",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/51WTsKvMnZY7TrtOxocF7x",
+     "watchlist": false
+    },
+    {
+     "id": 72,
+     "artist": "KC Rebell, Der Yavuz",
+     "title": "MEMORIES",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5uxAUe2C8UdDtYTU8vXd4A",
+     "watchlist": false
+    },
+    {
+     "id": 107,
+     "artist": "KIDD KAWAKI",
+     "title": "FARBENBLIND",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3wDUPPIoeCQr2wqdAxr2Cp",
+     "watchlist": false
+    },
+    {
+     "id": 74,
+     "artist": "Kane",
+     "title": "Ohne Licht",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3",
+     "watchlist": false
+    },
+    {
+     "id": 115,
+     "artist": "Kani82",
+     "title": "Galileé",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6OEUW9Hafk5dD3mVvPyL3o",
+     "watchlist": false
+    },
+    {
+     "id": 105,
+     "artist": "Karate Andi, Torky Tork",
+     "title": "Alles cool",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1ozjXYQk95hVljNmk3L6hI",
+     "watchlist": false
+    },
+    {
+     "id": 116,
+     "artist": "Karina Rose, Crystal F, Ikarus",
+     "title": "Nicht was du brauchst",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5p69iwj3JtUiSlBlLJ4vH1",
+     "watchlist": false
+    },
+    {
+     "id": 165,
+     "artist": "Katharina Merker",
+     "title": "Nie wieder sehen",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6BiAXc7qxPdNpXkP14eUKa",
+     "watchlist": false
+    },
+    {
+     "id": 147,
+     "artist": "Kevin Gates",
+     "title": "Can't Look Backwards",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2whNhOXD8bTxQxUVHMjORj",
+     "watchlist": false
+    },
+    {
+     "id": 146,
+     "artist": "Kid Ink",
+     "title": "Twisted",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/577A7KxKPrlfgIRH3t4E3B",
+     "watchlist": false
+    },
+    {
+     "id": 83,
+     "artist": "Kkuba102, 102 Boyz",
+     "title": "NUR ÜBER MEINE LEICHE",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/13JEuoRYZ8qIEjCzLfnS2p",
+     "watchlist": false
+    },
+    {
+     "id": 65,
+     "artist": "Kontra K",
+     "title": "Porzellan - THE CLASSIC",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN",
+     "watchlist": false
+    },
+    {
+     "id": 435,
+     "artist": "Kontra K, SANTOS",
+     "title": "Die Sonne (Klassik Version)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5THeid96aAJvq0B6y1LVa0",
+     "watchlist": false
+    },
+    {
+     "id": 69,
+     "artist": "Kool Savas",
+     "title": "Helfinator",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1jMzzbItlAfMgmU4heYRXG",
+     "watchlist": false
+    },
+    {
+     "id": 82,
+     "artist": "Kurdo, Zkr, Chahid",
+     "title": "Labelboss",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0Q5QRFpOWJZd3i85UO5Df8",
+     "watchlist": false
+    },
+    {
+     "id": 59,
+     "artist": "LACAZETTE, Juju",
+     "title": "HER",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4H2AvXL8iTbqlk627HZ8MH",
+     "watchlist": true
+    },
+    {
+     "id": 142,
+     "artist": "LAZER DIM 700",
+     "title": "Shortige",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/23JMoEbEmUcrO6Lv3ko0zi",
+     "watchlist": false
+    },
+    {
+     "id": 81,
+     "artist": "LENNSKO",
+     "title": "küche'brennt.wav",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0I2vKy9tubpbHP0ZIXqWX2",
+     "watchlist": false
+    },
+    {
+     "id": 91,
+     "artist": "LIYAN",
+     "title": "nicht das gleiche Blut",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5Orfj8Ur8c1TXToc2LVeL9",
+     "watchlist": false
+    },
+    {
+     "id": 172,
+     "artist": "Lara Trautmann, felix jaehn, Lara Loft",
+     "title": "no more...",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1boqfNh1G9MAhRbT2Qx9NI",
+     "watchlist": false
+    },
+    {
+     "id": 420,
+     "artist": "Le Crime, GIMS",
+     "title": "Red Flag",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1IUMgQ2DGaVr2xk0EWTpn7",
+     "watchlist": false
+    },
+    {
+     "id": 137,
+     "artist": "Lloyd Banks",
+     "title": "Money In The Bank, Part 6",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 439,
+     "artist": "Loe Shimmy",
+     "title": "OFF THE GROUND",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/06d7f5gyTRhrLgNXUCeBki",
+     "watchlist": false
+    },
+    {
+     "id": 462,
+     "artist": "Lost",
+     "title": "Des mouchoirs et des violons",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3xtCqBkPYgR2f3Ig2257GI",
+     "watchlist": false
+    },
+    {
+     "id": 427,
+     "artist": "Lucy Blue",
+     "title": "My mess",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2",
+     "watchlist": false
+    },
+    {
+     "id": 117,
+     "artist": "M.I.K.I",
+     "title": "Angst vor mir selbst",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7Hcvr7TWXlnAMXQ81U60Sy",
+     "watchlist": false
+    },
+    {
+     "id": 109,
+     "artist": "MC Bomber, MC Kneipenkrieger",
+     "title": "Ernstfall",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2Se3dQlSJ8g9JwoeLLpKJ3",
+     "watchlist": false
+    },
+    {
+     "id": 125,
+     "artist": "MC WINDHUND",
+     "title": "neunzigtage",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4lkHroc2PhA1cpeZprtZXq",
+     "watchlist": false
+    },
+    {
+     "id": 93,
+     "artist": "METRICKZ",
+     "title": "Keine Gute Nacht Geschichte",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1AosZoZPHpWJcWue2P0zwu",
+     "watchlist": false
+    },
+    {
+     "id": 139,
+     "artist": "MIKE, Max B",
+     "title": "A Little More",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0Xh8xhrmajcSS3k8H9XFDF",
+     "watchlist": false
+    },
+    {
+     "id": 463,
+     "artist": "MOULA 1ST, Pvrx",
+     "title": "Lost Me (Remix)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0m6mReM3D0ADSnz9nbFRXy",
+     "watchlist": false
+    },
+    {
+     "id": 166,
+     "artist": "Madonna, KAYTRANADA",
+     "title": "School - KAYTRANADA Remix",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq",
+     "watchlist": false
+    },
+    {
+     "id": 162,
+     "artist": "Maiva, zoku",
+     "title": "wer ist der gewinner?",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4wOTFSAozxudAzyeu6sKaH",
+     "watchlist": false
+    },
+    {
+     "id": 443,
+     "artist": "Makindé, millkzy",
+     "title": "thoudadoubt",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1NCZos7JB5dzgMNkkdXRd1",
+     "watchlist": false
+    },
+    {
+     "id": 434,
+     "artist": "Manuellsen, Aramea",
+     "title": "Happy End",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/47ZoyeresSXgO1Lsr9mljL",
+     "watchlist": false
+    },
+    {
+     "id": 183,
+     "artist": "Mariah the Scientist",
+     "title": "HEARTS SOLD SEPARATELY (LIVE)",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2en2BQ8P2J37zcVnFibDpc",
+     "watchlist": false
+    },
+    {
+     "id": 431,
+     "artist": "Meechy Darko, Zombie Juice, 2DEAD BOYZ, Flatbush Zombies, Wiz Khalifa",
+     "title": "My FiRST (with Wiz Khalifa)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7BzrxnSuMUiAJKGyosxhPP",
+     "watchlist": false
+    },
+    {
+     "id": 173,
+     "artist": "Mike Singer, Auri",
+     "title": "Familie",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3gs9KHKvS9BcWOKByufx7E",
+     "watchlist": false
+    },
+    {
+     "id": 80,
+     "artist": "Miss Marla",
+     "title": "Can't Touch Me",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3AtVUJc0RwZAPZ0wU91QP4",
+     "watchlist": false
+    },
+    {
+     "id": 118,
+     "artist": "Miwata",
+     "title": "Guten Appetit",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6bve8mVtyRDkoz85SiHY3D",
+     "watchlist": false
+    },
+    {
+     "id": 451,
+     "artist": "Morgan St. Jean",
+     "title": "Noah...It's Over!",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1eSiHrcLGQIu47H3WM5x66",
+     "watchlist": false
+    },
+    {
+     "id": 203,
+     "artist": "Motion Boyz",
+     "title": "MOTION I",
+     "category": "weitere",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7qwUtCcTxwqEFrGv10w5PD",
+     "watchlist": false
+    },
+    {
+     "id": 70,
+     "artist": "Mucco, Niyas",
+     "title": "Haus ohne Fenster",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD",
+     "watchlist": false
+    },
+    {
+     "id": 84,
+     "artist": "NGEE",
+     "title": "ES IST WIE ES IST 2",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4Bhfcf0gjLckaoXGYkAyrE",
+     "watchlist": false
+    },
+    {
+     "id": 174,
+     "artist": "Natalie Imbruglia",
+     "title": "Darling There's Another Me",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG",
+     "watchlist": false
+    },
+    {
+     "id": 119,
+     "artist": "NerdbyNature",
+     "title": "Defekt",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4nqkNHMfcpAtMv8B0WFtDy",
+     "watchlist": false
+    },
+    {
+     "id": 67,
+     "artist": "Nizi19",
+     "title": "Schlüsselbein",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4YLpkNKiBWFaBDDI2aEZMy",
+     "watchlist": false
+    },
+    {
+     "id": 64,
+     "artist": "OG Keemo",
+     "title": "Nochmal",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6WqbtNYV6ojQJxU2gsHcjW",
+     "watchlist": false
+    },
+    {
+     "id": 180,
+     "artist": "ORA",
+     "title": "Understood",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1HpKTN3Uj8SiJvCIXDGVgo",
+     "watchlist": false
+    },
+    {
+     "id": 199,
+     "artist": "Obongjayar, Ayra Starr",
+     "title": "Something Good",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw",
+     "watchlist": false
+    },
+    {
+     "id": 185,
+     "artist": "October London",
+     "title": "Love Me For Me",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4lwv9R0GT8RA4HH5k3F1FC",
+     "watchlist": false
+    },
+    {
+     "id": 444,
+     "artist": "Olivia Escuyos",
+     "title": "BEFORE I GIVE MY LOVE AWAY",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6aHbgqCZWG2ObzZVUigaQU",
+     "watchlist": false
+    },
+    {
+     "id": 176,
+     "artist": "Olivia Rodrigo",
+     "title": "cigarette smoke – live from The Unraveled Tour",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
+     "watchlist": false
+    },
+    {
+     "id": 187,
+     "artist": "Omarion",
+     "title": "O2 – Part 1 (Live)",
+     "category": "rnb",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4jaxuOQyjxcjHDOYs9mrxs",
+     "watchlist": false
+    },
+    {
+     "id": 170,
+     "artist": "OneRepublic",
+     "title": "Lean – PUBG MOBILE 2026 THEME SONG",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/28j3vMUvQzKa69fJppJtXS",
+     "watchlist": false
+    },
+    {
+     "id": 442,
+     "artist": "Oranj Goodman",
+     "title": "Obstacle",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/10Y78hLiWzUFL1dSp8Axu6",
+     "watchlist": false
+    },
+    {
+     "id": 159,
+     "artist": "Paula Engels",
+     "title": "so schön egal",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/36wWGcfT3YIQZsrP1WkQfb",
+     "watchlist": false
+    },
+    {
+     "id": 193,
+     "artist": "Pegassi",
+     "title": "Don't Fall In Love With Me",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1DRX3NEklvvth6McCL10wv",
+     "watchlist": false
+    },
+    {
+     "id": 449,
+     "artist": "Petra",
+     "title": "17,50",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6uhp0aGhbvKQ5RqvYsOHCg",
+     "watchlist": false
+    },
+    {
+     "id": 459,
+     "artist": "Quake Matthews",
+     "title": "Polaris",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6lzHJHAq6ThTHI4gt5pngG",
+     "watchlist": false
+    },
+    {
+     "id": 186,
+     "artist": "Qui",
+     "title": "Pretty Strokes",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h",
+     "watchlist": false
+    },
+    {
+     "id": 179,
+     "artist": "RHYN",
+     "title": "faded love",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0Qw0sXdNt0EWY6BSvRP4iv",
+     "watchlist": false
+    },
+    {
+     "id": 419,
+     "artist": "Rap La Rue, KAZU",
+     "title": "FDW",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2TMYmBrUVZiIxJbcMKpc4j",
+     "watchlist": false
+    },
+    {
+     "id": 461,
+     "artist": "Red Lotus, NLE Choppa",
+     "title": "RICKY'S GOT A GUN",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6UP8WVM2egCGuJOTOnJgfj",
+     "watchlist": false
+    },
+    {
+     "id": 175,
+     "artist": "Rex Orange County",
+     "title": "hate this city / goodbye to love",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8",
+     "watchlist": false
+    },
+    {
+     "id": 450,
+     "artist": "Robert Baxter, Blusher",
+     "title": "ICY (TAKE IT OFF) + Blusher",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo",
+     "watchlist": false
+    },
+    {
+     "id": 424,
+     "artist": "Robin Schulz, Barbara Thalheim",
+     "title": "Eines Tages (feat. Barbara Thalheim)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5w4D8guQhXlLYeOJrUNCq6",
+     "watchlist": false
+    },
+    {
+     "id": 433,
+     "artist": "Roland Kaiser",
+     "title": "Weiter",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3skJTS0pnSir4Wakxu0l9v",
+     "watchlist": false
+    },
+    {
+     "id": 120,
+     "artist": "SANITO",
+     "title": "VERARBEITEN.",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3J8zYYNdBDiY1aDSEpZl1u",
+     "watchlist": false
+    },
+    {
+     "id": 89,
+     "artist": "SHABAB",
+     "title": "GEWITTER",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5S8ELa5GZSXb8NvGDE39TN",
+     "watchlist": false
+    },
+    {
+     "id": 154,
+     "artist": "SYML",
+     "title": "How Did You Save Me - from Maxton Hall",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT",
+     "watchlist": false
+    },
+    {
+     "id": 85,
+     "artist": "SadiQ, Kollegah, Felix Blume",
+     "title": "WIDIAN London",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3KqNVbpuiZ4sR80NoOvYFB",
+     "watchlist": false
+    },
+    {
+     "id": 94,
+     "artist": "Samy Deluxe, DJ Desue, Afrob, morten",
+     "title": "Flikka Flakka",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/383ToUviBVKZjzbWeQwdym",
+     "watchlist": false
+    },
+    {
+     "id": 423,
+     "artist": "Sarah Julia",
+     "title": "Keeping It Light",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb",
+     "watchlist": false
+    },
+    {
+     "id": 464,
+     "artist": "Sayzee, Ol Man 80zz",
+     "title": "Dead Time",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0SlejsEj9LogsneDUI2h0B",
+     "watchlist": false
+    },
+    {
+     "id": 202,
+     "artist": "Sean Paul, Barrington Levy",
+     "title": "Say To Me",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/44ohP9B1IRTh0OZ86ONeFy",
+     "watchlist": false
+    },
+    {
+     "id": 106,
+     "artist": "Seso",
+     "title": "Täter",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0tDqx2yLs3RCwY9Dcg5y8h",
+     "watchlist": false
+    },
+    {
+     "id": 144,
+     "artist": "Seventhirtyatmorning",
+     "title": "read you",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3PzjR0VeWiByeSJsdc0ZAa",
+     "watchlist": false
+    },
+    {
+     "id": 201,
+     "artist": "Seyi Vibez, Burna Boy",
+     "title": "Korin",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 95,
+     "artist": "Silla, Kitty Kat",
+     "title": "Rendezvous",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6bJSBlVabFpdvVE2n3GbjI",
+     "watchlist": false
+    },
+    {
+     "id": 440,
+     "artist": "Sinéad Harnett",
+     "title": "Turning",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov",
+     "watchlist": false
+    },
+    {
+     "id": 457,
+     "artist": "Smiley, Savv4x",
+     "title": "Stash Box",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1rHphPG2cyC1EqdwvvB7iD",
+     "watchlist": false
+    },
+    {
+     "id": 129,
+     "artist": "Snoop Dogg",
+     "title": "Oh Christmas Trees",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0WehLDwwTbr13mUcQuBZNr",
+     "watchlist": false
+    },
+    {
+     "id": 448,
+     "artist": "Snoop Dogg, Tori Kelly, Satoshi Fujihara, Ado",
+     "title": "STRANGER THAN HEAVEN",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw",
+     "watchlist": false
+    },
+    {
+     "id": 425,
+     "artist": "Some Sprouts",
+     "title": "sun glitter",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5z0usctSvPXitRpNAhOYs0",
+     "watchlist": false
+    },
+    {
+     "id": 458,
+     "artist": "SonReal",
+     "title": "Mr. Get Back",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/76h4W3NFcOnqijc4meN1BZ",
+     "watchlist": false
+    },
+    {
+     "id": 135,
+     "artist": "Soulja Boy",
+     "title": "DRIP 2",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7baE3OqgGbPjZOzXku5Kag",
+     "watchlist": false
+    },
+    {
+     "id": 153,
+     "artist": "Southsidesilhouette, Tezzus",
+     "title": "RØYALTY",
+     "category": "us-rap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5Rs0wTl0Sg6SLEO6UFYGML",
+     "watchlist": false
+    },
+    {
+     "id": 178,
+     "artist": "Stray Kids",
+     "title": "Irreplaceable",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy",
+     "watchlist": false
+    },
+    {
+     "id": 189,
+     "artist": "Summer Walker, DaBaby, Yung Miami",
+     "title": "Whatchu Want Fo Chrimmuh",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/771oczeKmue8bQdLVlqNes",
+     "watchlist": false
+    },
+    {
+     "id": 190,
+     "artist": "Summer Walker, Eric Bellinger",
+     "title": "Present",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2UXgAHhBduMkHy0OoCHc5u",
+     "watchlist": false
+    },
+    {
+     "id": 177,
+     "artist": "Taracia",
+     "title": "Frau sein ist tödlich",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0qRuBUNsWXgezw0lZS0qMn",
+     "watchlist": false
+    },
+    {
+     "id": 456,
+     "artist": "Tee Grizzley",
+     "title": "Merry Christmas",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5LcTMx2PhvXQnui7Px9uVa",
+     "watchlist": false
+    },
+    {
+     "id": 150,
+     "artist": "Teezo Touchdown",
+     "title": "Let Me Get My One",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0pYRPbf2IWYfauwdnmA4mR",
+     "watchlist": false
+    },
+    {
+     "id": 192,
+     "artist": "The Chainsmokers, Crankdat",
+     "title": "The Middle",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/65s0qdkgyCb1MoyzzgoDLJ",
+     "watchlist": false
+    },
+    {
+     "id": 426,
+     "artist": "The Killers, Solomun",
+     "title": "Somebody Told Me - Solomun Remix",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ",
+     "watchlist": false
+    },
+    {
+     "id": 121,
+     "artist": "Tra, Torky Tork",
+     "title": "10wecker",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7qiqXixj8OfWAFRIbcPeRs",
+     "watchlist": false
+    },
+    {
+     "id": 99,
+     "artist": "UNTER OBSI, DIZZY, 60 Kilo",
+     "title": "Loop",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/36XwU2TIBmkryaEbzDbZs4",
+     "watchlist": false
+    },
+    {
+     "id": 200,
+     "artist": "Uncle Waffles, Skillibeng, Ice Beats Slide",
+     "title": "BADDIE",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 87,
+     "artist": "VOLO",
+     "title": "SIKH SIKH SIKH",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5OcFEGh3FQaQ0mgY1Fp92I",
+     "watchlist": false
+    },
+    {
+     "id": 198,
+     "artist": "Vybz Kartel",
+     "title": "The Sun",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2cBNHFQqBjSUYB9pwQ2taU",
+     "watchlist": false
+    },
+    {
+     "id": 168,
+     "artist": "X Ambassadors",
+     "title": "Incomplete",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl",
+     "watchlist": false
+    },
+    {
+     "id": 122,
+     "artist": "YALLA, Jcoup",
+     "title": "Oberschicht",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6aS8MOxXOZBhua8rQXShmT",
+     "watchlist": false
+    },
+    {
+     "id": 68,
+     "artist": "Yc",
+     "title": "Ohne dich",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4n5hcnl80zpVZ43GVorGmm",
+     "watchlist": false
+    },
+    {
+     "id": 127,
+     "artist": "YoungBoy Never Broke Again",
+     "title": "Exit",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0hducURtb2cSl1u1ue5EiP",
+     "watchlist": false
+    },
+    {
+     "id": 133,
+     "artist": "Yungeen Ace",
+     "title": "The Last One",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1hKthQph0LNRRKl35QIZJD",
+     "watchlist": false
+    },
+    {
+     "id": 441,
+     "artist": "Yvng Ev, NESTA",
+     "title": "Is It Too Late",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0O1jyMFXouC12sqc8FVVGZ",
+     "watchlist": false
+    },
+    {
+     "id": 158,
+     "artist": "ZIAN",
+     "title": "Say My Name",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4ZKnmITWbJpFUHVp9vZ4VZ",
+     "watchlist": false
+    },
+    {
+     "id": 453,
+     "artist": "Zia Victoria",
+     "title": "new year's kiss",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7mFjWEYOCaolF0EafTq9yQ",
+     "watchlist": false
+    },
+    {
+     "id": 149,
+     "artist": "Zo Trapalot",
+     "title": "The Chy Kid",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "",
+     "watchlist": false
+    },
+    {
+     "id": 100,
+     "artist": "badchieff",
+     "title": "HETZAAA",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7gMFi8OuuHWn52lGLOIQdE",
+     "watchlist": false
+    },
+    {
+     "id": 78,
+     "artist": "beslik, Chilly Gonzales, MusicByVCTRY",
+     "title": "LETZTE RUNDE",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0lUdzCtK9tyiNgVvwLUirk",
+     "watchlist": false
+    },
+    {
+     "id": 79,
+     "artist": "cherice",
+     "title": "jingle bells",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2NsR1CmSLTcOr0ZwirNNCd",
+     "watchlist": false
+    },
+    {
+     "id": 446,
+     "artist": "colby!",
+     "title": "Cigarette Daydreams",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5",
+     "watchlist": false
+    },
+    {
+     "id": 76,
+     "artist": "idolinjo",
+     "title": "DON QUIJOTE",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1REBeQA274pwrPllpXNlPV",
+     "watchlist": false
+    },
+    {
+     "id": 466,
+     "artist": "manifest",
+     "title": "TRALALA",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
+     "watchlist": false
+    },
+    {
+     "id": 75,
+     "artist": "pepino",
+     "title": "4k",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4YpH0nB8t5bsLAqBinG7jz",
+     "watchlist": false
+    },
+    {
+     "id": 97,
+     "artist": "skrt cobain",
+     "title": "Facecard",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1VBMooVhmwM0fXLwBsQDPT",
+     "watchlist": false
+    },
+    {
+     "id": 77,
+     "artist": "tosha",
+     "title": "SIDE EYE",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0VbfZv5kwCfMqIix53BVMZ",
+     "watchlist": false
+    },
+    {
+     "id": 454,
+     "artist": "violet",
+     "title": "First Time",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1sFquUokpPc1Ac74XrLwju",
+     "watchlist": false
+    },
+    {
+     "id": 430,
+     "artist": "whotfisarya",
+     "title": "THINK ABOUT US",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe",
+     "watchlist": false
+    },
+    {
+     "id": 181,
+     "artist": "zuriel.",
+     "title": "Halo - Acoustic",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0JQl8aLiAmBJoW9VpYFjTi",
+     "watchlist": false
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "count": 124,
+   "releases": [
+    {
+     "id": 206,
+     "artist": "102 Boyz",
+     "title": "Baggersee",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4vYuO5XHWsbw1thBMENWXb",
+     "watchlist": false
+    },
+    {
+     "id": 257,
+     "artist": "1504 Mutebaby",
+     "title": "Granny Spot",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/41xiUpw0HEvoG3hSFqCBi8",
+     "watchlist": false
+    },
+    {
+     "id": 207,
+     "artist": "18 Karat",
+     "title": "YAKARYDISS",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/21VuC9cZXHqh75g3CgaFSH",
+     "watchlist": false
+    },
+    {
+     "id": 285,
+     "artist": "Aaron Rowe",
+     "title": "What A Life",
+     "category": "pop",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg",
+     "watchlist": false
+    },
+    {
+     "id": 258,
+     "artist": "Additup, Sexyy Red, DaBaby",
+     "title": "Gangster Bxtch (feat. Sexyy Red & DaBaby)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/79ZJ0orSP1nFQosJf6G3fJ",
+     "watchlist": false
+    },
+    {
+     "id": 301,
+     "artist": "Alex Isley",
+     "title": "My Favorite Things",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2oOTUhL1ExKtD2WU0gnncj",
+     "watchlist": false
+    },
+    {
+     "id": 302,
+     "artist": "Alicia Keys, New York Vocal Collective",
+     "title": "If I Ain't Got You",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7ufWydTuZBdFVsy3Lk96QB",
+     "watchlist": false
+    },
+    {
+     "id": 209,
+     "artist": "Atay",
+     "title": "BADDIE ARABIYA",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6zKrgPDTx2XANgVToXqj3N",
+     "watchlist": false
+    },
+    {
+     "id": 259,
+     "artist": "BNYX®, Jack Harlow",
+     "title": "Motion (with Jack Harlow)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj",
+     "watchlist": false
+    },
+    {
+     "id": 210,
+     "artist": "Bantu Nation, THIZZY52, Jazeek, Luciano",
+     "title": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+     "watchlist": false
+    },
+    {
+     "id": 286,
+     "artist": "Bebe Rexha",
+     "title": "DIRTY BLONDE: CHEMICAL CUT",
+     "category": "pop",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90",
+     "watchlist": false
+    },
+    {
+     "id": 287,
+     "artist": "Bekkaa",
+     "title": "Alles bindet mich an dich",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2A3XZA5RhcwuhboPobiGzr",
+     "watchlist": false
+    },
+    {
+     "id": 303,
+     "artist": "Bien, Muni Long",
+     "title": "I'll Be Okay (Pt. 2)",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef",
+     "watchlist": false
+    },
+    {
+     "id": 314,
+     "artist": "Billy Joel",
+     "title": "Turnstiles (50th Anniversary Edition)",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg",
+     "watchlist": false
+    },
+    {
+     "id": 315,
+     "artist": "Blaqbonez",
+     "title": "NOMADINHO: 4TH PRIME DELUXE",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/53TaNdJdBXLariiuGXduOx",
+     "watchlist": false
+    },
+    {
+     "id": 211,
+     "artist": "Boondawg, Apsilon",
+     "title": "gotham",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ",
+     "watchlist": false
+    },
+    {
+     "id": 260,
+     "artist": "Busta Rhymes, J Dilla",
+     "title": "DILLAGENCE II (DELUXE)",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6LA8vtCWAxyB7hkpGxTYGq",
+     "watchlist": false
+    },
+    {
+     "id": 261,
+     "artist": "Chance the Rapper",
+     "title": "Coloring Book (10 Year Anniversary Edition)",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2rZwICWJaGEUwDiI35zuoX",
+     "watchlist": false
+    },
+    {
+     "id": 304,
+     "artist": "Chase Shakur",
+     "title": "katerpillaaa",
+     "category": "rnb",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7H8AhJOUkZeQ5x7laXk4NF",
+     "watchlist": false
+    },
+    {
+     "id": 262,
+     "artist": "Cochise",
+     "title": "OUT DA MUD",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3y8IJO05tRvJXBc1J1Mfcx",
+     "watchlist": false
+    },
+    {
+     "id": 289,
+     "artist": "Dean Lewis",
+     "title": "Yellow",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6MMWdhgZLkM6I0gcOZQSyi",
+     "watchlist": false
+    },
+    {
+     "id": 263,
+     "artist": "Dom Dirtee",
+     "title": "The Hardcore Composer 3",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6YkHbi8yJrO3J1HnNVPQs1",
+     "watchlist": false
+    },
+    {
+     "id": 213,
+     "artist": "Dorian",
+     "title": "Angst vor dir",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/449YCgCEULPNLPMkDS2cJX",
+     "watchlist": false
+    },
+    {
+     "id": 215,
+     "artist": "EN6O",
+     "title": "Old School Rap",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4ePFmK2oqYrJECYpdeJ0Qa",
+     "watchlist": false
+    },
+    {
+     "id": 216,
+     "artist": "ENKAY",
+     "title": "Morgen ist heute schon gestern",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5l2and7DgaUCCLp6Uikq90",
+     "watchlist": false
+    },
+    {
+     "id": 264,
+     "artist": "Eem Triplin, Smino",
+     "title": "WHAT YA NAME IS?",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/20VHi42zYP9TQjbTWMMXsa",
+     "watchlist": false
+    },
+    {
+     "id": 214,
+     "artist": "Einseinsfuenf, Venti, ceevon",
+     "title": "NEW YORK",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7tCAdntn0JiFDVz7J4ZhNT",
+     "watchlist": false
+    },
+    {
+     "id": 305,
+     "artist": "Emma Negrete",
+     "title": "Love in the Streets",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4QcjPhYWhZmkp8cmHtrkyr",
+     "watchlist": false
+    },
+    {
+     "id": 217,
+     "artist": "Eskiya",
+     "title": "Kader",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1SKECCw2pQKR55f49wwnjo",
+     "watchlist": false
+    },
+    {
+     "id": 218,
+     "artist": "Falschgeld",
+     "title": "Postkarte",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2RkfGHnMFkMsf91kT4tmq5",
+     "watchlist": false
+    },
+    {
+     "id": 219,
+     "artist": "Faroon",
+     "title": "Real is Rare",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4kef8DZLl1B8LB9wU0dry1",
+     "watchlist": false
+    },
+    {
+     "id": 220,
+     "artist": "FiNCH",
+     "title": "VERSOFFEN iST VERSOFFEN",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3DvW9bbTuK3nWUj7sKV1nP",
+     "watchlist": false
+    },
+    {
+     "id": 221,
+     "artist": "Finna",
+     "title": "WTF",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/60waPx1zulgKNlWPk6QIVn",
+     "watchlist": false
+    },
+    {
+     "id": 265,
+     "artist": "French Montana, Max B",
+     "title": "Best of Coke Boys 2026",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6CNNksCGUORGeDkTjKFWAH",
+     "watchlist": false
+    },
+    {
+     "id": 222,
+     "artist": "Gianni Suave",
+     "title": "GGG€LD",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/26g0r0H33MDRv4IDg6U4wB",
+     "watchlist": false
+    },
+    {
+     "id": 316,
+     "artist": "HUGEL",
+     "title": "Twenty One (Deluxe Edition)",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV",
+     "watchlist": false
+    },
+    {
+     "id": 317,
+     "artist": "HUGEL, A Boogie Wit da Hoodie, Gatano",
+     "title": "Faded",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC",
+     "watchlist": false
+    },
+    {
+     "id": 223,
+     "artist": "Haiyti",
+     "title": "Mein Freund",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6fFAdRGr193Sq1dyNCP7te",
+     "watchlist": false
+    },
+    {
+     "id": 224,
+     "artist": "Hvmodi",
+     "title": "Kaputte Jungs",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2cVUymCYdnayfQzEk5hVKY",
+     "watchlist": false
+    },
+    {
+     "id": 225,
+     "artist": "ISMA",
+     "title": "ENGEL SINGEN IM CHOR",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5KkK4WcphfjNdiuJ1iqTut",
+     "watchlist": false
+    },
+    {
+     "id": 290,
+     "artist": "Imagine Dragons, Lil Baby",
+     "title": "Don't Forget Where You Came From (feat. Lil Baby)",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx",
+     "watchlist": false
+    },
+    {
+     "id": 267,
+     "artist": "J. Cole",
+     "title": "4 Your Eyez Only (10th Anniversary Edition)",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy",
+     "watchlist": false
+    },
+    {
+     "id": 291,
+     "artist": "JADE, Lara Raj",
+     "title": "Angel Of My Dreams 222 (feat. Lara Raj of KATSEYE)",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1",
+     "watchlist": false
+    },
+    {
+     "id": 306,
+     "artist": "Jastin Martin",
+     "title": "7 months later...",
+     "category": "rnb",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je",
+     "watchlist": false
+    },
+    {
+     "id": 307,
+     "artist": "Jawan",
+     "title": "Spin",
+     "category": "rnb",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1LUbbQ3JSrZcSNCDGh5jb8",
+     "watchlist": false
+    },
+    {
+     "id": 226,
+     "artist": "Joje",
+     "title": "Yorckbrücken",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4RANkaxMTCk4PYgevmYOR0",
+     "watchlist": false
+    },
+    {
+     "id": 268,
+     "artist": "Juice WRLD",
+     "title": "K Like A Russian",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR",
+     "watchlist": false
+    },
+    {
+     "id": 228,
+     "artist": "Jurij Gold, Jero19",
+     "title": "4Uhr30 Freestyle",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0Hx3B3qmljAhpylUPKpZ5B",
+     "watchlist": false
+    },
+    {
+     "id": 229,
+     "artist": "Juse Ju",
+     "title": "Was ist mit dem Doggo",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/69yspPZhBkZ5U11k7Hjql8",
+     "watchlist": false
+    },
+    {
+     "id": 318,
+     "artist": "Justice, Grand Theft Auto VI",
+     "title": "Grand Theft Auto VI: Original Score",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF",
+     "watchlist": false
+    },
+    {
+     "id": 292,
+     "artist": "Kameron Marlowe",
+     "title": "Never Said Goodbye",
+     "category": "pop",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht",
+     "watchlist": false
+    },
+    {
+     "id": 319,
+     "artist": "Keaton Henson",
+     "title": "Versions",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/21JYofchLChXCaPZkuznEZ",
+     "watchlist": false
+    },
+    {
+     "id": 308,
+     "artist": "Kehlani",
+     "title": "Kehlani, Live from Blue Note LA",
+     "category": "rnb",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd",
+     "watchlist": false
+    },
+    {
+     "id": 230,
+     "artist": "Kenny",
+     "title": "Kenny Kerosin",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5ds36LRXl5T1fNLRvWe7pH",
+     "watchlist": false
+    },
+    {
+     "id": 231,
+     "artist": "Kianush",
+     "title": "TelVision |||",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1EXIAY3jNtUwAiTcfGvb1I",
+     "watchlist": false
+    },
+    {
+     "id": 320,
+     "artist": "Kid Cudi, RAGER",
+     "title": "VISIONS IN THE NIGHT",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0",
+     "watchlist": false
+    },
+    {
+     "id": 269,
+     "artist": "Larry June, Jake One",
+     "title": "A Morning Walk",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm",
+     "watchlist": false
+    },
+    {
+     "id": 232,
+     "artist": "Leo Kaminski",
+     "title": "von der leyen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7o2MTlgd2DV30mAQhpw5iv",
+     "watchlist": false
+    },
+    {
+     "id": 293,
+     "artist": "Leoniden",
+     "title": "dear life",
+     "category": "pop",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2QSMJz9YJhlvpp4yjZXOPY",
+     "watchlist": false
+    },
+    {
+     "id": 294,
+     "artist": "Leony",
+     "title": "I Love Myself",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/66VP3YBd30ymDum7fquO50",
+     "watchlist": false
+    },
+    {
+     "id": 233,
+     "artist": "Liaze",
+     "title": "MEIN (SO HIGH)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7pxZQquqbtQmxlhy0qB9N4",
+     "watchlist": false
+    },
+    {
+     "id": 270,
+     "artist": "Lil Novi",
+     "title": "Kim Possible",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2yXhhQLfJTwySOq47859CI",
+     "watchlist": false
+    },
+    {
+     "id": 234,
+     "artist": "Lucio101, Nizi19, 1019",
+     "title": "1019 Vol. 2",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/28uPezA1UAlqjKLnfZxQo1",
+     "watchlist": false
+    },
+    {
+     "id": 295,
+     "artist": "Lucy Spraggan",
+     "title": "What A Time To Be Alive",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/54f0YjdW6i4ixgfIc0Y4jf",
+     "watchlist": false
+    },
+    {
+     "id": 271,
+     "artist": "Luh Nae, KARRAHBOOO",
+     "title": "On The Flo",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1QsZfwuQ2facIZqujHYwls",
+     "watchlist": false
+    },
+    {
+     "id": 274,
+     "artist": "MIKE",
+     "title": "Mt. Misery",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7FWrGVyFw1mCsNUxffwAt4",
+     "watchlist": false
+    },
+    {
+     "id": 238,
+     "artist": "MORGEN, Jaill",
+     "title": "EISBLOCK",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1qdWIyCee84ISeofDSIqQf",
+     "watchlist": false
+    },
+    {
+     "id": 235,
+     "artist": "Magdalena, Kida",
+     "title": "Waschmaschine",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI",
+     "watchlist": false
+    },
+    {
+     "id": 272,
+     "artist": "MexikoDro",
+     "title": "STAR",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1DRBjJdD9okO3bsuV9Olk3",
+     "watchlist": false
+    },
+    {
+     "id": 236,
+     "artist": "Mo Douzi",
+     "title": "LIGHT IT UP",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3l1GknXejNiYzljtRJOnlv",
+     "watchlist": false
+    },
+    {
+     "id": 237,
+     "artist": "Monet192",
+     "title": "Alles wird gut",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7jLJW2MMWzs0IJZeOrUm71",
+     "watchlist": false
+    },
+    {
+     "id": 321,
+     "artist": "Mr Eazi",
+     "title": "Sugar Daddy",
+     "category": "weitere",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl",
+     "watchlist": false
+    },
+    {
+     "id": 322,
+     "artist": "No Limit, Tiakola, Burna Boy, Skread",
+     "title": "Hello",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw",
+     "watchlist": false
+    },
+    {
+     "id": 296,
+     "artist": "Noah Kahan",
+     "title": "Live From The Great Divide",
+     "category": "pop",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4eHk96hxicH4Av7NKLh72e",
+     "watchlist": false
+    },
+    {
+     "id": 275,
+     "artist": "NonoRacks",
+     "title": "Rack Running",
+     "category": "us-rap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4fgbW0d5YPaXYVOyhLVXn7",
+     "watchlist": false
+    },
+    {
+     "id": 239,
+     "artist": "Noé jr",
+     "title": "Familientreffen",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7IaCbpBKbNeiBi4NnFYPuU",
+     "watchlist": false
+    },
+    {
+     "id": 297,
+     "artist": "Oh Wonder",
+     "title": "Smiling",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM",
+     "watchlist": false
+    },
+    {
+     "id": 323,
+     "artist": "Oklou, Rob",
+     "title": "In Waves (Original Soundtrack)",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2FCAXA3lETTATEtTe6GxSL",
+     "watchlist": false
+    },
+    {
+     "id": 276,
+     "artist": "Ozer",
+     "title": "Guilt",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5c8mpvKDwp2APly9y2dU80",
+     "watchlist": false
+    },
+    {
+     "id": 324,
+     "artist": "Ozzy Osbourne, Black Sabbath",
+     "title": "Back To The Beginning (Live)",
+     "category": "weitere",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0LGbZSBpDKm80Uv6gCA3n0",
+     "watchlist": false
+    },
+    {
+     "id": 240,
+     "artist": "PA Sports",
+     "title": "TUT MIR LEID",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0EoWFeez2In3cbaPkohhSG",
+     "watchlist": false
+    },
+    {
+     "id": 241,
+     "artist": "Paves 16",
+     "title": "Perfekt <3",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3irPLXumaMxDrYWUyh0pb5",
+     "watchlist": false
+    },
+    {
+     "id": 242,
+     "artist": "Peat",
+     "title": "Der große Wurf",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1ACKUF0dnCoOd77RJsDIv4",
+     "watchlist": false
+    },
+    {
+     "id": 277,
+     "artist": "Post Malone",
+     "title": "Stoney (10 Year Anniversary)",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt",
+     "watchlist": false
+    },
+    {
+     "id": 243,
+     "artist": "Pouma",
+     "title": "VERGESSE NICHT",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3BzEzqSoYL1Isr9llKHSlR",
+     "watchlist": false
+    },
+    {
+     "id": 309,
+     "artist": "Prince",
+     "title": "3121 (Expanded Edition)",
+     "category": "rnb",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5Gj6SZqTqYVwjFVPYX9ac3",
+     "watchlist": false
+    },
+    {
+     "id": 278,
+     "artist": "Pz'",
+     "title": "Miami Heat",
+     "category": "us-rap",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4xkV6KSEkhNugKG1E4B6tX",
+     "watchlist": false
+    },
+    {
+     "id": 310,
+     "artist": "Qui, TheARTI$t",
+     "title": "Come Inside",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3",
+     "watchlist": false
+    },
+    {
+     "id": 244,
+     "artist": "Ra'is, NGEE",
+     "title": "Nur für dich",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6QlIk495LYrb3Xkq6TQdNH",
+     "watchlist": false
+    },
+    {
+     "id": 279,
+     "artist": "Ray Vaughn",
+     "title": "Who Are You",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2p5MB7XfH8vnit6RR7QZPn",
+     "watchlist": false
+    },
+    {
+     "id": 325,
+     "artist": "Rich The Kid, Rema",
+     "title": "When I Go",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2vt1RvKm83giUg0pdoknj2",
+     "watchlist": false
+    },
+    {
+     "id": 245,
+     "artist": "Ricky Rich",
+     "title": "Dalal",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4Ppq9t3vl5mCfjTizwxZHT",
+     "watchlist": false
+    },
+    {
+     "id": 280,
+     "artist": "Ro$ama",
+     "title": "Lump Sums",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/7c6EkRHDvA3RQUgbxkPCYE",
+     "watchlist": false
+    },
+    {
+     "id": 246,
+     "artist": "Rosc",
+     "title": "50 Clips",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4g5ivmySnBIKAIGxqN6urz",
+     "watchlist": false
+    },
+    {
+     "id": 247,
+     "artist": "Scro",
+     "title": "See Me",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/3p7bIVjNYOeNrAUTVpDUWf",
+     "watchlist": false
+    },
+    {
+     "id": 326,
+     "artist": "Silent Addy, Skillibeng, Shenseea, Disco Neil",
+     "title": "Lowkey (with Skillibeng & Shenseea)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy",
+     "watchlist": false
+    },
+    {
+     "id": 248,
+     "artist": "Soufian, SOTT",
+     "title": "Pyramiden",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5czzt0bHLt3eFjO0Fx2aIm",
+     "watchlist": false
+    },
+    {
+     "id": 282,
+     "artist": "Stove God Cooks, Swizz Beatz, Pusha T",
+     "title": "Stained Ceilings (Part 2)",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0VGoqrhXWU1Rcz022nxPQo",
+     "watchlist": false
+    },
+    {
+     "id": 327,
+     "artist": "Tempoe, OMAH LAY, Victony",
+     "title": "LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+     "category": "weitere",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW",
+     "watchlist": false
+    },
+    {
+     "id": 328,
+     "artist": "Teni",
+     "title": "Teni's Party Pack",
+     "category": "weitere",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6BogBKQ1IauGUWQNT27XmQ",
+     "watchlist": false
+    },
+    {
+     "id": 298,
+     "artist": "The Chainsmokers",
+     "title": "I Will Wait For You",
+     "category": "pop",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex",
+     "watchlist": false
+    },
+    {
+     "id": 299,
+     "artist": "The Kid LAROI",
+     "title": "TEARS IN THE SNOW (CHRISTMAS WITHOUT U)",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ",
+     "watchlist": false
+    },
+    {
+     "id": 311,
+     "artist": "Tone Stith",
+     "title": "THE EDGE (Deluxe Version)",
+     "category": "rnb",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L",
+     "watchlist": false
+    },
+    {
+     "id": 300,
+     "artist": "Twenty One Pilots",
+     "title": "Supercycle (Live)",
+     "category": "pop",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/26ETvB9crt4Fl9BwiAQAO4",
+     "watchlist": false
+    },
+    {
+     "id": 312,
+     "artist": "USHER",
+     "title": "On Me",
+     "category": "rnb",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM",
+     "watchlist": false
+    },
+    {
+     "id": 250,
+     "artist": "Vokuz, SIL3A",
+     "title": "Geld zählen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/1K90m0Ev3FNws4VYc4iTKP",
+     "watchlist": false
+    },
+    {
+     "id": 283,
+     "artist": "Wale",
+     "title": "everything is a lot (still). [Deluxe]",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/09kR3Vl4p0jshX9NILVkfb",
+     "watchlist": false
+    },
+    {
+     "id": 329,
+     "artist": "Wyclef Jean, 1Panic",
+     "title": "One Night In Kingston - Quantum Leap, Vol. 3",
+     "category": "weitere",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2Zu2JHBSlEFNPfOm1f9SdO",
+     "watchlist": false
+    },
+    {
+     "id": 251,
+     "artist": "Xoro",
+     "title": "Ca$hflow",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2eSLGSPqtvsFbiRO6k1AXV",
+     "watchlist": false
+    },
+    {
+     "id": 253,
+     "artist": "Yosho",
+     "title": "kaff",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/52VEGmDFBP7RJQA21pfaJx",
+     "watchlist": false
+    },
+    {
+     "id": 254,
+     "artist": "ZAH1DE",
+     "title": "Zahide Allein zu Haus",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7xbfFeNmQRgEovF4MPUZ12",
+     "watchlist": false
+    },
+    {
+     "id": 313,
+     "artist": "Zacari",
+     "title": "Okami",
+     "category": "rnb",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6ki7Cj5LQzFpxGtDQeS0Kg",
+     "watchlist": false
+    },
+    {
+     "id": 208,
+     "artist": "amelie, Danju",
+     "title": "???",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/2tEak8x0iooxA28Wywnd4U",
+     "watchlist": false
+    },
+    {
+     "id": 212,
+     "artist": "capré",
+     "title": "Meine Town",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/34fcKYJJsoCe3UAFoBNi4Q",
+     "watchlist": false
+    },
+    {
+     "id": 288,
+     "artist": "cara",
+     "title": "weißhausstraße",
+     "category": "pop",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5qznOKDbcE5nYhDLK3kZsZ",
+     "watchlist": false
+    },
+    {
+     "id": 266,
+     "artist": "gxthestallion",
+     "title": "TRAPDUMP",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0ciA9nAjdbQBhEIVTmIPZB",
+     "watchlist": false
+    },
+    {
+     "id": 227,
+     "artist": "jules",
+     "title": "bitch",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0V1Da1sJZ4FMkA3rjFbctn",
+     "watchlist": false
+    },
+    {
+     "id": 273,
+     "artist": "mgk, Doe Boy",
+     "title": "06 Cleveland",
+     "category": "us-rap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/0wCcjQdmvk5gbOt6MCudKB",
+     "watchlist": false
+    },
+    {
+     "id": 281,
+     "artist": "sosocamo",
+     "title": "apex",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2TUqUegWtSC2qCGwFrAt2n",
+     "watchlist": false
+    },
+    {
+     "id": 249,
+     "artist": "vini baby, Kevin Cool",
+     "title": "Club Allein",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/5YBfrymHmGGPThK7op20RO",
+     "watchlist": false
+    },
+    {
+     "id": 284,
+     "artist": "xaviersobased",
+     "title": "Mo Control aka Moken Trol",
+     "category": "us-rap",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/2Rk8vPHZ8CR33F5CeRMd22",
+     "watchlist": false
+    },
+    {
+     "id": 252,
+     "artist": "yara",
+     "title": "Ost nach West",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4iR6jwX8JSMrkNdcbwdb38",
+     "watchlist": false
+    },
+    {
+     "id": 255,
+     "artist": "zara",
+     "title": "übel",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6UJ3tNZCe0LkdmrhPlFcOT",
+     "watchlist": false
+    },
+    {
+     "id": 256,
+     "artist": "zlato1.5, PJER",
+     "title": "Akku Trash",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/3wVtpHDEGMOxAAAgspRwi0",
+     "watchlist": false
+    }
+   ]
+  }
+ ]
+}
