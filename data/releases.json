@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 1,
+ "dataVersion": 2,
  "generatedAt": "2026-12-25T19:52:41.732Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -25,7 +25,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7n5eHiIENi4XgJ1hydFKyy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02143bb30d147ac5bbc1d7f8fc"
     },
     {
      "id": 368,
@@ -35,7 +36,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6hMafTodSb1TezSe7J9S65",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02055404d338b6f36c682655ba"
     },
     {
      "id": 348,
@@ -45,7 +47,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5AuBFWW1QsYs9GaWNEB6GV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ab95f1b74c5867ceb31ab5b"
     },
     {
      "id": 412,
@@ -55,7 +58,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2VLa0kjxf5Byq5jnZp2MIX",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02137746a4458bfa255ab3aefa"
     },
     {
      "id": 403,
@@ -65,7 +69,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7oRnf1V1nyXORGEWNzWLvB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02df6d3dd14f55726ded4db38d"
     },
     {
      "id": 54,
@@ -75,7 +80,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0PubfG9M3wDW3ExKcxjk0T",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028ef62ed6c8c8f77af88c5d90"
     },
     {
      "id": 4,
@@ -85,7 +91,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3qbqazq7nbbDA4Sdq9apyu",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a033b9c49fe8f2b90171aeee"
     },
     {
      "id": 359,
@@ -95,7 +102,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/2SjbMwViHkAOtI5GzR30b3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0266a2b7efaa2ebd20325d4511"
     },
     {
      "id": 378,
@@ -105,7 +113,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/5lS8us9RtxcMd2QgDcIT46",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0220a2d272aea4898db39d29fa"
     },
     {
      "id": 333,
@@ -115,7 +124,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/77ApPxxJ0syj4nGAx8fPQ9",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024190ad898ffb89f5aa866a55"
     },
     {
      "id": 382,
@@ -125,7 +135,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/6qGzp0hJAeggsvfG32U42m",
-     "watchlist": true
+     "watchlist": true,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0f2895a08b5b338bdc7b8f8"
     },
     {
      "id": 330,
@@ -135,7 +146,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3J707OjlNg9UR47MTAIO9o",
-     "watchlist": true
+     "watchlist": true,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025fee0d784e89cf75b6301382"
     },
     {
      "id": 361,
@@ -145,7 +157,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0Rc7tX4HBrojfSXjddlfLg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a882b1656d3530af53fef746"
     },
     {
      "id": 2,
@@ -155,7 +168,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6xOXXUwDUDKhy8pvfJzm50",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025b1549d0f2d55d70c21b1207"
     },
     {
      "id": 405,
@@ -165,7 +179,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0QoCwQU6ai6qGTakhme1Sa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0009faa2f4296ddac5d7f5d"
     },
     {
      "id": 29,
@@ -175,7 +190,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5eXddVzpiloER4OLUsNYKa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0212996c1b9d765d7708f66d30"
     },
     {
      "id": 395,
@@ -185,7 +201,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/3OJHWzGfJgOETBSvdom9Tw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b40f534cfb44cc0299b0b6e"
     },
     {
      "id": 353,
@@ -195,7 +212,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2AD7XuybhQJvmhSa0ex7R9",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e5472c721a6edebb22d399f0"
     },
     {
      "id": 383,
@@ -205,7 +223,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/0tGVH4upj7JzP4Ghuktzkf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ca98b0d8b4a3c782bcf3b5"
     },
     {
      "id": 384,
@@ -215,7 +234,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/334Wre3YCk0tns8IjslWJt",
-     "watchlist": true
+     "watchlist": true,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ca98b0d8b4a3c782bcf3b5"
     },
     {
      "id": 44,
@@ -225,7 +245,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6diryvMcIclTm2HopFg0QU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023b2f91ed081944b598d01651"
     },
     {
      "id": 410,
@@ -235,7 +256,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4rx0xcFRjSbg64lcA2YiZ5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4c340bc2cb77e1b4c627118"
     },
     {
      "id": 337,
@@ -245,7 +267,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0bo1esRcY72bU3d9QpEy5W",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cbe19f9d5c441627d7501cee"
     },
     {
      "id": 56,
@@ -255,7 +278,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0Wqn6lhO7jxvqs2Ktrikbf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d730230c4ef41ca450fa79e3"
     },
     {
      "id": 357,
@@ -265,7 +289,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4F7AxAAlzCqmVxol495t9v",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c03cc1048a65761e534d5eb"
     },
     {
      "id": 416,
@@ -275,7 +300,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2mOwSaZSnP8SjfccP9knLV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0292b41ab09b44bc0153ec8bb3"
     },
     {
      "id": 370,
@@ -285,7 +311,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2l6MNdIon2o2ClgxwnFYnE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0252691fb7341d7e103cce85fe"
     },
     {
      "id": 339,
@@ -295,7 +322,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1awuyNWHw9FL2p3Tr8l6mD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec3c751c60b8bde93564208a"
     },
     {
      "id": 9,
@@ -305,7 +333,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5jPnEMftNqA2Yugs20aXYM",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02206a97e67051ef514988fc8f"
     },
     {
      "id": 347,
@@ -315,7 +344,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/2u1toEQKR2Fjotv1mrIDtj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02257f69a0612838b39ce8a4ac"
     },
     {
      "id": 8,
@@ -325,7 +355,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2uSOHJeAGY1Hdzneo201Mu",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02841e922ccf9e3e7da73cbafc"
     },
     {
      "id": 396,
@@ -335,7 +366,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4MPmcI4aVIYLV4cWLzBEJF",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0207d1743915d00d09abc0a461"
     },
     {
      "id": 342,
@@ -345,7 +377,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7FAd5PRD0KF32Vm61D08m0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0479273d76394cf1ce42000"
     },
     {
      "id": 407,
@@ -355,7 +388,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/45sT9Rk426Mm7ww2N7Mgrj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bc31ca1bbdd4746a7f5bfba8"
     },
     {
      "id": 37,
@@ -365,7 +399,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/46LT61CgA2oXqeTXIFtITZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0227e1427128194c7e814960ad"
     },
     {
      "id": 417,
@@ -375,7 +410,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1SHDT3uCA5T3FkXBrFe2tt",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e78608b87a6549316196563"
     },
     {
      "id": 45,
@@ -385,7 +421,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/6oYP9qa5fL191iVfthezcO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d0e2431b7b4fe1c98998f64f"
     },
     {
      "id": 390,
@@ -395,7 +432,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027e19615aa35fa4a63caf6fd6"
     },
     {
      "id": 400,
@@ -405,7 +443,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a822fa3c0c4bfd86458531f"
     },
     {
      "id": 406,
@@ -415,7 +454,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2Jn2o6esOIiH2p9PsZX4Ib",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0288c00d4b76534a2793da6291"
     },
     {
      "id": 48,
@@ -425,7 +465,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2b3OF4HMvEiRPna1wIhEro",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9a5017369159840a690cb27"
     },
     {
      "id": 334,
@@ -435,7 +476,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0cWDqTDBwEC5MlOvGjQqMw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02085166a558ee63d3629fd64a"
     },
     {
      "id": 377,
@@ -445,7 +487,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/66AKYwAC5b1lJVXajXJAsA",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023d778b3b25f0d6424d4b0ab6"
     },
     {
      "id": 38,
@@ -455,7 +498,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3VK3UpoLykzztrDjO46EHr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f4e0f510ccc2d54df4136f9e"
     },
     {
      "id": 351,
@@ -465,7 +509,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1g4ICICkzGjNh18oD99JyJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e02d93916b958a4a51d430aa"
     },
     {
      "id": 34,
@@ -475,7 +520,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4fpBBk3ZxWK5piNmC0yxFf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0218b8913654f8d72aa5c21c3a"
     },
     {
      "id": 5,
@@ -485,7 +531,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/0fXyD6sGYLWPgcD4O96npL",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd06baff4add91a23d01cc9e"
     },
     {
      "id": 375,
@@ -495,7 +542,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4aQSkGYgjtjkj6SH6uKQf6",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025953897753fe3757ef4a37a1"
     },
     {
      "id": 358,
@@ -505,7 +553,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1EbuWR9R5dssUK5bdB00E0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02307e30f270f409b110e21e9f"
     },
     {
      "id": 16,
@@ -515,7 +564,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4tP24sHsA5SKwVUE0XO76A",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024aca0a556a0458a84f51528a"
     },
     {
      "id": 367,
@@ -525,7 +575,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7uhtPHuXYk69hypq59c4dE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02034876edac0bf3c0e4a81054"
     },
     {
      "id": 340,
@@ -535,7 +586,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0sYUoMKWmsFPc2LSX7awVN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e534a8037f17cc4b181588c8"
     },
     {
      "id": 6,
@@ -545,7 +597,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/4tclaf6iT1RKadPJGyKIEL",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a52e21fb5ea09422a312fc0c"
     },
     {
      "id": 389,
@@ -555,7 +608,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0JkbHAdZRNOYOIurURM1Qg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028ee5e44139f7470549cc98c7"
     },
     {
      "id": 40,
@@ -565,7 +619,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/24EXF7O3OcJmVLJxclKpOO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027521d2adf6a099bdb6a06d67"
     },
     {
      "id": 21,
@@ -575,7 +630,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/5RlcAtzGs3ZkN5andG9dEx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fa94d161b2f9811c7020b564"
     },
     {
      "id": 14,
@@ -585,7 +641,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3AAfO0pK2Pzml40cUHrV6Z",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028096022d3c8c897fe8053f98"
     },
     {
      "id": 354,
@@ -595,7 +652,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1fgZz30NTAijULNQLicG1M",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0254d37bd11aaa0fc45d9a269e"
     },
     {
      "id": 52,
@@ -605,7 +663,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/5HFukIiqjMl0A8boKBxdQg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027913aa037e5cc49b907cdc01"
     },
     {
      "id": 349,
@@ -615,7 +674,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0BhnIaggV4gvItcNKCveOQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255a3039a17972060d1116906"
     },
     {
      "id": 18,
@@ -625,7 +685,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4zmCP2UKZUycz7dGr6NdLq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022671bded4d168d3b9e2d9308"
     },
     {
      "id": 401,
@@ -635,7 +696,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4NphE5YECpIXNRjEBGXF91",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dbb88be2b024ec42b16d810a"
     },
     {
      "id": 12,
@@ -645,7 +707,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5I4mb3C2sQMxCBpDJGbofb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c4fbf206d6fe9b8932d20192"
     },
     {
      "id": 355,
@@ -655,7 +718,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0oXXfFh4AQR9d3XOkA3RhH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aa9b2cb4456c2f2d542083da"
     },
     {
      "id": 13,
@@ -665,7 +729,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6tZdSFTXaZGH9FHADtXKRV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f81598a6713f5562bcc8ec4"
     },
     {
      "id": 394,
@@ -675,7 +740,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/41bM8nTtg2yLT3j8uMup4k",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02edd83acb5c14800013c5dd96"
     },
     {
      "id": 49,
@@ -685,7 +751,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/76KILovyP09fb9rVOzII2x",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce35f581c1b521eca8e027bf"
     },
     {
      "id": 53,
@@ -695,7 +762,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4QPSG9YoEkiZ3sQEUW6yPI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02072dcfb328297e6da2a1a74e"
     },
     {
      "id": 343,
@@ -705,7 +773,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4urfYh82gM0nlcX5YgTNhn",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025c72f59e818c4426052310cc"
     },
     {
      "id": 385,
@@ -715,7 +784,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6UIsrZp7i5OuiKSGBYGb9y",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e9f47b58f1c4d95566df840d"
     },
     {
      "id": 332,
@@ -725,7 +795,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7bB0zj9vwUzkt1mKqI2ivW",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0a640d398f43bb28bebe2c1"
     },
     {
      "id": 352,
@@ -735,7 +806,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1pBUPqf7gzWVqUlf5hs7Y2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025fed1ca95564ba3e87fe99dd"
     },
     {
      "id": 335,
@@ -745,7 +817,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3CQWQVat5vkqLTFxSxOcJf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023386a51fbb1c3893f9ef40c4"
     },
     {
      "id": 1,
@@ -755,7 +828,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4n2e6ZFlTUhXgriy88PrBT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023c1c2a50afe54c51388acfda"
     },
     {
      "id": 344,
@@ -765,7 +839,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1QjWM5F2I1s6RffYtCLIVT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026cd09f954d274c1b071d37f2"
     },
     {
      "id": 338,
@@ -775,7 +850,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5SiMLU420kYSrjLtziqycN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a6f3122d299b040a7b5a779b"
     },
     {
      "id": 331,
@@ -785,7 +861,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3RRRTO5O5Qo7pE46E1CHnN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0277f556c2b797ae75cf6fcce6"
     },
     {
      "id": 409,
@@ -795,7 +872,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/05YSfdgLvtwcdU9tXaK6ew",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0271bb29831c2db95025be9824"
     },
     {
      "id": 51,
@@ -805,7 +883,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5JtIfwfSFOGV7trFPThZrW",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c2a144844683a3e0d8552c66"
     },
     {
      "id": 55,
@@ -815,7 +894,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4FAVa1zv4ztMo1wsmC7Cnf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c506aaf63f6f8213df9ae594"
     },
     {
      "id": 391,
@@ -825,7 +905,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0crB7Hl7U2D8CigaAmlC3Z",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021ba6631892a8c2c08cf5c02c"
     },
     {
      "id": 15,
@@ -835,7 +916,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2SR95rjtZTmLlJhUXnj9KE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029fc878d19ff377b37fc123f6"
     },
     {
      "id": 404,
@@ -845,7 +927,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3HZfnHvQQX0sFb2c9N9soi",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02566c23125b4c2cb1586288ab"
     },
     {
      "id": 365,
@@ -855,7 +938,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/286oaSIRkI84FjUYYpglv2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c56458279d29410f7814986e"
     },
     {
      "id": 27,
@@ -865,7 +949,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/22iUGrLtMci8e8LE2pIj6x",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027947768d4abc77c126f07b1e"
     },
     {
      "id": 3,
@@ -875,7 +960,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1YuNgD5lHLUP45I1bWH0EQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb261d1fd8d5912fb9fcb07e"
     },
     {
      "id": 41,
@@ -885,7 +971,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0QImpiPi8pMx3B5Ovn3w7F",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026522777952c8bd28507fee06"
     },
     {
      "id": 31,
@@ -895,7 +982,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7xxtjKhGsYCcyPh5B1aHin",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025ec38c65bd6deec4491b664c"
     },
     {
      "id": 387,
@@ -905,7 +993,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5ZwcNYp9tO74n4L2IamfU7",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f904eb30ba5afc9b28f94c5e"
     },
     {
      "id": 28,
@@ -915,7 +1004,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1BCWSudQGW5aXXQUtZUPyC",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b6b58ad2cd1ebe747eabf620"
     },
     {
      "id": 42,
@@ -925,7 +1015,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1rsf96UGjorA71WNsUPQxV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02585af61da211fe9030631284"
     },
     {
      "id": 414,
@@ -935,7 +1026,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6UyQEtrdEsCdd8ADAahRrA",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02910ae3ba3bbce30d2fd9c3c8"
     },
     {
      "id": 380,
@@ -945,7 +1037,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3XmwAZpIMNpTJy8faw3ajD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02706ab55cf3e8cb64efb0ccba"
     },
     {
      "id": 46,
@@ -955,7 +1048,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7KIWFR4GDpVYEiZmm5NPKN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0287b714e881fa2fb865ebd95f"
     },
     {
      "id": 393,
@@ -965,7 +1059,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/55qpabVO4a5KO8CMjymo6z",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c68cc15b2c28fcaae1727579"
     },
     {
      "id": 356,
@@ -975,7 +1070,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4TDH0VFNsRZwGV4gZj4mp3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e77c7ceb84f759c0870f1582"
     },
     {
      "id": 374,
@@ -985,7 +1081,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/78DbS7IPaEoJjZUqnyoiOw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02732e9ce08bfe36526fe9f035"
     },
     {
      "id": 369,
@@ -995,7 +1092,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5Bs00wW9Gt75hUHaBHgLVy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f78f8164e101658ce5b098cd"
     },
     {
      "id": 415,
@@ -1005,7 +1103,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5pZXB2ERAIPjCjtaL2FwNo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02635037e5cda14b0983c62648"
     },
     {
      "id": 30,
@@ -1015,7 +1114,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3WCyNbxkxKaVEO7CMM3Ce0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281559cab69a090b4d9005ece"
     },
     {
      "id": 35,
@@ -1025,7 +1125,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/37aR2KywZjIKuF4GdNfUXu",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02847c13af67476a2dac6223b4"
     },
     {
      "id": 402,
@@ -1035,7 +1136,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5z6uMm54evz5omGwWdCUwV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c36ba47b6a9c0992c575bb87"
     },
     {
      "id": 392,
@@ -1045,7 +1147,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4Mu94fRjdSBRAMvNTTsXRW",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b9155e45066848a613bd631f"
     },
     {
      "id": 7,
@@ -1055,7 +1158,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/43i9wUE6cJDNLRTPA5nXko",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e11af9bc103f62db8ee3f26c"
     },
     {
      "id": 11,
@@ -1065,7 +1169,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0TWznn4clAK8zmUIRILzVR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd6daed06cc7662bf8e55c8f"
     },
     {
      "id": 371,
@@ -1075,7 +1180,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2wQ7cWu6oa9bAdkKcJlzez",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f8136f5b8ab7ead7829db10"
     },
     {
      "id": 47,
@@ -1085,7 +1191,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/7HALnKZiW9O0rTflceU4GJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1ddfa6b6e82d4db673bf324"
     },
     {
      "id": 23,
@@ -1095,7 +1202,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/5p4lVhY1Vg8YXyn8RMH8o4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02364e58bb477d8b90da0aa1ae"
     },
     {
      "id": 388,
@@ -1105,7 +1213,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6N7qZet0sRxVfzXzYqEBYK",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02637b61ca7ff6a027129bab26"
     },
     {
      "id": 418,
@@ -1115,7 +1224,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4mBeACCBW7xclgZqIUMbDR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0220351f3897f22fc80a800c20"
     },
     {
      "id": 413,
@@ -1125,7 +1235,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1O8WgqA8k2P18l0siPUxAT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ab0681484e3cd298c20b3795"
     },
     {
      "id": 26,
@@ -1135,7 +1246,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/635tvIEMIn49EXELlkuDmB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd687c46451264bbf6991fcc"
     },
     {
      "id": 32,
@@ -1145,7 +1257,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6jiQIEdG85KPl4SyasPUZZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db853aee39570d2ebb0a4f91"
     },
     {
      "id": 43,
@@ -1155,7 +1268,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1V6A9nPbZP5ssj01xPg6aE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d71e147ce4b8e3a5a701c6df"
     },
     {
      "id": 50,
@@ -1165,7 +1279,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2Oi0NucymnYqAWkW8IKp1o",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025378226d88ab9a09d2940033"
     },
     {
      "id": 386,
@@ -1175,7 +1290,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5bP4wf2SLimPEaaNZoqAOX",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02509e44756717daf9f0ffc16b"
     },
     {
      "id": 350,
@@ -1185,7 +1301,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6wcZSFhgH2mDjiWBZLEmQK",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025700cd9700cc51478d2e5555"
     },
     {
      "id": 10,
@@ -1195,7 +1312,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3h5Xkciazwu8yNtpnGx7mR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02df1d0bd58efa0f745c2d2b74"
     },
     {
      "id": 381,
@@ -1205,7 +1323,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d3185e46b03c243f60ce53"
     },
     {
      "id": 22,
@@ -1215,7 +1334,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/1s0QMDEPuoCCBIeaOxSj8I",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b5ebef8e586d3587c7b87c18"
     },
     {
      "id": 20,
@@ -1225,7 +1345,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/28FgsZZxPoeakUAQRt3t7s",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f6030250fddd82bc73f157b1"
     },
     {
      "id": 345,
@@ -1235,7 +1356,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7dH5ZE4SqM75UtoRwVputr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c099f1559016068ab4eea55a"
     },
     {
      "id": 398,
@@ -1245,7 +1367,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02440a6d463f00647ad8c6c7c3"
     },
     {
      "id": 341,
@@ -1255,7 +1378,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0YIpREXCFe4GSBsQPokEeJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d79dd7f5249c024611d3839a"
     },
     {
      "id": 346,
@@ -1265,7 +1389,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/05HcZt1Ao8d4mt4oCfVbiZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02287170f4453923c47819147b"
     },
     {
      "id": 39,
@@ -1275,7 +1400,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/76BBMXZi6X4OQv3OinyJOJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029d2388597829388b30fd1e6d"
     },
     {
      "id": 36,
@@ -1285,7 +1411,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/1gjfZhLOZF74Of4W8QavqE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213b3c6fe4164197616c5b9bb"
     },
     {
      "id": 336,
@@ -1295,7 +1422,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0ltHYt5FZuXqG1N0EIREMj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fa81e62a8202dd25568f641"
     },
     {
      "id": 397,
@@ -1305,7 +1433,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5m6ebOJf4BnDiDWlqfSmhV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bdbb59f10d331692986d190c"
     },
     {
      "id": 376,
@@ -1315,7 +1444,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2XqO4zt2kU0YUkZfyGYAzE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ee3bfe233e09df75a182efb"
     },
     {
      "id": 364,
@@ -1325,7 +1455,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0vuHWx9QED7KG3Qk1lBzgE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027924fb779e0d268fe0afe01b"
     },
     {
      "id": 362,
@@ -1335,7 +1466,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1kh4I5pro5M6zkOUyKeTeD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02301462f2b5d0d54fcb930eb3"
     },
     {
      "id": 17,
@@ -1345,7 +1477,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1CQ8wA04S62knthHldEGmQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c23a65a7b58870a7a6de303"
     },
     {
      "id": 408,
@@ -1355,7 +1488,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5zldioi1Du44dAdE1J6yHx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02991ddb71dd2defa65cbd2768"
     },
     {
      "id": 366,
@@ -1365,7 +1499,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1UvZ94D3YknqZFh6DkQCNo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02610b7bb03148889a92608759"
     },
     {
      "id": 19,
@@ -1375,7 +1510,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1zWDBIKmWH8frNzhMQop7m",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e3bb2ce1c9d37422efb141f"
     },
     {
      "id": 399,
@@ -1385,7 +1521,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/09sGw5AK6Zef5uE6guVmpZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cdf4c4df9ccbfd57c97330a"
     },
     {
      "id": 372,
@@ -1395,7 +1532,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5Sl4DeAaUENrlwJf7vzlm3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b6ece852e0e4074f4ab477c7"
     },
     {
      "id": 25,
@@ -1405,7 +1543,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4qtbMXcf1ezrfP24RFxFCH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b9177b59b125d924b6378819"
     },
     {
      "id": 363,
@@ -1415,7 +1554,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3ZQmwKt4k5UIKF99xLhxPx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b07cce2c4fe9d4462cd8441a"
     },
     {
      "id": 379,
@@ -1425,7 +1565,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/6k8aTd0QCQjRKPFcySOmRO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0203dff954a3aa3bf8e88a1984"
     },
     {
      "id": 411,
@@ -1435,7 +1576,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/4Ztayp5qGiIJX66FMd0rFb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c37900af1e48afe5723363ca"
     },
     {
      "id": 33,
@@ -1445,7 +1587,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1DOe8vFeQE8U3qzvXG4x4y",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c3bde07614153865536819a"
     },
     {
      "id": 360,
@@ -1455,7 +1598,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3DYQDm3UAJuBHnXjzd4Wb5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025286385c89a9a668547f4d6b"
     },
     {
      "id": 373,
@@ -1465,7 +1609,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2xW1gol9EmSPB08lFgRVmV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028c13949ec85c29e4326b4b51"
     }
    ]
   },
@@ -1481,7 +1626,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4zBTBDNCf34aFGJNYkLgOG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020a47ca696e0f2fb5cf6ddb7f"
     },
     {
      "id": 132,
@@ -1491,7 +1637,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/6c3xfRdo4xnowB1tkiBE5V",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027310d03be8d592464e120b85"
     },
     {
      "id": 465,
@@ -1501,7 +1648,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2X8lUCYCQ3xvfs0h8qNHLJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027ab38a165b045da975203843"
     },
     {
      "id": 62,
@@ -1511,7 +1659,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6ANLJmGPyXOcAMi1c432ig",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02db3a5bf9ebfcb7c2c47cb229"
     },
     {
      "id": 112,
@@ -1521,7 +1670,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5jUT4llSaIBZ1UgTYbS8PD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ecf4bd42da209ff8468f0b92"
     },
     {
      "id": 98,
@@ -1531,7 +1681,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1wVKTG632gFIxoQbzVTZ4P",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023aa92b9fab77c3e8e1e27e6b"
     },
     {
      "id": 438,
@@ -1541,7 +1692,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/2WH630wcguG0gnIn7xUq0k",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d4cd2ddf08cdec702e0aff32"
     },
     {
      "id": 111,
@@ -1551,7 +1703,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5nTEfSBDwGqVeVjKbFG37a",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0220f88a01993e107ee9d6c"
     },
     {
      "id": 205,
@@ -1561,7 +1714,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5lWyDlirGE61IGNLlcFZpB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c683904ffdee5103eab7ef2"
     },
     {
      "id": 103,
@@ -1571,7 +1725,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5OahDQWBhRR4ijw3uKLDIe",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0227e6fb4b6aa204c1fbc090c9"
     },
     {
      "id": 155,
@@ -1581,7 +1736,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/75XgVYJkl3tAGcanmSUU71",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a15cbcad8d6a9a1e364b10b7"
     },
     {
      "id": 429,
@@ -1591,7 +1747,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/02RCXv5MGJ1L4JfbMzX0Ix",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022c947a3e7fbc19d7d725e8e0"
     },
     {
      "id": 194,
@@ -1601,7 +1758,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5t9h3ZSqTlwEG3FNefU7sU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af0a685257877886d8eb4867"
     },
     {
      "id": 90,
@@ -1611,7 +1769,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7Fl566SFYuut0b6pygTAUh",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e9423da8711bb1fdea8735e9"
     },
     {
      "id": 157,
@@ -1621,7 +1780,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6RltLCps5CMwUuGta8fAdb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b9beb745ee6594428c8725f"
     },
     {
      "id": 421,
@@ -1631,7 +1791,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/33jTyqG9h7RBXHa7p0ZUuV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c3f0a5a69f8997fa6f54dee8"
     },
     {
      "id": 130,
@@ -1641,7 +1802,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5wkXOi3QiISf9h5AKZZ7ZJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c5a9896f4c8ff869892985de"
     },
     {
      "id": 195,
@@ -1651,7 +1813,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5uhwkriswtlqf1QGcDq6mO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028145dcc57b72dc92a437191d"
     },
     {
      "id": 131,
@@ -1661,7 +1824,8 @@
      "type": "album",
      "explicit": true,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 124,
@@ -1671,7 +1835,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1h8WES4Wy1Otpxw1ddb2GH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f7ed9bca1796aa04d87cb0c"
     },
     {
      "id": 445,
@@ -1681,7 +1846,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/531x5RdKJwuKgMzsu7P4YD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02165815452143aa9d5be7cf3b"
     },
     {
      "id": 422,
@@ -1691,7 +1857,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0xBwbgQHxf0kjpF49CMWJ5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a1d07423b18e94cc5499daae"
     },
     {
      "id": 197,
@@ -1701,7 +1868,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2upQgDg0owaqePBmqjHCOj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ea16e343df1676006357c28e"
     },
     {
      "id": 113,
@@ -1711,7 +1879,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4FjMjZd9cCF4IPn3OUZ1zZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf63d415feb05138150e5e69"
     },
     {
      "id": 460,
@@ -1721,7 +1890,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0tmcnj8KdU607aCtLSflw9",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0215933f6edd564c4ce75c2647"
     },
     {
      "id": 123,
@@ -1731,7 +1901,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3NFsrcAraSx3ZPhPKpUZ3H",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024b2b9a026acb233a1767a9eb"
     },
     {
      "id": 455,
@@ -1741,7 +1912,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5jiIxGE7qyWaBfsG1xaqaz",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a6de2cf41d349916a46aabc"
     },
     {
      "id": 60,
@@ -1751,7 +1923,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1clxk8SOLddAjyvHK2Qxix",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0204378fd08f3230133f44f0c8"
     },
     {
      "id": 171,
@@ -1761,7 +1934,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7zykgQs5IjufeOb5U46bej",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027fbb920266bcc40fedc2e5db"
     },
     {
      "id": 61,
@@ -1771,7 +1945,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5EvbasjNfdJ4diAFdBePgq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02854adc45690b7c42bc3f4ed1"
     },
     {
      "id": 145,
@@ -1781,7 +1956,8 @@
      "type": "single",
      "explicit": true,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 447,
@@ -1791,7 +1967,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/14A8UJlv7HWxH16qIBizHs",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0299c7fae8c74308fc187e7f9e"
     },
     {
      "id": 164,
@@ -1801,7 +1978,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6WktjeYAXYayz5tlrZrDoH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026109d3b030af978ca8f28973"
     },
     {
      "id": 140,
@@ -1811,7 +1989,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/5nOamZNlv6lnrskeggyDQR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0256ed1fbf1f5af4c3c67b71dc"
     },
     {
      "id": 204,
@@ -1821,7 +2000,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2BqnGSX0wC4pcVkbjnTqi1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025b350812f1d628dbeff15a8b"
     },
     {
      "id": 152,
@@ -1831,7 +2011,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3NC3lxv8nEuJCWF7MBigGq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228bbff2c564591635cb8e24c"
     },
     {
      "id": 432,
@@ -1841,7 +2022,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4jNkr3b8bmigjbk8vnco8n",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0214f427ed8fe3546ae2aef922"
     },
     {
      "id": 92,
@@ -1851,7 +2033,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3Tvj7bh2q0JKadV9xjJuIM",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e9e2c3103dcb8a15749e855"
     },
     {
      "id": 126,
@@ -1861,7 +2044,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5YsqjIbUaJI2ENn3tFoCed",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f3b308544d84304e651575ba"
     },
     {
      "id": 108,
@@ -1871,7 +2055,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5HgRYG2R3LaIz1DaslEI4p",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ffac84a2da37f155422fbab6"
     },
     {
      "id": 191,
@@ -1881,7 +2066,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5tT6Kizc91isLspJ4qH5Ql",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02af3e23d3699fcae97ee7095f"
     },
     {
      "id": 96,
@@ -1891,7 +2077,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2hwLyRdIfW1b52J86NJ0xd",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dd1f3d63352c9710ae968c86"
     },
     {
      "id": 104,
@@ -1901,7 +2088,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5g61vNlv5j6TfokQjqEwZc",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020762fca60a63f2adcee5c9e7"
     },
     {
      "id": 160,
@@ -1911,7 +2099,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4ffKkPe2tBLCJwVeDh60HQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f521038df8f20446779c5019"
     },
     {
      "id": 114,
@@ -1921,7 +2110,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1a4SixpdF5M9YS6YqkdTBO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b49116546c60e3c31e6e86e8"
     },
     {
      "id": 148,
@@ -1931,7 +2121,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2QebYh6pzE39TSWuviJeGd",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e17abdfa8b5b40cd6c8d9bc2"
     },
     {
      "id": 110,
@@ -1941,7 +2132,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7fPO0FoeojF9NuiQot71FG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fdff9056743d4e9769009835"
     },
     {
      "id": 167,
@@ -1951,7 +2143,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1bzdBrY24TQ2HLmFN9xwLo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f61a29bc100494f43fdafce5"
     },
     {
      "id": 188,
@@ -1961,7 +2154,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5vgNk6RcsndPJ2IKXJKxY0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d241087360175e1cca1db66d"
     },
     {
      "id": 88,
@@ -1971,7 +2165,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6YOxIjYZtdFgO7cGFm5fo7",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a6614f910f9d9463f4e9ae2d"
     },
     {
      "id": 156,
@@ -1981,7 +2176,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2aZfGN9rJBQJzXkxIzjjH2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e7d18984ab16eac702e9e7b"
     },
     {
      "id": 71,
@@ -1991,7 +2187,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6hNK06cmErHgVcQ78TsvNQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce73e9175f008b90bed0bc94"
     },
     {
      "id": 436,
@@ -2001,7 +2198,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/725P9nPxfvmV4HP8ysPEyS",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0262e3963983db75fb078fd5ec"
     },
     {
      "id": 134,
@@ -2011,7 +2209,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2BlTlfG6ydItPb9WDXdcHw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287797e3b910387297553e539"
     },
     {
      "id": 141,
@@ -2021,7 +2220,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0ogwSrENK1Fryc0BMKTrw1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a9f4e6b93f28b48a4613dedd"
     },
     {
      "id": 437,
@@ -2031,7 +2231,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3GgEZsobJfMSsvW4cYlngC",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be9b0efaf385410b119ecd2d"
     },
     {
      "id": 151,
@@ -2041,7 +2242,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3Zpww1niBnB7StJa4kGJQ2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e4e5fd3a8e5e0f0b0872598"
     },
     {
      "id": 428,
@@ -2051,7 +2253,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6VMLzbhAmlhHwqRMErQIna",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024006d4f9e059eba9a42164c1"
     },
     {
      "id": 66,
@@ -2061,7 +2264,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6xab5K6X5GMvdcOpsCQcEa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d28a1c20b00bc7e213022b9"
     },
     {
      "id": 101,
@@ -2071,7 +2275,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1oEQbkXh7tXrr0sl1W6jvg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02107cb7464a5da83c28129f75"
     },
     {
      "id": 73,
@@ -2081,7 +2286,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1Q2fcgHfJaSsyvfjWCbZMN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d110befd716d4093f84ac43e"
     },
     {
      "id": 57,
@@ -2091,7 +2297,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/63hQRvjhWETTrfggl2B47g",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d14e77eb53495a24930f6277"
     },
     {
      "id": 58,
@@ -2101,7 +2308,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/7CRzRqPiJtAxIbwYsr7MIU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020af19852a456d5687c678b93"
     },
     {
      "id": 467,
@@ -2111,7 +2319,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1gh1JndQsoiRxMr11fTm38",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d14e77eb53495a24930f6277"
     },
     {
      "id": 468,
@@ -2121,7 +2330,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/77yFZ51O3llxaT42hFZgfC",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d14e77eb53495a24930f6277"
     },
     {
      "id": 182,
@@ -2131,7 +2341,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/7CPDw9Sml8oum3iqq8OjFT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02634ffe7641eb23649da45889"
     },
     {
      "id": 143,
@@ -2141,7 +2352,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/28RETl5tXBj0jC10p5e8aL",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f33c6d4b80f791d56ca2227"
     },
     {
      "id": 196,
@@ -2151,7 +2363,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3lOnQyTOw49lzccJmFDUA9",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b8ec9f300cad1bf1e464f18a"
     },
     {
      "id": 86,
@@ -2161,7 +2374,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ccd941b252bebbb8e9c8f08f"
     },
     {
      "id": 163,
@@ -2171,7 +2385,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7fxhVj4tvjEE180UppMngu",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cbeb22bdcdf4edaffb0290a7"
     },
     {
      "id": 469,
@@ -2181,7 +2396,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2WMGkpVlgpaLDXXPMgfYS1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02951bf63db13fbc46106caf56"
     },
     {
      "id": 169,
@@ -2191,7 +2407,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4x4XiUFc4EjdRMPT2CXm6Z",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02279e8ff82895a9bc7cca955f"
     },
     {
      "id": 161,
@@ -2201,7 +2418,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6soJ7Du51wA2xzQ93UPDK1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e530348ee7b1b08b470beb35"
     },
     {
      "id": 452,
@@ -2211,7 +2429,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3BKurfqQc6cRjOSXtGRz98",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d901b0f67e472d8c15e2d03c"
     },
     {
      "id": 128,
@@ -2221,7 +2440,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/7zpGwx2CIFkr5Ac54Htiw0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ad42e4ef4eff241161545ce1"
     },
     {
      "id": 184,
@@ -2231,7 +2451,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2I0SAecOwRo1luRvR95r1v",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0241f498169b84a6cec8537a11"
     },
     {
      "id": 102,
@@ -2241,7 +2462,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4KlXLiiIvKqtjJadG0M7sy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0299bb5bfa9014e6df1d05cc93"
     },
     {
      "id": 63,
@@ -2251,7 +2473,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4VmIq1sQ7upYCB0fQpw3oa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027962881cc987c43686531067"
     },
     {
      "id": 138,
@@ -2261,7 +2484,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/51WTsKvMnZY7TrtOxocF7x",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a966d7da9994d6b82beabc6f"
     },
     {
      "id": 72,
@@ -2271,7 +2495,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5uxAUe2C8UdDtYTU8vXd4A",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027cec6df1e3153279ebba1622"
     },
     {
      "id": 107,
@@ -2281,7 +2506,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3wDUPPIoeCQr2wqdAxr2Cp",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02725179bd28db79bc977b6c8c"
     },
     {
      "id": 74,
@@ -2291,7 +2517,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d4370ec3755d8eb5f08cbded"
     },
     {
      "id": 115,
@@ -2301,7 +2528,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6OEUW9Hafk5dD3mVvPyL3o",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ab50f3d19ba55b45b736e01"
     },
     {
      "id": 105,
@@ -2311,7 +2539,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1ozjXYQk95hVljNmk3L6hI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024448ce323508c2b5ef6a903a"
     },
     {
      "id": 116,
@@ -2321,7 +2550,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5p69iwj3JtUiSlBlLJ4vH1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02811efcd539917610e872be69"
     },
     {
      "id": 165,
@@ -2331,7 +2561,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6BiAXc7qxPdNpXkP14eUKa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f4634f6968e70fa94ad2321"
     },
     {
      "id": 147,
@@ -2341,7 +2572,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2whNhOXD8bTxQxUVHMjORj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02753e0613c1e5a2d440b3d7e2"
     },
     {
      "id": 146,
@@ -2351,7 +2583,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/577A7KxKPrlfgIRH3t4E3B",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a0fe1f80ae666b1294abc84"
     },
     {
      "id": 83,
@@ -2361,7 +2594,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/13JEuoRYZ8qIEjCzLfnS2p",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02600e00773900ce33356db9a1"
     },
     {
      "id": 65,
@@ -2371,7 +2605,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4kk1IBurutgOjNQeL37LTN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca234fa35e8ab86ef65514b4"
     },
     {
      "id": 435,
@@ -2381,7 +2616,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5THeid96aAJvq0B6y1LVa0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca234fa35e8ab86ef65514b4"
     },
     {
      "id": 69,
@@ -2391,7 +2627,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1jMzzbItlAfMgmU4heYRXG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c30f83b895769e60fa2190c"
     },
     {
      "id": 82,
@@ -2401,7 +2638,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0Q5QRFpOWJZd3i85UO5Df8",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026cb8a5fed711edf1ea51dbee"
     },
     {
      "id": 59,
@@ -2411,7 +2649,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4H2AvXL8iTbqlk627HZ8MH",
-     "watchlist": true
+     "watchlist": true,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b3b09a05b4ee6ebae221e997"
     },
     {
      "id": 142,
@@ -2421,7 +2660,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/23JMoEbEmUcrO6Lv3ko0zi",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026bdafcfb1159ee22a5165d01"
     },
     {
      "id": 81,
@@ -2431,7 +2671,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0I2vKy9tubpbHP0ZIXqWX2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02225d56f66c1f4fd98315c260"
     },
     {
      "id": 91,
@@ -2441,7 +2682,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5Orfj8Ur8c1TXToc2LVeL9",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02458b390b2d128ee494cfd6bd"
     },
     {
      "id": 172,
@@ -2451,7 +2693,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1boqfNh1G9MAhRbT2Qx9NI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02de7511ad60eef17bd3f4233b"
     },
     {
      "id": 420,
@@ -2461,7 +2704,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1IUMgQ2DGaVr2xk0EWTpn7",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cbdef09409c92686bdfc20c8"
     },
     {
      "id": 137,
@@ -2471,7 +2715,8 @@
      "type": "album",
      "explicit": true,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 439,
@@ -2481,7 +2726,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/06d7f5gyTRhrLgNXUCeBki",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a01b196d5192b51b06b4dbd"
     },
     {
      "id": 462,
@@ -2491,7 +2737,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3xtCqBkPYgR2f3Ig2257GI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021cba511fb15d4142b3c3a4b7"
     },
     {
      "id": 427,
@@ -2501,7 +2748,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/7vWAiI1ApTNL6cWKqOaat2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0231347bfede7619ad48fda761"
     },
     {
      "id": 117,
@@ -2511,7 +2759,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7Hcvr7TWXlnAMXQ81U60Sy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f9ee30022b9414e0642a082"
     },
     {
      "id": 109,
@@ -2521,7 +2770,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2Se3dQlSJ8g9JwoeLLpKJ3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b88ce28bc663b8c414cd33e8"
     },
     {
      "id": 125,
@@ -2531,7 +2781,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4lkHroc2PhA1cpeZprtZXq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f16981f24972232cac7789aa"
     },
     {
      "id": 93,
@@ -2541,7 +2792,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1AosZoZPHpWJcWue2P0zwu",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020fd7aa82e7ab90c72f3bcbb1"
     },
     {
      "id": 139,
@@ -2551,7 +2803,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0Xh8xhrmajcSS3k8H9XFDF",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230744c3414c0aa7ed46c6705"
     },
     {
      "id": 463,
@@ -2561,7 +2814,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0m6mReM3D0ADSnz9nbFRXy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02554e436990d2adbb1bf3c853"
     },
     {
      "id": 166,
@@ -2571,7 +2825,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6fdGsUXZtKpos64c5C5Oiq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02daca7e58428e9b1e05450bb9"
     },
     {
      "id": 162,
@@ -2581,7 +2836,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4wOTFSAozxudAzyeu6sKaH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b1c0bd8e74859ebf15bc0eeb"
     },
     {
      "id": 443,
@@ -2591,7 +2847,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1NCZos7JB5dzgMNkkdXRd1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d51b7d98a60133effafa6a1e"
     },
     {
      "id": 434,
@@ -2601,7 +2858,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/47ZoyeresSXgO1Lsr9mljL",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e77e89ee2d1d6f5f1ada2617"
     },
     {
      "id": 183,
@@ -2611,7 +2869,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2en2BQ8P2J37zcVnFibDpc",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fe85a3cdefb74b5cc4e7b6e2"
     },
     {
      "id": 431,
@@ -2621,7 +2880,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/7BzrxnSuMUiAJKGyosxhPP",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a46caf66f1793dc1fc4aad4"
     },
     {
      "id": 173,
@@ -2631,7 +2891,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3gs9KHKvS9BcWOKByufx7E",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0290b100166137789c068b9570"
     },
     {
      "id": 80,
@@ -2641,7 +2902,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3AtVUJc0RwZAPZ0wU91QP4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ed3760e7c49a3ca7c27e68a6"
     },
     {
      "id": 118,
@@ -2651,7 +2913,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6bve8mVtyRDkoz85SiHY3D",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02605c9e5b4412edcba0102ed2"
     },
     {
      "id": 451,
@@ -2661,7 +2924,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1eSiHrcLGQIu47H3WM5x66",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f2b68931705484fefb319cb"
     },
     {
      "id": 203,
@@ -2671,7 +2935,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/7qwUtCcTxwqEFrGv10w5PD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0217af1abbe998c73b7836aaa6"
     },
     {
      "id": 70,
@@ -2681,7 +2946,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029596b82c497f3e3d0943451d"
     },
     {
      "id": 84,
@@ -2691,7 +2957,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4Bhfcf0gjLckaoXGYkAyrE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02721c90d681e99d901b64d6ef"
     },
     {
      "id": 174,
@@ -2701,7 +2968,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5oFha7qrlyy6QEV1c77VLG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e671273c4f8812bae4491a14"
     },
     {
      "id": 119,
@@ -2711,7 +2979,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4nqkNHMfcpAtMv8B0WFtDy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029541f6ab979dc62a2a758cab"
     },
     {
      "id": 67,
@@ -2721,7 +2990,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4YLpkNKiBWFaBDDI2aEZMy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020b0c2c9aafafa3962640d11d"
     },
     {
      "id": 64,
@@ -2731,7 +3001,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6WqbtNYV6ojQJxU2gsHcjW",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02937a83452b334b8092927b58"
     },
     {
      "id": 180,
@@ -2741,7 +3012,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1HpKTN3Uj8SiJvCIXDGVgo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b36e4bec05790d9d54181325"
     },
     {
      "id": 199,
@@ -2751,7 +3023,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5zCmbgr18xJ0S4bVGgAHRw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c38aaf2ebe3718699c835db5"
     },
     {
      "id": 185,
@@ -2761,7 +3034,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/track/4lwv9R0GT8RA4HH5k3F1FC",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ea2cb448e22879c19a25ba03"
     },
     {
      "id": 444,
@@ -2771,7 +3045,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6aHbgqCZWG2ObzZVUigaQU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cb1461dfc8c7041225c9992"
     },
     {
      "id": 176,
@@ -2781,7 +3056,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ab425098cbb893b6b7e9389"
     },
     {
      "id": 187,
@@ -2791,7 +3067,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/4jaxuOQyjxcjHDOYs9mrxs",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0285180dc8a872afb60364c646"
     },
     {
      "id": 170,
@@ -2801,7 +3078,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/28j3vMUvQzKa69fJppJtXS",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270b8567b1d1d57dacfadc75e"
     },
     {
      "id": 442,
@@ -2811,7 +3089,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/10Y78hLiWzUFL1dSp8Axu6",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02945fd1aa454c6d9cb3077228"
     },
     {
      "id": 159,
@@ -2821,7 +3100,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/36wWGcfT3YIQZsrP1WkQfb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a797b0298ef16c9aeb59a643"
     },
     {
      "id": 193,
@@ -2831,7 +3111,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1DRX3NEklvvth6McCL10wv",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021f8c77740fdf2cd7a08765ad"
     },
     {
      "id": 449,
@@ -2841,7 +3122,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6uhp0aGhbvKQ5RqvYsOHCg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ca7ab374a96ed9d84c1048d9"
     },
     {
      "id": 459,
@@ -2851,7 +3133,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/6lzHJHAq6ThTHI4gt5pngG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0228edf4211031e128ef9d1eaf"
     },
     {
      "id": 186,
@@ -2861,7 +3144,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/6Kwg6UwuY6i5ds22C2oo0h",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ec0d364ea7994bb7f55d2e8"
     },
     {
      "id": 179,
@@ -2871,7 +3155,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0Qw0sXdNt0EWY6BSvRP4iv",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0250e56fb8f1d2936bde496b04"
     },
     {
      "id": 419,
@@ -2881,7 +3166,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/2TMYmBrUVZiIxJbcMKpc4j",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023e699e8e35065d26b0f67319"
     },
     {
      "id": 461,
@@ -2891,7 +3177,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/6UP8WVM2egCGuJOTOnJgfj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0224df938ea3dbc1a9cc532195"
     },
     {
      "id": 175,
@@ -2901,7 +3188,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/16f4kPye4DqVOV845G8cc8",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ffa5743d9ec11166298f3a6e"
     },
     {
      "id": 450,
@@ -2911,7 +3199,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/4MAgIvPoUVBbL6CgAkU3zo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0251113aac673e63186dd2d835"
     },
     {
      "id": 424,
@@ -2921,7 +3210,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5w4D8guQhXlLYeOJrUNCq6",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020116adf1e0f2d8c7c5879946"
     },
     {
      "id": 433,
@@ -2931,7 +3221,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/3skJTS0pnSir4Wakxu0l9v",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02619ed30aeab5928b842e7fd1"
     },
     {
      "id": 120,
@@ -2941,7 +3232,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3J8zYYNdBDiY1aDSEpZl1u",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029254d39d3e610250cbac4607"
     },
     {
      "id": 89,
@@ -2951,7 +3243,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5S8ELa5GZSXb8NvGDE39TN",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f61ca94aac5b7775b6636b96"
     },
     {
      "id": 154,
@@ -2961,7 +3254,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0TbcUlnAXKlHQaUv9NJpQT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0218c5f6ce5d37c5f3d9b275c5"
     },
     {
      "id": 85,
@@ -2971,7 +3265,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3KqNVbpuiZ4sR80NoOvYFB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028af9f954428de76d391d3397"
     },
     {
      "id": 94,
@@ -2981,7 +3276,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/383ToUviBVKZjzbWeQwdym",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021291798b0545550bc9beef39"
     },
     {
      "id": 423,
@@ -2991,7 +3287,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/2B1Z66rZMgzAZLdo8Rklvb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ce28d11242c12ddb5ef6965e"
     },
     {
      "id": 464,
@@ -3001,7 +3298,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0SlejsEj9LogsneDUI2h0B",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029397517d2da631de72a8c17c"
     },
     {
      "id": 202,
@@ -3011,7 +3309,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/44ohP9B1IRTh0OZ86ONeFy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0239013871b527fbf75e0fd788"
     },
     {
      "id": 106,
@@ -3021,7 +3320,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0tDqx2yLs3RCwY9Dcg5y8h",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02218619c0a520a1885d007127"
     },
     {
      "id": 144,
@@ -3031,7 +3331,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3PzjR0VeWiByeSJsdc0ZAa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02871bd4db82a0f17f041d7e6e"
     },
     {
      "id": 201,
@@ -3041,7 +3342,8 @@
      "type": "single",
      "explicit": false,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 95,
@@ -3051,7 +3353,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6bJSBlVabFpdvVE2n3GbjI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0290000735ea83d6a4755b7446"
     },
     {
      "id": 440,
@@ -3061,7 +3364,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/33kfxg7D6RSiNW7OAcPDov",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0211d86db106dcb40e2da95075"
     },
     {
      "id": 457,
@@ -3071,7 +3375,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/1rHphPG2cyC1EqdwvvB7iD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4eb9bbdeaa2f10cc557ac26"
     },
     {
      "id": 129,
@@ -3081,7 +3386,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/0WehLDwwTbr13mUcQuBZNr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024a4d03ea515b0a0c94e897be"
     },
     {
      "id": 448,
@@ -3091,7 +3397,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021c6a79bcd5b3b4550726462d"
     },
     {
      "id": 425,
@@ -3101,7 +3408,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/5z0usctSvPXitRpNAhOYs0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b3a0dd7ff9b4d7151919851"
     },
     {
      "id": 458,
@@ -3111,7 +3419,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/76h4W3NFcOnqijc4meN1BZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f4597e8be9bad583b01fe0f"
     },
     {
      "id": 135,
@@ -3121,7 +3430,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/7baE3OqgGbPjZOzXku5Kag",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022b82b89abe43be6e6f34d8fd"
     },
     {
      "id": 153,
@@ -3131,7 +3441,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/5Rs0wTl0Sg6SLEO6UFYGML",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e205735f58ec5c5847c9b3c0"
     },
     {
      "id": 178,
@@ -3141,7 +3452,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1Ln7VgLhVT1Tze8N3MwHxy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c3e9d7a6f66a31b4697d0a90"
     },
     {
      "id": 189,
@@ -3151,7 +3463,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/771oczeKmue8bQdLVlqNes",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d45d0185386021e219ffd2fc"
     },
     {
      "id": 190,
@@ -3161,7 +3474,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2UXgAHhBduMkHy0OoCHc5u",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0207240ea1d02395c9d558c195"
     },
     {
      "id": 177,
@@ -3171,7 +3485,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0qRuBUNsWXgezw0lZS0qMn",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f13035e66633033921f4cf38"
     },
     {
      "id": 456,
@@ -3181,7 +3496,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/5LcTMx2PhvXQnui7Px9uVa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021b1659bff349081f501fec69"
     },
     {
      "id": 150,
@@ -3191,7 +3507,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0pYRPbf2IWYfauwdnmA4mR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0265b205deae1a3875ab61cd27"
     },
     {
      "id": 192,
@@ -3201,7 +3518,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/65s0qdkgyCb1MoyzzgoDLJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02098ec9afc2a5a41014eef463"
     },
     {
      "id": 426,
@@ -3211,7 +3529,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6cNbh4S4L2sq0ki1y5U5lJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b61821e7719e003db99d0245"
     },
     {
      "id": 121,
@@ -3221,7 +3540,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7qiqXixj8OfWAFRIbcPeRs",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc4ef9aba24a54df55d4b11b"
     },
     {
      "id": 99,
@@ -3231,7 +3551,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/36XwU2TIBmkryaEbzDbZs4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026aceff02ea6822dc1630f68e"
     },
     {
      "id": 200,
@@ -3241,7 +3562,8 @@
      "type": "single",
      "explicit": false,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 87,
@@ -3251,7 +3573,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5OcFEGh3FQaQ0mgY1Fp92I",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b045cd695a281beb5a679439"
     },
     {
      "id": 198,
@@ -3261,7 +3584,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2cBNHFQqBjSUYB9pwQ2taU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c85768f685449df5235ea5cc"
     },
     {
      "id": 168,
@@ -3271,7 +3595,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce8279095d4f5c89261b8f3f"
     },
     {
      "id": 122,
@@ -3281,7 +3606,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6aS8MOxXOZBhua8rQXShmT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c347f051f0d2a0076e4e597f"
     },
     {
      "id": 68,
@@ -3291,7 +3617,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4n5hcnl80zpVZ43GVorGmm",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0245f37fe3d11a6081208a18b6"
     },
     {
      "id": 127,
@@ -3301,7 +3628,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0hducURtb2cSl1u1ue5EiP",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b6c2f64a565d4269a3aecce2"
     },
     {
      "id": 133,
@@ -3311,7 +3639,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/1hKthQph0LNRRKl35QIZJD",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c5f0f4fdbd92617c47f6b2e"
     },
     {
      "id": 441,
@@ -3321,7 +3650,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/track/0O1jyMFXouC12sqc8FVVGZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0204c849d002ee4875845ea1d2"
     },
     {
      "id": 158,
@@ -3331,7 +3661,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4ZKnmITWbJpFUHVp9vZ4VZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021cb865797fd0e879465d6ebb"
     },
     {
      "id": 453,
@@ -3341,7 +3672,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7mFjWEYOCaolF0EafTq9yQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b35e22882191eca9fafaf690"
     },
     {
      "id": 149,
@@ -3351,7 +3683,8 @@
      "type": "album",
      "explicit": true,
      "url": "",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": ""
     },
     {
      "id": 100,
@@ -3361,7 +3694,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7gMFi8OuuHWn52lGLOIQdE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02844cf103b9fb4a0ecef0a73f"
     },
     {
      "id": 78,
@@ -3371,7 +3705,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0lUdzCtK9tyiNgVvwLUirk",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02efad8c80b84222fae95561ed"
     },
     {
      "id": 79,
@@ -3381,7 +3716,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2NsR1CmSLTcOr0ZwirNNCd",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef89d2a6feef64d4781d684a"
     },
     {
      "id": 446,
@@ -3391,7 +3727,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6vG2jwdsDUIg3S0jxSYrG5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024bd71377d22d35e559217aac"
     },
     {
      "id": 76,
@@ -3401,7 +3738,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1REBeQA274pwrPllpXNlPV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029158da73be12187bde415734"
     },
     {
      "id": 466,
@@ -3411,7 +3749,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dae056def422ee617c5ad0d8"
     },
     {
      "id": 75,
@@ -3421,7 +3760,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4YpH0nB8t5bsLAqBinG7jz",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f5ed3ea6086c7c3dd56b9dbb"
     },
     {
      "id": 97,
@@ -3431,7 +3771,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1VBMooVhmwM0fXLwBsQDPT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ebe6f08e6a46e798faed8486"
     },
     {
      "id": 77,
@@ -3441,7 +3782,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0VbfZv5kwCfMqIix53BVMZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aa7c4544524faae93c99dfb7"
     },
     {
      "id": 454,
@@ -3451,7 +3793,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/1sFquUokpPc1Ac74XrLwju",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0277915c8229ff682ec7b44c88"
     },
     {
      "id": 430,
@@ -3461,7 +3804,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/7uNsAz4juJi4dnjB69mthe",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dc81b640e27f5e30f8bc3a6f"
     },
     {
      "id": 181,
@@ -3471,7 +3815,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0JQl8aLiAmBJoW9VpYFjTi",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020532973ade7b302c1a2859f0"
     }
    ]
   },
@@ -3487,7 +3832,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/4vYuO5XHWsbw1thBMENWXb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024a21d0092ff023fffa75c085"
     },
     {
      "id": 257,
@@ -3497,7 +3843,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/41xiUpw0HEvoG3hSFqCBi8",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0268c783260f5b0464e8d00d15"
     },
     {
      "id": 207,
@@ -3507,7 +3854,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/21VuC9cZXHqh75g3CgaFSH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228888a807be50d255e2a778a"
     },
     {
      "id": 285,
@@ -3517,7 +3865,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/2YuEdS8MwVRjnRiHvG4JNg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f96dd7a366173e7a090e012c"
     },
     {
      "id": 258,
@@ -3527,7 +3876,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/79ZJ0orSP1nFQosJf6G3fJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ddeea68fe7f9ad98a6854e97"
     },
     {
      "id": 301,
@@ -3537,7 +3887,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2oOTUhL1ExKtD2WU0gnncj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c2ec1d6745c277d193ae1b1b"
     },
     {
      "id": 302,
@@ -3547,7 +3898,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7ufWydTuZBdFVsy3Lk96QB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cbbfa5636d68a77901242390"
     },
     {
      "id": 209,
@@ -3557,7 +3909,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6zKrgPDTx2XANgVToXqj3N",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028655c926c382644af9752cee"
     },
     {
      "id": 259,
@@ -3567,7 +3920,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4GP7DDcorslppybo3FYeVj",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0291aae286e2ba45ea554bfe82"
     },
     {
      "id": 210,
@@ -3577,7 +3931,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d67a227d5e08bb4deb708590"
     },
     {
      "id": 286,
@@ -3587,7 +3942,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2UJ9Bh6ng8pQnDGZDtnA90",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275135ca76892ffceeeb267ad"
     },
     {
      "id": 287,
@@ -3597,7 +3953,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2A3XZA5RhcwuhboPobiGzr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0267f5a7b1e802c375a343aed9"
     },
     {
      "id": 303,
@@ -3607,7 +3964,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6MoFfHnl96G5hffxm5MTef",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255666850a8feb9c8ee560ad5"
     },
     {
      "id": 314,
@@ -3617,7 +3975,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/1Q162t1eYPTGNMMeIlPLKg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fe5fe1dc63714fa5c776f3cc"
     },
     {
      "id": 315,
@@ -3627,7 +3986,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/53TaNdJdBXLariiuGXduOx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020bb82bc2f867f568139b79dc"
     },
     {
      "id": 211,
@@ -3637,7 +3997,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026fd4ffa05bdacce1dbc53ca2"
     },
     {
      "id": 260,
@@ -3647,7 +4008,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/6LA8vtCWAxyB7hkpGxTYGq",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287ea5401fb765f14fed6c918"
     },
     {
      "id": 261,
@@ -3657,7 +4019,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2rZwICWJaGEUwDiI35zuoX",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0287ce57b1f49808012f0e1997"
     },
     {
      "id": 304,
@@ -3667,7 +4030,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/7H8AhJOUkZeQ5x7laXk4NF",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02942fbd4e2f6de537769d09f3"
     },
     {
      "id": 262,
@@ -3677,7 +4041,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3y8IJO05tRvJXBc1J1Mfcx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da309ca5d987840a77da8fa4"
     },
     {
      "id": 289,
@@ -3687,7 +4052,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6MMWdhgZLkM6I0gcOZQSyi",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cb5e473e56d2591331561094"
     },
     {
      "id": 263,
@@ -3697,7 +4063,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/6YkHbi8yJrO3J1HnNVPQs1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c605728ea4904dc71fbfd9cf"
     },
     {
      "id": 213,
@@ -3707,7 +4074,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/449YCgCEULPNLPMkDS2cJX",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024b1385687be3bf48cfa560bf"
     },
     {
      "id": 215,
@@ -3717,7 +4085,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4ePFmK2oqYrJECYpdeJ0Qa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef76446dd1aa05c0cb4fa5f1"
     },
     {
      "id": 216,
@@ -3727,7 +4096,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5l2and7DgaUCCLp6Uikq90",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9a06a1a19343879af1baafb"
     },
     {
      "id": 264,
@@ -3737,7 +4107,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/20VHi42zYP9TQjbTWMMXsa",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025ac378acc007992d8494612d"
     },
     {
      "id": 214,
@@ -3747,7 +4118,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/7tCAdntn0JiFDVz7J4ZhNT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029eebf862b17c200ceb77dd39"
     },
     {
      "id": 305,
@@ -3757,7 +4129,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4QcjPhYWhZmkp8cmHtrkyr",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd2d474bc44559813ea08167"
     },
     {
      "id": 217,
@@ -3767,7 +4140,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1SKECCw2pQKR55f49wwnjo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02326efb7ca3bea12fdbf5a45c"
     },
     {
      "id": 218,
@@ -3777,7 +4151,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2RkfGHnMFkMsf91kT4tmq5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4d864c5f03a8ea9336a768b"
     },
     {
      "id": 219,
@@ -3787,7 +4162,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/4kef8DZLl1B8LB9wU0dry1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c662f14ccb69d63a908c9613"
     },
     {
      "id": 220,
@@ -3797,7 +4173,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/3DvW9bbTuK3nWUj7sKV1nP",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fa6dbf4dd25dfc844c2565ef"
     },
     {
      "id": 221,
@@ -3807,7 +4184,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/60waPx1zulgKNlWPk6QIVn",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ae9e05397581b14cc08bdf2b"
     },
     {
      "id": 265,
@@ -3817,7 +4195,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/6CNNksCGUORGeDkTjKFWAH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02286df188e14cff3c13362f66"
     },
     {
      "id": 222,
@@ -3827,7 +4206,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/26g0r0H33MDRv4IDg6U4wB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fde292fa85797c71b0fb6834"
     },
     {
      "id": 316,
@@ -3837,7 +4217,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/3Co0Naz7zX0NlDY8u6grBV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023765b761c18cbb4d570e2acd"
     },
     {
      "id": 317,
@@ -3847,7 +4228,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7dvZCUVYcumzU7O6wcQenC",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025adcf891bb823d7cfc014037"
     },
     {
      "id": 223,
@@ -3857,7 +4239,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6fFAdRGr193Sq1dyNCP7te",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02929b8552b0689a9cfa8177b6"
     },
     {
      "id": 224,
@@ -3867,7 +4250,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/2cVUymCYdnayfQzEk5hVKY",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ebd17f5e63816f551676dfa"
     },
     {
      "id": 225,
@@ -3877,7 +4261,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5KkK4WcphfjNdiuJ1iqTut",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a7333cd5ee7da9c918b79c55"
     },
     {
      "id": 290,
@@ -3887,7 +4272,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4bLodaRShvBQtgxqOQAIVx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295680535b401e046fe2e8097"
     },
     {
      "id": 267,
@@ -3897,7 +4283,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2oPJrl4fP3FV5hUuNw11Gy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022d0375bebc865701a7b26c63"
     },
     {
      "id": 291,
@@ -3907,7 +4294,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6rVrtZdn6yQPHk48ELR0Q1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022162210834a9e1f7375ee09e"
     },
     {
      "id": 306,
@@ -3917,7 +4305,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/04zeeKO0yXNRUdG2Hft5Je",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cf57c6145874619f6d24e7f"
     },
     {
      "id": 307,
@@ -3927,7 +4316,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/1LUbbQ3JSrZcSNCDGh5jb8",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cbd18e6c509274aeaccee5c7"
     },
     {
      "id": 226,
@@ -3937,7 +4327,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4RANkaxMTCk4PYgevmYOR0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0237c5ddb1691aa00de4be18d1"
     },
     {
      "id": 268,
@@ -3947,7 +4338,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4m1WTE7Q8zlLNAJ63tX5zR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021ed26b8f13adf76bbceec63d"
     },
     {
      "id": 228,
@@ -3957,7 +4349,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0Hx3B3qmljAhpylUPKpZ5B",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021a5817c9836be1af96318c30"
     },
     {
      "id": 229,
@@ -3967,7 +4360,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/69yspPZhBkZ5U11k7Hjql8",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0256d11b148842630206b1bcc4"
     },
     {
      "id": 318,
@@ -3977,7 +4371,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/4Snp23EanbkhgtzUbrS0qF",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5"
     },
     {
      "id": 292,
@@ -3987,7 +4382,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/4iDVLks3GHobJAYXuNb4ht",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eac301660ef42a2faaffa45b"
     },
     {
      "id": 319,
@@ -3997,7 +4393,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/21JYofchLChXCaPZkuznEZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028a13d96a7189948334d57213"
     },
     {
      "id": 308,
@@ -4007,7 +4404,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/5ZWFw0A5o2EulZXe8wy8Kd",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02642437b5962971dd65c86b69"
     },
     {
      "id": 230,
@@ -4017,7 +4415,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/5ds36LRXl5T1fNLRvWe7pH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023cb50652f434be2548151b8e"
     },
     {
      "id": 231,
@@ -4027,7 +4426,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1EXIAY3jNtUwAiTcfGvb1I",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ddc76c425c10ea73a0e84c9"
     },
     {
      "id": 320,
@@ -4037,7 +4437,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/21jesCqY9ohYAtbeigSxu0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f88b47d51a9262f302476610"
     },
     {
      "id": 269,
@@ -4047,7 +4448,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/4foa4x6hJnnt4P7zX9hATm",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fa4f08dc85e862d452bbf3bf"
     },
     {
      "id": 232,
@@ -4057,7 +4459,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7o2MTlgd2DV30mAQhpw5iv",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d1f7075bffa6c32c7a7e49b0"
     },
     {
      "id": 293,
@@ -4067,7 +4470,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2QSMJz9YJhlvpp4yjZXOPY",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029c0aad42fe95a83456a6f2b3"
     },
     {
      "id": 294,
@@ -4077,7 +4481,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/66VP3YBd30ymDum7fquO50",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02349b653951e1bb131daedd4f"
     },
     {
      "id": 233,
@@ -4087,7 +4492,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7pxZQquqbtQmxlhy0qB9N4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c3a2035015e79359c8abeab6"
     },
     {
      "id": 270,
@@ -4097,7 +4503,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2yXhhQLfJTwySOq47859CI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c709ab3744302cc02dd9011"
     },
     {
      "id": 234,
@@ -4107,7 +4514,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/28uPezA1UAlqjKLnfZxQo1",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc3f36eacc2595dfe903ce4e"
     },
     {
      "id": 295,
@@ -4117,7 +4525,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/54f0YjdW6i4ixgfIc0Y4jf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229d87c3222fdac00c4e1d3be"
     },
     {
      "id": 271,
@@ -4127,7 +4536,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1QsZfwuQ2facIZqujHYwls",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026552c38d4c004d33efcbaa90"
     },
     {
      "id": 274,
@@ -4137,7 +4547,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7FWrGVyFw1mCsNUxffwAt4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028b0131e3d9784068025c8a36"
     },
     {
      "id": 238,
@@ -4147,7 +4558,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1qdWIyCee84ISeofDSIqQf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c34073a7ffdd4f54027d97ee"
     },
     {
      "id": 235,
@@ -4157,7 +4569,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7glBNFk2jX8sDCiLi5eTCI",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bdfe78242db9d66774ec3178"
     },
     {
      "id": 272,
@@ -4167,7 +4580,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1DRBjJdD9okO3bsuV9Olk3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028895aaa0a7e43437d1af8f42"
     },
     {
      "id": 236,
@@ -4177,7 +4591,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/3l1GknXejNiYzljtRJOnlv",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a6f349cd10321524e33b6d78"
     },
     {
      "id": 237,
@@ -4187,7 +4602,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7jLJW2MMWzs0IJZeOrUm71",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fc3d2686662c3fa642558220"
     },
     {
      "id": 321,
@@ -4197,7 +4613,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/0wmGGX3bl3NzwGWbYs9rkl",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e3f48e4e36aff112ae647b8"
     },
     {
      "id": 322,
@@ -4207,7 +4624,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6gYV3JBdpOv1WAT92zGTfw",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023cc7ae25598982b2d7b8db37"
     },
     {
      "id": 296,
@@ -4217,7 +4635,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/4eHk96hxicH4Av7NKLh72e",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021133aa4a931744497d490102"
     },
     {
      "id": 275,
@@ -4227,7 +4646,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/4fgbW0d5YPaXYVOyhLVXn7",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023162b03ea9aef86487635a6c"
     },
     {
      "id": 239,
@@ -4237,7 +4657,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/7IaCbpBKbNeiBi4NnFYPuU",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c7b21d864ec39770455ae32"
     },
     {
      "id": 297,
@@ -4247,7 +4668,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6AV5lW2LuzsrAoUPvqUvjM",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022bb7e116937ba44f995d7146"
     },
     {
      "id": 323,
@@ -4257,7 +4679,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2FCAXA3lETTATEtTe6GxSL",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d900b461975dd788c2733586"
     },
     {
      "id": 276,
@@ -4267,7 +4690,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5c8mpvKDwp2APly9y2dU80",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f4fe2de53dab8a334d9edc80"
     },
     {
      "id": 324,
@@ -4277,7 +4701,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/0LGbZSBpDKm80Uv6gCA3n0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e867f1337f7826e3d017e89"
     },
     {
      "id": 240,
@@ -4287,7 +4712,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/0EoWFeez2In3cbaPkohhSG",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025ceddca2de2ddf0c4de388ad"
     },
     {
      "id": 241,
@@ -4297,7 +4723,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3irPLXumaMxDrYWUyh0pb5",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02034cfc39e6cc4fe021b18021"
     },
     {
      "id": 242,
@@ -4307,7 +4734,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/1ACKUF0dnCoOd77RJsDIv4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bfec7d4bfcb3c5c5109eb5ce"
     },
     {
      "id": 277,
@@ -4317,7 +4745,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/4kxsZ7Z39C7bj9MddiQsjt",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023dbf93d22024cd96795ac8d3"
     },
     {
      "id": 243,
@@ -4327,7 +4756,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/3BzEzqSoYL1Isr9llKHSlR",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025b6d6ce0e8cfaba362ac8117"
     },
     {
      "id": 309,
@@ -4337,7 +4767,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/5Gj6SZqTqYVwjFVPYX9ac3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02547a5ec78d8c26ae49ec57a2"
     },
     {
      "id": 278,
@@ -4347,7 +4778,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/4xkV6KSEkhNugKG1E4B6tX",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cad4c7ebf006fbef83dcd278"
     },
     {
      "id": 310,
@@ -4357,7 +4789,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1LkjSwzhtTBxQyVP5YJ9U3",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f3d51640519e16ecb6ba75d7"
     },
     {
      "id": 244,
@@ -4367,7 +4800,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6QlIk495LYrb3Xkq6TQdNH",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02698cced392df3ffba1a55bcf"
     },
     {
      "id": 279,
@@ -4377,7 +4811,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2p5MB7XfH8vnit6RR7QZPn",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5eefa4b89da26cc754fd20a"
     },
     {
      "id": 325,
@@ -4387,7 +4822,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2vt1RvKm83giUg0pdoknj2",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02694fd5b48113209ec55f9150"
     },
     {
      "id": 245,
@@ -4397,7 +4833,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4Ppq9t3vl5mCfjTizwxZHT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a66bdd6038408b050877a55b"
     },
     {
      "id": 280,
@@ -4407,7 +4844,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/7c6EkRHDvA3RQUgbxkPCYE",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0296c31aed448ac5c11e9c6e2b"
     },
     {
      "id": 246,
@@ -4417,7 +4855,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/4g5ivmySnBIKAIGxqN6urz",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a3d8a6be92bd68b7e76c613"
     },
     {
      "id": 247,
@@ -4427,7 +4866,8 @@
      "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/3p7bIVjNYOeNrAUTVpDUWf",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021015657b91403e6ff9a703d5"
     },
     {
      "id": 326,
@@ -4437,7 +4877,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6VRIynUAbm7Qy2YjcZK9wy",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024ff29b373e9a11ce53be84b0"
     },
     {
      "id": 248,
@@ -4447,7 +4888,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5czzt0bHLt3eFjO0Fx2aIm",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ad4f22b8c9f46ccad527a34b"
     },
     {
      "id": 282,
@@ -4457,7 +4899,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0VGoqrhXWU1Rcz022nxPQo",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ae93359c44049058d061c520"
     },
     {
      "id": 327,
@@ -4467,7 +4910,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6ecQBe2kLkPzBgLeb4UBlW",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0203c8c1f6789a28b3316c50e2"
     },
     {
      "id": 328,
@@ -4477,7 +4921,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/6BogBKQ1IauGUWQNT27XmQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025e1ca93143d30b6d34a336a2"
     },
     {
      "id": 298,
@@ -4487,7 +4932,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/4o7H2YxsDqUqY8T4egTNex",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0203463e8aa37428d675a96aa0"
     },
     {
      "id": 299,
@@ -4497,7 +4943,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/1XSO3UTv1hWYgNdjHJs5mQ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027c316b5d21eccdbd6d3cf1b3"
     },
     {
      "id": 311,
@@ -4507,7 +4954,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/0bkhzrDy8cxdDr6ElCb09L",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0240b8a72fe59ffddfa86c4c0c"
     },
     {
      "id": 300,
@@ -4517,7 +4965,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/26ETvB9crt4Fl9BwiAQAO4",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cb7d520b980a6994fe0a0b1a"
     },
     {
      "id": 312,
@@ -4527,7 +4976,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/6IOeaZBc1r8483jsAQmjZM",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02309273da6b806f6324359e54"
     },
     {
      "id": 250,
@@ -4537,7 +4987,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/1K90m0Ev3FNws4VYc4iTKP",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029d164250cec7d8f0c9fe6eb7"
     },
     {
      "id": 283,
@@ -4547,7 +4998,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/09kR3Vl4p0jshX9NILVkfb",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02564d20535af9ec5de2ed102e"
     },
     {
      "id": 329,
@@ -4557,7 +5009,8 @@
      "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/2Zu2JHBSlEFNPfOm1f9SdO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fdab5d8eb492d1472aae389c"
     },
     {
      "id": 251,
@@ -4567,7 +5020,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/2eSLGSPqtvsFbiRO6k1AXV",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0252c9a31b0557609ea4dc3cf3"
     },
     {
      "id": 253,
@@ -4577,7 +5031,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/52VEGmDFBP7RJQA21pfaJx",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02df44c15a7de35c6aebe6a671"
     },
     {
      "id": 254,
@@ -4587,7 +5042,8 @@
      "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/7xbfFeNmQRgEovF4MPUZ12",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d0a1624f6f90aafd41c1d935"
     },
     {
      "id": 313,
@@ -4597,7 +5053,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6ki7Cj5LQzFpxGtDQeS0Kg",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022c0c64145dcfedb6dba141ab"
     },
     {
      "id": 208,
@@ -4607,7 +5064,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/2tEak8x0iooxA28Wywnd4U",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02159d345958393ae8c6d61702"
     },
     {
      "id": 212,
@@ -4617,7 +5075,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/34fcKYJJsoCe3UAFoBNi4Q",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023ceaac7486c8d9c93262bd50"
     },
     {
      "id": 288,
@@ -4627,7 +5086,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5qznOKDbcE5nYhDLK3kZsZ",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02717c2426e62035d41c10a33b"
     },
     {
      "id": 266,
@@ -4637,7 +5097,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0ciA9nAjdbQBhEIVTmIPZB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02df8f16efd9521a5a4e5fefcb"
     },
     {
      "id": 227,
@@ -4647,7 +5108,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0V1Da1sJZ4FMkA3rjFbctn",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0208c0029db92cf14fd6e660a6"
     },
     {
      "id": 273,
@@ -4657,7 +5119,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/0wCcjQdmvk5gbOt6MCudKB",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d82138c15db101cd80c41c21"
     },
     {
      "id": 281,
@@ -4667,7 +5130,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2TUqUegWtSC2qCGwFrAt2n",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ad96c5e3668a2ff2aacdef0"
     },
     {
      "id": 249,
@@ -4677,7 +5141,8 @@
      "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/5YBfrymHmGGPThK7op20RO",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0291c46d8105cdd733366ae1ee"
     },
     {
      "id": 284,
@@ -4687,7 +5152,8 @@
      "type": "album",
      "explicit": true,
      "url": "https://open.spotify.com/album/2Rk8vPHZ8CR33F5CeRMd22",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023eb02e9e78c0eabdbd58b608"
     },
     {
      "id": 252,
@@ -4697,7 +5163,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/4iR6jwX8JSMrkNdcbwdb38",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e52262af63a2b708fc10a346"
     },
     {
      "id": 255,
@@ -4707,7 +5174,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/6UJ3tNZCe0LkdmrhPlFcOT",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ad3a8e10666365ac2d9fe623"
     },
     {
      "id": 256,
@@ -4717,7 +5185,8 @@
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3wVtpHDEGMOxAAAgspRwi0",
-     "watchlist": false
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dce201fecda015a41c3b5893"
     }
    ]
   }
