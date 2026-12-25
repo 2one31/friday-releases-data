@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": 2,
- "generatedAt": "2026-12-25T19:52:41.732Z",
+ "dataVersion": 3,
+ "generatedAt": "2026-12-25T22:30:00.000Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
   "Bonez MC",
@@ -15,7 +15,7 @@
  "fridays": [
   {
    "date": "2026-12-25",
-   "count": 145,
+   "count": 228,
    "releases": [
     {
      "id": 24,
@@ -198,7 +198,7 @@
      "artist": "Califone",
      "title": "Deceleration Three",
      "category": "weitere",
-     "type": "album",
+     "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/3OJHWzGfJgOETBSvdom9Tw",
      "watchlist": false,
@@ -440,7 +440,7 @@
      "artist": "Gallows",
      "title": "CHAOS & ROT",
      "category": "weitere",
-     "type": "album",
+     "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/7p1ZWZOV3eBesISzknluTs",
      "watchlist": false,
@@ -1364,7 +1364,7 @@
      "artist": "This Is Lorelei",
      "title": "Chestnut and Dust in the Wine",
      "category": "weitere",
-     "type": "album",
+     "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/album/5rcPOwKF5VSsn7ee18fq76",
      "watchlist": false,
@@ -1485,7 +1485,7 @@
      "artist": "Yodox",
      "title": "BRÆTH",
      "category": "weitere",
-     "type": "album",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/5zldioi1Du44dAdE1J6yHx",
      "watchlist": false,
@@ -1518,7 +1518,7 @@
      "artist": "bunii",
      "title": "A Solo Trip",
      "category": "pop",
-     "type": "album",
+     "type": "single",
      "explicit": true,
      "url": "https://open.spotify.com/album/09sGw5AK6Zef5uE6guVmpZ",
      "watchlist": false,
@@ -1611,6 +1611,919 @@
      "url": "https://open.spotify.com/track/2xW1gol9EmSPB08lFgRVmV",
      "watchlist": false,
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028c13949ec85c29e4326b4b51"
+    },
+    {
+     "id": 470,
+     "artist": "Asche, Aschkobar",
+     "title": "Xmassaker 6",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2lhbuyLOeB0H94WWsHiZZ7",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0225ce16887981db4902173965"
+    },
+    {
+     "id": 471,
+     "artist": "maggi g, bhead, prodbabymilo",
+     "title": "theo ebel",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5DSjgIKnEV2lGgJiSaNvIy",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02850925de33ac76a61880fcab"
+    },
+    {
+     "id": 472,
+     "artist": "234, Flybea",
+     "title": "Bussi Baba",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1Yjk7AnZk1OegQo82F6s82",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9d29ac26a0b3c97ee38c3f8"
+    },
+    {
+     "id": 473,
+     "artist": "Schwarzkopf069",
+     "title": "Es war schon immer so",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/37vGmENaivSv3qcojEP9KR",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02141eb702f6e6156490d7e3bf"
+    },
+    {
+     "id": 474,
+     "artist": "Cr7z",
+     "title": "Hikari (Es schneit)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7p3v7EmhYBYYNCBJA8xbUO",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c507b0237b2f5da06ac471eb"
+    },
+    {
+     "id": 475,
+     "artist": "Albozz",
+     "title": "Foto von dir",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/0uBuOFGtt4czFAna9HfLsQ",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02490bcf5a43b8d1cba7f350ba"
+    },
+    {
+     "id": 476,
+     "artist": "ZEPEK LA C",
+     "title": "MISERE",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7p2VLmZdYTAbHBK95w01aj",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02301bc64f2c179169d2d1d156"
+    },
+    {
+     "id": 477,
+     "artist": "vic, ducato, enna",
+     "title": "IDIOT",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/13Hzj2RPEihyCzvHRN6gr5",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029f4041ff7e088fcb03f4355a"
+    },
+    {
+     "id": 478,
+     "artist": "damo",
+     "title": "winnie pooh",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4mH022YOssfAf5JDIeDFqV",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cb96c5a9785fd0a69a108c51"
+    },
+    {
+     "id": 479,
+     "artist": "MidgetMan",
+     "title": "DOPPEL M",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/49zHnn1QBQ3kQPvhjUUT21",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297ca06d7c7876c46364a38a4"
+    },
+    {
+     "id": 480,
+     "artist": "Neo Unleashed",
+     "title": "Hypebutton",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/02QJbO2rQQQ0KRNGmKQPzy",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0293c628175cafce17e44d0a5e"
+    },
+    {
+     "id": 481,
+     "artist": "okazy",
+     "title": "SüdNord",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/4qObmO5FkyLjefyAicbROA",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0a5922e5f73ab4febefa5cd"
+    },
+    {
+     "id": 482,
+     "artist": "MTeTu, ketacat",
+     "title": "IST DAS WIRKLICH WAHR?",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7zMj7hdhoNmkKiwzBUuRdJ",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e3d43b301af484590057a2f"
+    },
+    {
+     "id": 483,
+     "artist": "Tessa Lux",
+     "title": "INKOGNITO MÄNNER",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0i4J9SdTTQl2FOPuxxaRoy",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02eeef3bb0f3eace7e1c9cd23f"
+    },
+    {
+     "id": 484,
+     "artist": "78envoyage, wade2xt",
+     "title": "SMOKEN/BAUEN",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7MJIPV69tjxHBaoZI4fnGK",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028262ac93e506780d91a713e0"
+    },
+    {
+     "id": 485,
+     "artist": "Reda Rwena",
+     "title": "Baida mon amour",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2LVMoY33s7UTWh4KkbH9wx",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a10e2f796f3256d810156e8b"
+    },
+    {
+     "id": 486,
+     "artist": "Bako",
+     "title": "SEIT DEINEM TOD",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1jCiUJFMXLRJSZGmUAdZVH",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025bacdde7e29096aee8cd1032"
+    },
+    {
+     "id": 487,
+     "artist": "KYTO",
+     "title": "NEID",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/55fYGzGcmEe0u4Y4jQ7xfc",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02241eb9275e13552f97cfb7e4"
+    },
+    {
+     "id": 488,
+     "artist": "Zhenja",
+     "title": "Hinterzimmer",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7Fkcs5Lba7mMrhONsJUpy5",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02588318c3dc1d427b6de9bf3b"
+    },
+    {
+     "id": 489,
+     "artist": "Kranz Fafka 2011, tllpa",
+     "title": "Bolzplatz",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/29CGV6Gm845dUCpiqubA5v",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02460409950cb6a4a096e6b110"
+    },
+    {
+     "id": 490,
+     "artist": "DIZO",
+     "title": "Deza (Cousin)",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3B7AaUyN5BLSB2nkGgB8Fx",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029664484172579aef5dc62271"
+    },
+    {
+     "id": 491,
+     "artist": "bennetgriffin",
+     "title": "zwei straßen weiter",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6c2qpvugA5Ap5tfsVexSzt",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0204b0fba2edf76abab943008f"
+    },
+    {
+     "id": 492,
+     "artist": "Miran, LUSÉ",
+     "title": "Late Night Trip",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1Ap2sRW8z4zzlIzW7Mo06A",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6cd7ae7a180e319498ff1cb"
+    },
+    {
+     "id": 493,
+     "artist": "KVLN",
+     "title": "Kitchen",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5ZlRABK52TBRp7SIFMub0c",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e3a9a56c731ab1ff9c3f9f7"
+    },
+    {
+     "id": 494,
+     "artist": "OPN",
+     "title": "Jung&Asozial",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7HGFPRomRTsoLEvCSximZ5",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0218b18b896b6df3e528381f3f"
+    },
+    {
+     "id": 495,
+     "artist": "3kbene",
+     "title": "mop your street",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3NngNbIebzCOLFyWdKRW3M",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c020a30fb8b89051c32e851b"
+    },
+    {
+     "id": 496,
+     "artist": "JOE JU, luzey",
+     "title": "Mach's Kaputt",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5FwtwkOYfv62Q3k7LHtkH8",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e10f094e6c6ee891833b0ed2"
+    },
+    {
+     "id": 497,
+     "artist": "Reaf",
+     "title": "Perfect",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4TcFcL3DdYNcMPA1fR410I",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d18ca2a4e25019354d33ddda"
+    },
+    {
+     "id": 498,
+     "artist": "Willi Eyy",
+     "title": "Bilder auf der Leinwand",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1R1h596KUBAFUEhQaxd3xR",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02141eb42ddbcef4752d9409cc"
+    },
+    {
+     "id": 499,
+     "artist": "t1llgtg",
+     "title": "holiday season",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/5cUhLUYw2FadKHOV9k1xqs",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027c43ce8f259695126fc2b495"
+    },
+    {
+     "id": 500,
+     "artist": "Emos",
+     "title": "5x",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/53woP9eZizXWNLZwUeV6e7",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02abb1c98b20cbe613fc055c43"
+    },
+    {
+     "id": 501,
+     "artist": "Midano, MP4SEVEN",
+     "title": "Dreck",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/7mFLZdNmNqKfDN1eBfL4SL",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f64aebd4a0a0238f9f966a84"
+    },
+    {
+     "id": 502,
+     "artist": "paso, einssiebensam",
+     "title": "BLICKDICHT",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3M48BM8oelj79YjhtD7wG6",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0277517a214f308e3457a632f5"
+    },
+    {
+     "id": 503,
+     "artist": "jondo57",
+     "title": "Wishlist",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5shXeOa9JVVvJR5qz0wxHZ",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020ea791e426f8d02653c561bb"
+    },
+    {
+     "id": 504,
+     "artist": "Kavo",
+     "title": "BACK2BUSINESS",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1UTDrW1109JRzuM9eiV0l1",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c5c35e57ee1c15425a9bb27"
+    },
+    {
+     "id": 505,
+     "artist": "YUNG RVIDER",
+     "title": "Rvider Rvcing Club",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6LJGyYrg8tiF0N0k8P7O1n",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0270e3f63c677cefac2bce8dae"
+    },
+    {
+     "id": 506,
+     "artist": "KingslayB",
+     "title": "Stimmen im Kopf",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/7Evp8mAaF42N8xEr8cZnEK",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020cac853bfbfdf8ee8a97a709"
+    },
+    {
+     "id": 507,
+     "artist": "Leo Lässig, sternenmann",
+     "title": "anderswort",
+     "category": "deutschrap",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/1HXeMIbXn7Dcv6R5R0TENn",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf6a4df42c062fc686f4e81f"
+    },
+    {
+     "id": 508,
+     "artist": "King Orgasmus One",
+     "title": "Eros",
+     "category": "deutschrap",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4bDxnQph2nvVAkbYVLOSyH",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a383c7b25cd69610ff5f252a"
+    },
+    {
+     "id": 509,
+     "artist": "Janthug",
+     "title": "Echt",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/4eSm7rMQ603drpFdig76kv",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dca6d8af300adc43f9d2c165"
+    },
+    {
+     "id": 510,
+     "artist": "Kalite",
+     "title": "I W F Y",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/03KsbjL96rxPZBWcwgG04w",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280818c967298c5c3a4c692a2"
+    },
+    {
+     "id": 511,
+     "artist": "neznam",
+     "title": "Canim",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5sKk68mOCm0C4lAlFJgxbJ",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0278955fd8dee2054eb49d25b4"
+    },
+    {
+     "id": 512,
+     "artist": "MADE, Young Hefner",
+     "title": "Hier und da",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1o4bL7EEQGf6oQ15x18y64",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0277f556c2b797ae75cf6fcce6"
+    },
+    {
+     "id": 513,
+     "artist": "CAS046",
+     "title": "dieses Gefühl",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2nfcCdYFmR99YMTbWsM7GB",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0237c1af94ae88f03164a9eadd"
+    },
+    {
+     "id": 514,
+     "artist": "RAYYAN",
+     "title": "kilometer",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3BeEOcBPyJTOZ8jzI7og6C",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021bfe0a55aa516f8986c31f98"
+    },
+    {
+     "id": 515,
+     "artist": "Lamouzi, Locke167, Dietrich",
+     "title": "TKÜ",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/76DQzhnQDHKSV4805p2v4d",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028edde0053fc837999d2579f5"
+    },
+    {
+     "id": 516,
+     "artist": "Lucid216",
+     "title": "MediKitFreestyle",
+     "category": "deutschrap",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0uiCFOLyB1gCkqyy28hfy6",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cad2e4e1f577caea77d9b6db"
+    },
+    {
+     "id": 517,
+     "artist": "Madrigal",
+     "title": "Senin İçin Sana Değil",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2dwF37N7uiHcjGqnNSNVWA",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0254246799952579be4851dc45"
+    },
+    {
+     "id": 518,
+     "artist": "Ebru Gündeş",
+     "title": "Gençliğimde Gel",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/60VxkLJH3fP2H1kuSn1cLz",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b58bc6db76e8876f646fbd97"
+    },
+    {
+     "id": 519,
+     "artist": "Emre Fel",
+     "title": "FEL'ADOLU I",
+     "category": "tuerkisch",
+     "type": "ep",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/6veaQBxRgwAT6GwY4ocdTy",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02442c206e40239e1e5b89da99"
+    },
+    {
+     "id": 520,
+     "artist": "Nebi Demir, Büken",
+     "title": "Savaşım Bitti",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4Ad7HSUpVDMPcFwDfpFByb",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028e077459ee6b64fe9e14e2ee"
+    },
+    {
+     "id": 521,
+     "artist": "KARM6",
+     "title": "Dostlar",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/7cgSezXGQ5cAHyKhpnOsXF",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f907e0dfad02ec8b33f13e00"
+    },
+    {
+     "id": 522,
+     "artist": "Deniz Seki, Safiye",
+     "title": "Seni Seveni Sev",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3iez4WXMjGotjRF1zosx18",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f344eef6cdb147f2a15f513"
+    },
+    {
+     "id": 523,
+     "artist": "Şam, Cenk Esen",
+     "title": "Neden Ben",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5VclPMLdrtPdKqFj9NzD3d",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028417e0ca8b69401ef114fad7"
+    },
+    {
+     "id": 524,
+     "artist": "Ebru Yaşar",
+     "title": "Bu Sahilde - Vw Arena Live",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/23yfHRnFjGUal1Yuug1SA1",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025b5b861e63f661d0b04221d1"
+    },
+    {
+     "id": 525,
+     "artist": "Cem Adrian",
+     "title": "20. Yıl Senfoni Konserleri Kayıtları",
+     "category": "tuerkisch",
+     "type": "album",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/358V84u1gMVCSVE7Mn6c08",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028f209003f311ed9fcd8648d8"
+    },
+    {
+     "id": 526,
+     "artist": "Mavi",
+     "title": "MANSON",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/3G21Ny10AC3DVuwhvxGnp6",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd53bbf7413b9a53a9498c82"
+    },
+    {
+     "id": 527,
+     "artist": "EGE!",
+     "title": "bici bici",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/0KXMyMpfDZVbLJIy2LYSqo",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02082453e5c515e3122d2c0e16"
+    },
+    {
+     "id": 528,
+     "artist": "Ayla Çelik",
+     "title": "Derbeder",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/6x8VRt1I76ebspOuw4kV9U",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a2e4b1d91511d3cb4db52598"
+    },
+    {
+     "id": 529,
+     "artist": "Velet",
+     "title": "Bahçenin Tek Gülü",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4d9I8wzEeGYShorbt4P3V9",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02dffeeb7dfc8b15179961be0c"
+    },
+    {
+     "id": 530,
+     "artist": "Bülent Serttas",
+     "title": "Özel Kadın",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5nSAkWCjGowww55hHiSpie",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0207ef68d80e7b8b15fc17c5f4"
+    },
+    {
+     "id": 531,
+     "artist": "Mehmet Elmas, Yener Çevik",
+     "title": "Vallahi",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3CbvgpZzKd8Ws5LNFZJNTW",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e050ddefc19a808e06a1bea8"
+    },
+    {
+     "id": 532,
+     "artist": "JEFF",
+     "title": "UKALA",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3TCWyRV6wwmrgkFoUvrSEp",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c96c88239a4f0ac8c0834fbc"
+    },
+    {
+     "id": 533,
+     "artist": "Patron",
+     "title": "Ti Amo",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3kOU0N9qHoBaykwurUyhH2",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e4346ebe279eac2f6c0e5d39"
+    },
+    {
+     "id": 534,
+     "artist": "Hazar Altın, Çağrı Çelik",
+     "title": "En Güzel Derdim",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3VTt7A1WYZbexcaCeLoll0",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0211f009f94c5eda52b3081745"
+    },
+    {
+     "id": 535,
+     "artist": "Ayaz Erdoğan",
+     "title": "Bitmedi de",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1QCK9pEkrQ85dTQ6BlMpv2",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a94f451af0e8cf29ad8ed7e7"
+    },
+    {
+     "id": 536,
+     "artist": "Kodes Kahra, Farazi",
+     "title": "Ölüm Yalan Söylemez",
+     "category": "tuerkisch",
+     "type": "album",
+     "explicit": true,
+     "url": "https://open.spotify.com/album/4szAEzBq2pCI6CStuzFDbR",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e750636e1813eb7b41bcb5b"
+    },
+    {
+     "id": 537,
+     "artist": "Sura İskenderli",
+     "title": "Peşimdesin",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3W9A6oV18wDpyhJNPMkdTY",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0a3274a463883bee23a12d1"
+    },
+    {
+     "id": 538,
+     "artist": "Sena Şahin",
+     "title": "Şimdiden",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4b42Pzrq5CkhxZWLR9ZlG4",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0223d294a94e77d04a77fce45a"
+    },
+    {
+     "id": 539,
+     "artist": "emriboi, dante",
+     "title": "STFU FREESTYLE",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/1w7vRFU3Hbza4V0jI98HOw",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c058ebdaab0877dfa9b4f9d"
+    },
+    {
+     "id": 540,
+     "artist": "Şekersiz",
+     "title": "Sana Yine Deli Deli - Akustik",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/5hYNxsJihP5r58Aqa1vgz9",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a4804d853484406c4d07a22b"
+    },
+    {
+     "id": 541,
+     "artist": "Alp Atesoglu, Bahoz & Baran",
+     "title": "MANITA",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1ipsV4mif8vN7Afz0FnORx",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026fc2452b9097afd080c0e65a"
+    },
+    {
+     "id": 542,
+     "artist": "Havva Öğüt",
+     "title": "Aşk Mı Sandın",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/764cOEBr44mW5m8OClwSd0",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0283728c34c480d4606dafcf98"
+    },
+    {
+     "id": 543,
+     "artist": "Ohash, Bade",
+     "title": "ankara i love you but you bring me down",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6xxyFlI6d2u224VKYeZ7km",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027d70ad053626d0c2412e26a8"
+    },
+    {
+     "id": 544,
+     "artist": "Oğuz Aksaç, Dil Tengi",
+     "title": "Mor Dağlar",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2iUBILVrYq52ZSAzUAedzO",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020df0246112a265c22ff6ee1e"
+    },
+    {
+     "id": 545,
+     "artist": "melih",
+     "title": "Dünyalar Güzeli",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/3sBdUzabcgwfi8W9KgdAZY",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ea36aba89ea2fda5bd9c6848"
+    },
+    {
+     "id": 546,
+     "artist": "cudi",
+     "title": "C.U.D.I",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/78FXceF5l6ilyGA6e1e11C",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02990c3d74c47353f57d25422d"
+    },
+    {
+     "id": 547,
+     "artist": "Ali Güven",
+     "title": "Anlamadım",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/4aF9rXGqVzFLghRQmczsVE",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8032962b96a31f79a14e75f"
+    },
+    {
+     "id": 548,
+     "artist": "hasan bayar",
+     "title": "Haydar-ı Kerrâr",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/69kzXUNkQI2qYOCLzGadig",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025f303900cf67b9f9297e63a6"
+    },
+    {
+     "id": 549,
+     "artist": "Arslan, Josef",
+     "title": "BULLETPROOF",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/2cchpq9GLlIDRybD6V7yDL",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b33880e3642831e48aaf9b9d"
+    },
+    {
+     "id": 550,
+     "artist": "MERMI",
+     "title": "ÇARK",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/2eXeny1wRyYaZjLShc6K2C",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0283db9f34104cdd81dce66ea6"
+    },
+    {
+     "id": 551,
+     "artist": "Grogi",
+     "title": "Platin Boy",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": true,
+     "url": "https://open.spotify.com/track/6gMwaafHJ4xNoq9QMW1jP8",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f33a1a04e65f4b7a87067561"
+    },
+    {
+     "id": 552,
+     "artist": "ODENN",
+     "title": "The Sun",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/track/1HvKq4rLJyRYUXD8XGyte8",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029b79ea9e2e1400a32acf4726"
     }
    ]
   },
@@ -1700,7 +2613,7 @@
      "artist": "Akim4t4",
      "title": "Y&Y (sag nochmal)",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/5nTEfSBDwGqVeVjKbFG37a",
      "watchlist": false,
@@ -2096,7 +3009,7 @@
      "artist": "Dews Pegahorn",
      "title": "deserve your Love",
      "category": "pop",
-     "type": "single",
+     "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/4ffKkPe2tBLCJwVeDh60HQ",
      "watchlist": false,
@@ -2283,7 +3196,7 @@
      "artist": "Haaland936",
      "title": "Achraf Hakimi (RV)",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/1Q2fcgHfJaSsyvfjWCbZMN",
      "watchlist": false,
@@ -2349,7 +3262,7 @@
      "artist": "Hawsa",
      "title": "Yallâh",
      "category": "us-rap",
-     "type": "single",
+     "type": "album",
      "explicit": false,
      "url": "https://open.spotify.com/album/28RETl5tXBj0jC10p5e8aL",
      "watchlist": false,
@@ -2371,7 +3284,7 @@
      "artist": "IBRA",
      "title": "weil ich anders bin.",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/6RMgcaXIefYgHJnOLb9pKr",
      "watchlist": false,
@@ -2767,7 +3680,7 @@
      "artist": "MC Bomber, MC Kneipenkrieger",
      "title": "Ernstfall",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/2Se3dQlSJ8g9JwoeLLpKJ3",
      "watchlist": false,
@@ -2943,7 +3856,7 @@
      "artist": "Mucco, Niyas",
      "title": "Haus ohne Fenster",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/21VuiD0dpausGxTZP6oEvD",
      "watchlist": false,
@@ -3273,7 +4186,7 @@
      "artist": "Samy Deluxe, DJ Desue, Afrob, morten",
      "title": "Flikka Flakka",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": false,
      "url": "https://open.spotify.com/album/383ToUviBVKZjzbWeQwdym",
      "watchlist": false,
@@ -3548,7 +4461,7 @@
      "artist": "UNTER OBSI, DIZZY, 60 Kilo",
      "title": "Loop",
      "category": "deutschrap",
-     "type": "single",
+     "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/36XwU2TIBmkryaEbzDbZs4",
      "watchlist": false,
@@ -3592,7 +4505,7 @@
      "artist": "X Ambassadors",
      "title": "Incomplete",
      "category": "pop",
-     "type": "single",
+     "type": "ep",
      "explicit": true,
      "url": "https://open.spotify.com/album/5qvkD5KFkUVoNmvU20lqgl",
      "watchlist": false,
@@ -3745,7 +4658,7 @@
      "id": 466,
      "artist": "manifest",
      "title": "TRALALA",
-     "category": "pop",
+     "category": "tuerkisch",
      "type": "single",
      "explicit": false,
      "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
@@ -5190,5 +6103,1064 @@
     }
    ]
   }
- ]
+ ],
+ "chartsUpdatedAt": "2026-12-25",
+ "charts": {
+  "deutschland": [
+   {
+    "rank": 1,
+    "artist": "Wham!",
+    "title": "Last Christmas",
+    "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d"
+   },
+   {
+    "rank": 2,
+    "artist": "Shakin' Stevens",
+    "title": "Merry Christmas Everyone",
+    "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb"
+   },
+   {
+    "rank": 3,
+    "artist": "Mariah Carey",
+    "title": "All I Want for Christmas Is You",
+    "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31"
+   },
+   {
+    "rank": 4,
+    "artist": "Brenda Lee",
+    "title": "Rockin' Around The Christmas Tree",
+    "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3"
+   },
+   {
+    "rank": 5,
+    "artist": "José Feliciano",
+    "title": "Feliz Navidad",
+    "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ddf52275ffabcc1151c65cae"
+   },
+   {
+    "rank": 6,
+    "artist": "Michael Bublé",
+    "title": "It's Beginning to Look a Lot like Christmas",
+    "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2"
+   },
+   {
+    "rank": 7,
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea"
+   },
+   {
+    "rank": 8,
+    "artist": "Kelly Clarkson",
+    "title": "Underneath the Tree",
+    "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905"
+   },
+   {
+    "rank": 9,
+    "artist": "Chris Rea",
+    "title": "Driving Home for Christmas - 2019 Remaster",
+    "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02952d1b269c3e6db7bf69974b"
+   },
+   {
+    "rank": 10,
+    "artist": "Ariana Grande",
+    "title": "Santa Tell Me",
+    "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5"
+   },
+   {
+    "rank": 11,
+    "artist": "Bobby Helms",
+    "title": "Jingle Bell Rock",
+    "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17"
+   },
+   {
+    "rank": 12,
+    "artist": "Sia",
+    "title": "Snowman",
+    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef"
+   },
+   {
+    "rank": 13,
+    "artist": "John Lennon, Yoko Ono",
+    "title": "Happy Xmas (War Is Over) - Remastered 2010",
+    "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261a389971d7842d02b0623ab"
+   },
+   {
+    "rank": 14,
+    "artist": "Melanie Thornton",
+    "title": "Wonderful Dream (Holidays Are Coming) - Radio Version",
+    "url": "https://open.spotify.com/track/0SvD6EdetxVtXei2JhkV4B",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02467ce871a68075576bf5121f"
+   },
+   {
+    "rank": 15,
+    "artist": "Paul McCartney",
+    "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+    "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023cef016d13d82873d45af84a"
+   },
+   {
+    "rank": 16,
+    "artist": "Queen",
+    "title": "Thank God It's Christmas",
+    "url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02975560eaf8d7e9addc85f30d"
+   },
+   {
+    "rank": 17,
+    "artist": "Andy Williams",
+    "title": "It's the Most Wonderful Time of the Year",
+    "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc5b8079eaec602335cc6e5d"
+   },
+   {
+    "rank": 18,
+    "artist": "The Ronettes",
+    "title": "Sleigh Ride",
+    "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d"
+   },
+   {
+    "rank": 19,
+    "artist": "Bryan Adams",
+    "title": "Christmas Time",
+    "url": "https://open.spotify.com/track/7LoFMtL7hxP9tr5HYyyUrJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02def4e543ccd1749e76df9237"
+   },
+   {
+    "rank": 20,
+    "artist": "Ed Sheeran, Elton John",
+    "title": "Merry Christmas",
+    "url": "https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e5156542d6671ca5e98fa28"
+   },
+   {
+    "rank": 21,
+    "artist": "Justin Bieber",
+    "title": "Mistletoe",
+    "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02150735e299793260f515b194"
+   },
+   {
+    "rank": 22,
+    "artist": "Band Aid",
+    "title": "Do They Know It's Christmas? - 1984 Version",
+    "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d549b09f0264901929eaa6e8"
+   },
+   {
+    "rank": 23,
+    "artist": "Pentatonix",
+    "title": "Hallelujah",
+    "url": "https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024170bf990141a556b4dc3b90"
+   },
+   {
+    "rank": 24,
+    "artist": "Michael Bublé",
+    "title": "Holly Jolly Christmas",
+    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2"
+   },
+   {
+    "rank": 25,
+    "artist": "Kelly Clarkson, Ariana Grande",
+    "title": "Santa, Can’t You Hear Me",
+    "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f2f787970d13c57dfc7f4b"
+   },
+   {
+    "rank": 26,
+    "artist": "Dean Martin",
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "url": "https://open.spotify.com/track/2L9QLAhrvtP4EYg1lY0Tnw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea"
+   },
+   {
+    "rank": 27,
+    "artist": "Elton John",
+    "title": "Step Into Christmas - Remastered 1995",
+    "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d005d6881d80313c1127580"
+   },
+   {
+    "rank": 28,
+    "artist": "Britney Spears",
+    "title": "My Only Wish (This Year)",
+    "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0216ed688a08ecd351560f4566"
+   },
+   {
+    "rank": 29,
+    "artist": "Rolf Zuckowski",
+    "title": "In der Weihnachtsbäckerei",
+    "url": "https://open.spotify.com/track/5RxYjZmEaCYgYZ5Yht7Xc7",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6b73f9c80a6b5f2b84b614f"
+   },
+   {
+    "rank": 30,
+    "artist": "Gwen Stefani, Blake Shelton",
+    "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+    "url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1ead165a7504b97e66ea7c4"
+   },
+   {
+    "rank": 31,
+    "artist": "Jonas Brothers",
+    "title": "Like It's Christmas",
+    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1"
+   },
+   {
+    "rank": 32,
+    "artist": "Darlene Love",
+    "title": "Christmas (Baby Please Come Home)",
+    "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4"
+   },
+   {
+    "rank": 33,
+    "artist": "Coldplay",
+    "title": "Christmas Lights",
+    "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f30d36db3dd22681531d1da"
+   },
+   {
+    "rank": 34,
+    "artist": "John Williams",
+    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+    "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f497846e25233023ca7cb8b1"
+   },
+   {
+    "rank": 35,
+    "artist": "Olivia Dean",
+    "title": "The Christmas Song",
+    "url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d06d742f447db58556906bc"
+   },
+   {
+    "rank": 36,
+    "artist": "Sarah Connor",
+    "title": "Ring Out The Bells",
+    "url": "https://open.spotify.com/track/2ykBpMiRAKvii89MMclhp9",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02afcf65caebe49ed4f57e47ee"
+   },
+   {
+    "rank": 37,
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+    "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04"
+   },
+   {
+    "rank": 38,
+    "artist": "Chuck Berry",
+    "title": "Run Rudolph Run",
+    "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02849bb2723ebca078338e26c2"
+   },
+   {
+    "rank": 39,
+    "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
+    "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+    "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5f598be32d3027b9578ecd6"
+   },
+   {
+    "rank": 40,
+    "artist": "Frank Sinatra",
+    "title": "Jingle Bells - Remastered 1999",
+    "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594"
+   },
+   {
+    "rank": 41,
+    "artist": "Daryl Hall & John Oates",
+    "title": "Jingle Bell Rock - Daryl's Version",
+    "url": "https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02758f7f6791ee819e6c2999b4"
+   },
+   {
+    "rank": 42,
+    "artist": "Eagles",
+    "title": "Please Come Home for Christmas - 2013 Remaster",
+    "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d4362a2b2e39422000f8ed3"
+   },
+   {
+    "rank": 43,
+    "artist": "The Pogues, Kirsty MacColl",
+    "title": "Fairytale of New York (feat. Kirsty MacColl)",
+    "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5"
+   },
+   {
+    "rank": 44,
+    "artist": "Nat King Cole",
+    "title": "Deck The Hall - Remastered 1999",
+    "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04"
+   },
+   {
+    "rank": 45,
+    "artist": "Slade",
+    "title": "Merry Xmas Everybody",
+    "url": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02758f4d7a3f9e85e7f54c9342"
+   },
+   {
+    "rank": 46,
+    "artist": "Meghan Trainor",
+    "title": "I'll Be Home",
+    "url": "https://open.spotify.com/track/0lTurWECr2XL607eJAj1A3",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020753a386572b590eb0728227"
+   },
+   {
+    "rank": 47,
+    "artist": "Frank Sinatra, B. Swanson Quartet",
+    "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+    "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029457e3a848ca8bc8270f6057"
+   },
+   {
+    "rank": 48,
+    "artist": "Ava Max",
+    "title": "Christmas Without You",
+    "url": "https://open.spotify.com/track/1QLZKzC2pjP4ySf4ALrNhm",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021c9957793d7f7c2417e123eb"
+   },
+   {
+    "rank": 49,
+    "artist": "Katy Perry",
+    "title": "Cozy Little Christmas",
+    "url": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b24ac6c9632013d83ee90876"
+   },
+   {
+    "rank": 50,
+    "artist": "Band Aid 30",
+    "title": "Do They Know It's Christmas? - 2014",
+    "url": "https://open.spotify.com/track/6MAwuKSMaiWS2N40ncEdEc",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bbdf61822247f0459c4c765d"
+   }
+  ],
+  "usa": [
+   {
+    "rank": 1,
+    "artist": "Brenda Lee",
+    "title": "Rockin' Around The Christmas Tree",
+    "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3"
+   },
+   {
+    "rank": 2,
+    "artist": "Bobby Helms",
+    "title": "Jingle Bell Rock",
+    "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17"
+   },
+   {
+    "rank": 3,
+    "artist": "Wham!",
+    "title": "Last Christmas",
+    "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d"
+   },
+   {
+    "rank": 4,
+    "artist": "Mariah Carey",
+    "title": "All I Want for Christmas Is You",
+    "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31"
+   },
+   {
+    "rank": 5,
+    "artist": "Andy Williams",
+    "title": "It's the Most Wonderful Time of the Year",
+    "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc5b8079eaec602335cc6e5d"
+   },
+   {
+    "rank": 6,
+    "artist": "The Ronettes",
+    "title": "Sleigh Ride",
+    "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d"
+   },
+   {
+    "rank": 7,
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "url": "https://open.spotify.com/track/6LKD8vAApYGpDBBXRgXBsO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235a0455defef176fd6f85bc5"
+   },
+   {
+    "rank": 8,
+    "artist": "Darlene Love",
+    "title": "Christmas (Baby Please Come Home)",
+    "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4"
+   },
+   {
+    "rank": 9,
+    "artist": "Ariana Grande",
+    "title": "Santa Tell Me",
+    "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5"
+   },
+   {
+    "rank": 10,
+    "artist": "Kelly Clarkson",
+    "title": "Underneath the Tree",
+    "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905"
+   },
+   {
+    "rank": 11,
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea"
+   },
+   {
+    "rank": 12,
+    "artist": "José Feliciano",
+    "title": "Feliz Navidad",
+    "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ddf52275ffabcc1151c65cae"
+   },
+   {
+    "rank": 13,
+    "artist": "Michael Bublé",
+    "title": "Holly Jolly Christmas",
+    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2"
+   },
+   {
+    "rank": 14,
+    "artist": "Chuck Berry",
+    "title": "Run Rudolph Run",
+    "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02849bb2723ebca078338e26c2"
+   },
+   {
+    "rank": 15,
+    "artist": "Sia",
+    "title": "Snowman",
+    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef"
+   },
+   {
+    "rank": 16,
+    "artist": "Michael Bublé",
+    "title": "It's Beginning to Look a Lot like Christmas",
+    "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2"
+   },
+   {
+    "rank": 17,
+    "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
+    "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+    "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5f598be32d3027b9578ecd6"
+   },
+   {
+    "rank": 18,
+    "artist": "Paul McCartney",
+    "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+    "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023cef016d13d82873d45af84a"
+   },
+   {
+    "rank": 19,
+    "artist": "Justin Bieber",
+    "title": "Mistletoe",
+    "url": "https://open.spotify.com/track/37Rls18L8MmUMtdgMAc9EF",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e568e7992d77c07a0807f37e"
+   },
+   {
+    "rank": 20,
+    "artist": "Eagles",
+    "title": "Please Come Home for Christmas - 2013 Remaster",
+    "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d4362a2b2e39422000f8ed3"
+   },
+   {
+    "rank": 21,
+    "artist": "Burl Ives",
+    "title": "A Holly Jolly Christmas",
+    "url": "https://open.spotify.com/track/77khP2fIVhSW23NwxrRluh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02efe2a536761d4f8e8401ae62"
+   },
+   {
+    "rank": 22,
+    "artist": "Bing Crosby, The Andrews Sisters",
+    "title": "Mele Kalikimaka (Merry Christmas)",
+    "url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028004cd6b343732b0e1e666f5"
+   },
+   {
+    "rank": 23,
+    "artist": "Nat King Cole",
+    "title": "Deck The Hall",
+    "url": "https://open.spotify.com/track/6K3w9IsUVZ71tfd7OJaQbz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0235a0455defef176fd6f85bc5"
+   },
+   {
+    "rank": 24,
+    "artist": "John Lennon, Yoko Ono",
+    "title": "Happy Xmas (War Is Over) - Remastered 2010",
+    "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261a389971d7842d02b0623ab"
+   },
+   {
+    "rank": 25,
+    "artist": "Bing Crosby, Ken Darby Singers, John Scott Trotter & His Orchestra",
+    "title": "White Christmas - 1947 Version",
+    "url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028004cd6b343732b0e1e666f5"
+   },
+   {
+    "rank": 26,
+    "artist": "Elvis Presley",
+    "title": "Blue Christmas",
+    "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a2a6d54759001ebdfe9a37a1"
+   },
+   {
+    "rank": 27,
+    "artist": "The Beach Boys",
+    "title": "Little Saint Nick - Stereo Version",
+    "url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201fddd583cbfb63684ca2a6a"
+   },
+   {
+    "rank": 28,
+    "artist": "Frank Sinatra",
+    "title": "Jingle Bells - Remastered 1999",
+    "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594"
+   },
+   {
+    "rank": 29,
+    "artist": "Frank Sinatra",
+    "title": "Have Yourself A Merry Little Christmas - Remastered 1999",
+    "url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594"
+   },
+   {
+    "rank": 30,
+    "artist": "Donny Hathaway",
+    "title": "This Christmas",
+    "url": "https://open.spotify.com/track/6LspPxblJ0cVijJYZokX49",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0299290e9599c0fc31c77ba5dc"
+   },
+   {
+    "rank": 31,
+    "artist": "Eartha Kitt, Henri René and His Orchestra",
+    "title": "Santa Baby (with Henri René & His Orchestra)",
+    "url": "https://open.spotify.com/track/3EO3fBZjoiiNPozbdplKJf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02377c41eb68b3bbafb890498f"
+   },
+   {
+    "rank": 32,
+    "artist": "Vince Guaraldi Trio",
+    "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+    "url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a1a04f5b1f06b342028e9a09"
+   },
+   {
+    "rank": 33,
+    "artist": "John Williams",
+    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+    "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f497846e25233023ca7cb8b1"
+   },
+   {
+    "rank": 34,
+    "artist": "Frank Sinatra, B. Swanson Quartet",
+    "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
+    "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029457e3a848ca8bc8270f6057"
+   },
+   {
+    "rank": 35,
+    "artist": "Gene Autry",
+    "title": "Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version",
+    "url": "https://open.spotify.com/track/25leEEaz1gIpp7o21Fqyjo",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0261b80b3738446f5eedc3610d"
+   },
+   {
+    "rank": 36,
+    "artist": "Elton John",
+    "title": "Step Into Christmas - Remastered 1995",
+    "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d005d6881d80313c1127580"
+   },
+   {
+    "rank": 37,
+    "artist": "Kelly Clarkson, Ariana Grande",
+    "title": "Santa, Can’t You Hear Me",
+    "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f2f787970d13c57dfc7f4b"
+   },
+   {
+    "rank": 38,
+    "artist": "Burl Ives",
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "url": "https://open.spotify.com/track/47otoIkhx3fkdivEXL5OB6",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe2a536761d4f8e8401ae62"
+   },
+   {
+    "rank": 39,
+    "artist": "The Jackson 5",
+    "title": "I Saw Mommy Kissing Santa Claus",
+    "url": "https://open.spotify.com/track/15sxLiiChE5dCW3Y756oas",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0208a0fe33e91b991d2c9c9cde"
+   },
+   {
+    "rank": 40,
+    "artist": "Pentatonix",
+    "title": "Hallelujah",
+    "url": "https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024170bf990141a556b4dc3b90"
+   },
+   {
+    "rank": 41,
+    "artist": "Gwen Stefani, Blake Shelton",
+    "title": "You Make It Feel Like Christmas (with Blake Shelton)",
+    "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b66011c60568cca5a2da9f5"
+   },
+   {
+    "rank": 42,
+    "artist": "Laufey",
+    "title": "Winter Wonderland",
+    "url": "https://open.spotify.com/track/4MQOInul4Fa1ymK6ocq0jM",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2a2c62937062eeb9465e3dc"
+   },
+   {
+    "rank": 43,
+    "artist": "Bruce Springsteen",
+    "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+    "url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a68798b2ac41fde44823eb5"
+   },
+   {
+    "rank": 44,
+    "artist": "Olivia Rodrigo",
+    "title": "take me home (4 christmas)",
+    "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02046e076b1fba2bac0770f65f"
+   },
+   {
+    "rank": 45,
+    "artist": "Jonas Brothers",
+    "title": "Like It's Christmas",
+    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1"
+   },
+   {
+    "rank": 46,
+    "artist": "Sabrina Carpenter",
+    "title": "A Nonsense Christmas",
+    "url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024601ead4fc2b9b65627b8298"
+   },
+   {
+    "rank": 47,
+    "artist": "Stevie Wonder",
+    "title": "What Christmas Means To Me",
+    "url": "https://open.spotify.com/track/7xZsOJBebpV9lsX3XUV7x3",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02140aad15d3534ee70bfd4561"
+   },
+   {
+    "rank": 48,
+    "artist": "Mariah Carey",
+    "title": "Christmas (Baby Please Come Home)",
+    "url": "https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31"
+   },
+   {
+    "rank": 49,
+    "artist": "Bing Crosby",
+    "title": "Do You Hear What I Hear? - Remastered 2006",
+    "url": "https://open.spotify.com/track/4cQ9ucRx0brWky04cw1Mxr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aed56f1aae86d7277fd3a44c"
+   },
+   {
+    "rank": 50,
+    "artist": "Band Aid",
+    "title": "Do They Know It's Christmas? - 1984 Version",
+    "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d549b09f0264901929eaa6e8"
+   }
+  ],
+  "tuerkei": [
+   {
+    "rank": 1,
+    "artist": "BEGE, Aleina",
+    "title": "Medcezir",
+    "url": "https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0232e93a768d3811c58572f404"
+   },
+   {
+    "rank": 2,
+    "artist": "Zeki Arkun",
+    "title": "AYRILIYORUZ",
+    "url": "https://open.spotify.com/track/1QFkEeBqQXP1naUsu85bYI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5"
+   },
+   {
+    "rank": 3,
+    "artist": "CRUSH, EDIS",
+    "title": "illüzyon",
+    "url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca1704a044f7fc4187bb7da1"
+   },
+   {
+    "rank": 4,
+    "artist": "Ahiyan",
+    "title": "Karaca",
+    "url": "https://open.spotify.com/track/6ANUpncl3AVURIVRD6AT7t",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027073a31ae16f8b537f32b76b"
+   },
+   {
+    "rank": 5,
+    "artist": "Ahiyan",
+    "title": "Kralın Kızı",
+    "url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02188eee3ba9a236b733333de8"
+   },
+   {
+    "rank": 6,
+    "artist": "BLOK3",
+    "title": "Sebebi Yar",
+    "url": "https://open.spotify.com/track/1gd1TicErR4bwjR3CYxyra",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 7,
+    "artist": "BLOK3",
+    "title": "Kırgınım",
+    "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 8,
+    "artist": "BLOK3",
+    "title": "Kayıp Kalp",
+    "url": "https://open.spotify.com/track/3H4aYDeSswC31fSOWJtWdg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 9,
+    "artist": "Emir Can İğrek",
+    "title": "Geçmiş Geçmişte",
+    "url": "https://open.spotify.com/track/1uqJRzjN2AOwAkT2sBO3Xv",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0215a59c405a9978b7883f225c"
+   },
+   {
+    "rank": 10,
+    "artist": "Motive",
+    "title": "YIN YANG",
+    "url": "https://open.spotify.com/track/1hvPVRogJLyumymUkWivXx",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d55cc116abf2fe8ab2e0d227"
+   },
+   {
+    "rank": 11,
+    "artist": "Mabel Matiz",
+    "title": "Umrumdışı",
+    "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281f6518631adcebba825a667"
+   },
+   {
+    "rank": 12,
+    "artist": "Lvbel C5, AKDO, lucia c6",
+    "title": "LAMBoOoOoOo",
+    "url": "https://open.spotify.com/track/3mkp8SAwCEQuZpNqFqYALD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023944ef4e80a6625917f5b38e"
+   },
+   {
+    "rank": 13,
+    "artist": "BLOK3, Poizi",
+    "title": "Çok Güzel Gülüyorsun",
+    "url": "https://open.spotify.com/track/7rsrUU3OGXQwTHWWMZwlw8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 14,
+    "artist": "Başar Keklik",
+    "title": "Gonca Mualla",
+    "url": "https://open.spotify.com/track/7pLDzl6wSd5HNzvacPSEk2",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020b2cd53588c059f74ecb7803"
+   },
+   {
+    "rank": 15,
+    "artist": "Berksan",
+    "title": "Aşka",
+    "url": "https://open.spotify.com/track/3Hv8vpUGlnlN6Z8G86hNNC",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02053ce17695388838712a92c1"
+   },
+   {
+    "rank": 16,
+    "artist": "manifest",
+    "title": "TRALALA",
+    "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dae056def422ee617c5ad0d8"
+   },
+   {
+    "rank": 17,
+    "artist": "Candan Erçetin",
+    "title": "Gamsız Hayat",
+    "url": "https://open.spotify.com/track/0MKjkTpnPt1OI1YFV1N1ZO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb0356a01d01ef3abb4d3010"
+   },
+   {
+    "rank": 18,
+    "artist": "Samet Kardeşler, Sıla Şahin",
+    "title": "Bu Aşk",
+    "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fef01626aa1f6704affcbe2e"
+   },
+   {
+    "rank": 19,
+    "artist": "Bora Duran",
+    "title": "Döndüm",
+    "url": "https://open.spotify.com/track/2pc1hu3tfc90Ito191MM9J",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c69c512b0e3d0ed3f7480a7"
+   },
+   {
+    "rank": 20,
+    "artist": "Yung Ouzo, Tanerman",
+    "title": "en baba rüzgarda yanar ateş (GODBLESS)",
+    "url": "https://open.spotify.com/track/2GJ2xsbWkrQNOgy45RRKU4",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280d1ae960a5413a88d133952"
+   },
+   {
+    "rank": 21,
+    "artist": "AURA",
+    "title": "2036",
+    "url": "https://open.spotify.com/track/3KTliAku3po0jQOJMf4kXw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a30402ea1b88f980a71e51cc"
+   },
+   {
+    "rank": 22,
+    "artist": "BLOK3",
+    "title": "KUSURA BAKMA",
+    "url": "https://open.spotify.com/track/1uxByMuB5lMP8iwMhkzwFu",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 23,
+    "artist": "Motive",
+    "title": "Kimin Umrunda ?",
+    "url": "https://open.spotify.com/track/6lJwC00zxqw7JmNRCzURei",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b84231479d7a36da900f38f0"
+   },
+   {
+    "rank": 24,
+    "artist": "KAVAK, BAKAN",
+    "title": "PIONEER",
+    "url": "https://open.spotify.com/track/4bgJhSS0oGtdBNIGF0IN3X",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028366d352878a3e8596cfb24a"
+   },
+   {
+    "rank": 25,
+    "artist": "BLOK3",
+    "title": "Değiştiremezsin Yazılmışsa",
+    "url": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb"
+   },
+   {
+    "rank": 26,
+    "artist": "Kayahan",
+    "title": "Onsuz Olmuyor",
+    "url": "https://open.spotify.com/track/44gdhFuZLubVlJ0uJvjSOz",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246bec8c5ab8df75b3ca1261e"
+   },
+   {
+    "rank": 27,
+    "artist": "Murat Boz",
+    "title": "Gün Ağardı",
+    "url": "https://open.spotify.com/track/7KglDqFffEIOzF1mkx1N0o",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029dfc5ebaffb685b8492ceb13"
+   },
+   {
+    "rank": 28,
+    "artist": "manifest, Ajda Pekkan",
+    "title": "Hileli",
+    "url": "https://open.spotify.com/track/4eBE6hpwm7aJxIY4iwgwU8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0268bf830b9d954889967c81b2"
+   },
+   {
+    "rank": 29,
+    "artist": "Neşe Karaböcek",
+    "title": "Beni Ellere Bıraktın",
+    "url": "https://open.spotify.com/track/6eteYKYVUjNoBEQ3OQkp3H",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02127905a22bb4ca57d735f4ab"
+   },
+   {
+    "rank": 30,
+    "artist": "Eypio",
+    "title": "Şahidim",
+    "url": "https://open.spotify.com/track/3xnGK6EsiHUrDdHqjrbDC3",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023194ea4525e13b4d5cf48595"
+   },
+   {
+    "rank": 31,
+    "artist": "İzel",
+    "title": "Işıklı Yol",
+    "url": "https://open.spotify.com/track/2ZM3RY8gGKVMbfXMhx0wCJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02223a7d050f80d8bb9a29b00e"
+   },
+   {
+    "rank": 32,
+    "artist": "Onur Atmaca",
+    "title": "Oy Dedim",
+    "url": "https://open.spotify.com/track/5oS6MhVXXQ0bdoumQJw2US",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261d36e635c7d135c9ca0a0dd"
+   },
+   {
+    "rank": 33,
+    "artist": "Sagopa Kajmer",
+    "title": "Oldu Olanlar - Sago K 2022 Remix",
+    "url": "https://open.spotify.com/track/6uJHn8HeSrglMQSZ7stMIB",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02621fe38a73b2a45e9be957d3"
+   },
+   {
+    "rank": 34,
+    "artist": "Dedublüman, Sıla",
+    "title": "Acı Bal - Dedub Sessions II",
+    "url": "https://open.spotify.com/track/1oYZDobKrPvJCfiiU4Xe3H",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1f337f2170325a8379addb9"
+   },
+   {
+    "rank": 35,
+    "artist": "Motive",
+    "title": "Yüce Aşk",
+    "url": "https://open.spotify.com/track/4nmGipl4hRBing7os8hAVM",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce9c92c245bb70da3fe0c470"
+   },
+   {
+    "rank": 36,
+    "artist": "Wegh",
+    "title": "Geri Ver",
+    "url": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257a8fe9eac772817bdce0c47"
+   },
+   {
+    "rank": 37,
+    "artist": "Ebru Gündeş",
+    "title": "Beyaz",
+    "url": "https://open.spotify.com/track/01BIEhvSOowecScRovMFll",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ba632c08e3ca8342c20017a5"
+   },
+   {
+    "rank": 38,
+    "artist": "Ayna",
+    "title": "Yeniden de Sevebiliriz... Akdeniz",
+    "url": "https://open.spotify.com/track/77dvJ1W6YyXVlVPbhfNbK1",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db57e7711221ba8b100c57e6"
+   },
+   {
+    "rank": 39,
+    "artist": "Poizi",
+    "title": "Başımda Belalar",
+    "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5a68d5e1d7115826c3f2ca7"
+   },
+   {
+    "rank": 40,
+    "artist": "manifest",
+    "title": "Toz Pembe",
+    "url": "https://open.spotify.com/track/24CSPGkF9QB1zW07dgtZhr",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02872e8421fdd7c0e50c76060f"
+   },
+   {
+    "rank": 41,
+    "artist": "Ati242",
+    "title": "Maraton",
+    "url": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef515a24ca4190ad477b3363"
+   },
+   {
+    "rank": 42,
+    "artist": "Zeki Arkun",
+    "title": "KISKANÇ",
+    "url": "https://open.spotify.com/track/5s0NsfcDicif5VsZdI8lY5",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5"
+   },
+   {
+    "rank": 43,
+    "artist": "BEGE, Nova Norda",
+    "title": "Yeniden",
+    "url": "https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213f638a673b2afedca54589f"
+   },
+   {
+    "rank": 44,
+    "artist": "Motive",
+    "title": "Akila",
+    "url": "https://open.spotify.com/track/6TiCIA7EPfjSqpfRP5XKDf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da72e32fbd67fafdf6983379"
+   },
+   {
+    "rank": 45,
+    "artist": "Zeki Arkun",
+    "title": "VEDA BUSESİ",
+    "url": "https://open.spotify.com/track/0g5PQ6iQKufImz6HZPwEdz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5"
+   },
+   {
+    "rank": 46,
+    "artist": "Kubilay Karça",
+    "title": "Ayaza Serdim",
+    "url": "https://open.spotify.com/track/7wZRlmI91BOt7JF7rMOrej",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02824f05bccea67f58616ce796"
+   },
+   {
+    "rank": 47,
+    "artist": "Semicenk",
+    "title": "Gözlerin Yabancı",
+    "url": "https://open.spotify.com/track/3HectfTMBv5tSPF0pBJAu1",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6ebf77400d5b04d53f4a7d0"
+   },
+   {
+    "rank": 48,
+    "artist": "Eypio",
+    "title": "Sana Rağmen",
+    "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028950f44439d28834874e935c"
+   },
+   {
+    "rank": 49,
+    "artist": "Era7capone, MODIE, KERO",
+    "title": "LOCADA 4 MODEL",
+    "url": "https://open.spotify.com/track/2bf5eC12DWkcA6vKBGkjB8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d97da848ca0f94fcdc828d82"
+   },
+   {
+    "rank": 50,
+    "artist": "manifest",
+    "title": "Daha İyi",
+    "url": "https://open.spotify.com/track/2AhfH5OG1o12XEqGZUgEPT",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d929de2276b676e8e4772e4e"
+   }
+  ]
+ }
 }
