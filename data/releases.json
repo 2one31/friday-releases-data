@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 4,
+ "dataVersion": 5,
  "generatedAt": "2026-12-26T01:57:15.000Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -13816,5 +13816,118 @@
     "prevRank": 0
    }
   ]
- }
+ },
+ "concertsUpdatedAt": "2026-12-26",
+ "concerts": [
+  {
+   "artist": "Ebru Gündeş",
+   "title": "EBRU GÜNDES | Box seat",
+   "date": "2027-06-11",
+   "time": "21:00",
+   "city": "Berlin",
+   "venue": "Uber Arena",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.ticketmaster.de%2Fevent%2Febru-gundes-%257C-box-seat-tickets%2F471165435%3Flanguage%3Den-us&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "Bonez MC",
+   "title": "Heroes Festival Geiselwind 2027 - Opening Day",
+   "date": "2027-06-17",
+   "time": "18:00",
+   "city": "Geiselwind",
+   "venue": "Eventzentrum Strohofer",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-geiselwind-2027-opening-day-tickets-BZ7NHC%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "RAF Camora",
+   "title": "Heroes Festival Geiselwind 2027 - Opening Day",
+   "date": "2027-06-17",
+   "time": "18:00",
+   "city": "Geiselwind",
+   "venue": "Eventzentrum Strohofer",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-geiselwind-2027-opening-day-tickets-BZ7NHC%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "Bonez MC",
+   "title": "Heroes Festival Geiselwind 2027 - Weekend Tickets",
+   "date": "2027-06-18",
+   "time": "14:00",
+   "city": "Geiselwind",
+   "venue": "Eventzentrum Strohofer",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-geiselwind-2027-weekend-tickets-tickets-RJNDBW%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "OG Keemo",
+   "title": "Heroes Festival Geiselwind 2027 - Freitag Tickets",
+   "date": "2027-06-18",
+   "time": "14:00",
+   "city": "Geiselwind",
+   "venue": "Eventzentrum Strohofer",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-geiselwind-2027-freitag-tickets-tickets-QNJDZL%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "RAF Camora",
+   "title": "Heroes Festival Geiselwind 2027 - Weekend Tickets",
+   "date": "2027-06-18",
+   "time": "14:00",
+   "city": "Geiselwind",
+   "venue": "Eventzentrum Strohofer",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-geiselwind-2027-weekend-tickets-tickets-RJNDBW%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "OG Keemo",
+   "title": "Heroes Festival Freiburg 2027 - Weekend Tickets",
+   "date": "2027-09-10",
+   "time": "13:00",
+   "city": "Freiburg",
+   "venue": "Messe Freiburg",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fheroes-festival-freiburg-2027-weekend-tickets-tickets-74V09Q%3Fref%3Dticketmaster&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "Sido",
+   "title": "Sido - FRIEDEN TOUR 2027 | Box seat",
+   "date": "2027-09-23",
+   "time": "20:00",
+   "city": "Hamburg",
+   "venue": "Barclays Arena",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.ticketmaster.de%2Fevent%2Fsido-frieden-tour-2027-%257C-box-seat-tickets%2F1439083298%3Flanguage%3Den-us&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "Kontra K",
+   "title": "KONTRA K - AUS DER ASCHE TOUR 2027 | Box seat",
+   "date": "2027-11-02",
+   "time": "20:00",
+   "city": "Berlin",
+   "venue": "Uber Arena",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.ticketmaster.de%2Fevent%2Fkontra-k-aus-der-asche-tour-2027-%257C-box-seat-tickets%2F1847919429%3Flanguage%3Den-us&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  },
+  {
+   "artist": "Kontra K",
+   "title": "KONTRA K - AUS DER ASCHE TOUR 2027 | Box seat",
+   "date": "2027-11-03",
+   "time": "20:00",
+   "city": "Berlin",
+   "venue": "Uber Arena",
+   "url": "https://ticketmaster.evyy.net/c/1815238/2038753/23890?u=https%3A%2F%2Fwww.ticketmaster.de%2Fevent%2Fkontra-k-aus-der-asche-tour-2027-%257C-box-seat-tickets%2F653225515%3Flanguage%3Den-us&utm_medium=affiliate",
+   "status": "onsale",
+   "source": "Ticketmaster"
+  }
+ ]
 }
