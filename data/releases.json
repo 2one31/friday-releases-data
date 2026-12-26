@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "dataVersion": 5,
- "generatedAt": "2026-12-26T01:57:15.000Z",
+ "dataVersion": 6,
+ "generatedAt": "2026-12-26T10:16:05.918816Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
   "Bonez MC",
@@ -5633,7 +5633,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 200,
+   "count": 201,
    "releases": [
     {
      "id": 136,
@@ -10832,6 +10832,18 @@
      "url": "https://open.spotify.com/album/0JQl8aLiAmBJoW9VpYFjTi",
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020532973ade7b302c1a2859f0"
+    },
+    {
+     "id": 554,
+     "artist": "KADR",
+     "title": "Benim Baş Tacım",
+     "category": "tuerkisch",
+     "type": "single",
+     "explicit": false,
+     "url": "https://open.spotify.com/album/5H9pMje0WuVCbyvjRDNrdH",
+     "watchlist": false,
+     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f394440179ff7be0ea32078f",
+     "youtubeUrl": "https://www.youtube.com/watch?v=z_-e_tTbr0o"
     }
    ]
   },
