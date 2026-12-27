@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 7,
+ "dataVersion": 8,
  "generatedAt": "2026-12-26T10:16:05.918816Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -12922,7 +12922,7 @@
    ]
   }
  ],
- "chartsUpdatedAt": "2026-12-26",
+ "chartsUpdatedAt": "2026-12-27",
  "charts": {
   "deutschland": [
    {
@@ -12935,19 +12935,19 @@
    },
    {
     "rank": 2,
-    "artist": "Shakin' Stevens",
-    "title": "Merry Christmas Everyone",
-    "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
-    "prevRank": 2
-   },
-   {
-    "rank": 3,
     "artist": "Mariah Carey",
     "title": "All I Want for Christmas Is You",
     "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
     "prevRank": 3
+   },
+   {
+    "rank": 3,
+    "artist": "Shakin' Stevens",
+    "title": "Merry Christmas Everyone",
+    "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
+    "prevRank": 2
    },
    {
     "rank": 4,
@@ -12975,14 +12975,6 @@
    },
    {
     "rank": 7,
-    "artist": "Dean Martin",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
-    "prevRank": 7
-   },
-   {
-    "rank": 8,
     "artist": "Kelly Clarkson",
     "title": "Underneath the Tree",
     "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
@@ -12990,7 +12982,7 @@
     "prevRank": 8
    },
    {
-    "rank": 9,
+    "rank": 8,
     "artist": "Chris Rea",
     "title": "Driving Home for Christmas - 2019 Remaster",
     "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
@@ -12998,7 +12990,7 @@
     "prevRank": 9
    },
    {
-    "rank": 10,
+    "rank": 9,
     "artist": "Ariana Grande",
     "title": "Santa Tell Me",
     "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
@@ -13006,20 +12998,28 @@
     "prevRank": 10
    },
    {
-    "rank": 11,
-    "artist": "Bobby Helms",
-    "title": "Jingle Bell Rock",
-    "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
-    "prevRank": 11
-   },
-   {
-    "rank": 12,
+    "rank": 10,
     "artist": "Sia",
     "title": "Snowman",
     "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
     "prevRank": 12
+   },
+   {
+    "rank": 11,
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
+    "prevRank": 7
+   },
+   {
+    "rank": 12,
+    "artist": "Bobby Helms",
+    "title": "Jingle Bell Rock",
+    "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+    "prevRank": 11
    },
    {
     "rank": 13,
@@ -13055,19 +13055,19 @@
    },
    {
     "rank": 17,
+    "artist": "Ed Sheeran, Elton John",
+    "title": "Merry Christmas",
+    "url": "https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e5156542d6671ca5e98fa28",
+    "prevRank": 20
+   },
+   {
+    "rank": 18,
     "artist": "Andy Williams",
     "title": "It's the Most Wonderful Time of the Year",
     "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc5b8079eaec602335cc6e5d",
     "prevRank": 17
-   },
-   {
-    "rank": 18,
-    "artist": "The Ronettes",
-    "title": "Sleigh Ride",
-    "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d",
-    "prevRank": 18
    },
    {
     "rank": 19,
@@ -13079,19 +13079,19 @@
    },
    {
     "rank": 20,
-    "artist": "Ed Sheeran, Elton John",
-    "title": "Merry Christmas",
-    "url": "https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e5156542d6671ca5e98fa28",
-    "prevRank": 20
-   },
-   {
-    "rank": 21,
     "artist": "Justin Bieber",
     "title": "Mistletoe",
     "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af0aff7f601df9ed6d2d531d",
-    "prevRank": -1
+    "prevRank": 21
+   },
+   {
+    "rank": 21,
+    "artist": "The Ronettes",
+    "title": "Sleigh Ride",
+    "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d",
+    "prevRank": 18
    },
    {
     "rank": 22,
@@ -13105,20 +13105,12 @@
     "rank": 23,
     "artist": "Pentatonix",
     "title": "Hallelujah",
-    "url": "https://open.spotify.com/track/0HZk0QsXPhMNAWNDR3rYE8",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024170bf990141a556b4dc3b90",
-    "prevRank": 23
+    "url": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fbeaac6a873e249523e948d",
+    "prevRank": -1
    },
    {
     "rank": 24,
-    "artist": "Michael Bublé",
-    "title": "Holly Jolly Christmas",
-    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
-    "prevRank": 24
-   },
-   {
-    "rank": 25,
     "artist": "Kelly Clarkson, Ariana Grande",
     "title": "Santa, Can’t You Hear Me",
     "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
@@ -13126,12 +13118,20 @@
     "prevRank": 25
    },
    {
+    "rank": 25,
+    "artist": "Michael Bublé",
+    "title": "Holly Jolly Christmas",
+    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
+    "prevRank": 24
+   },
+   {
     "rank": 26,
-    "artist": "Dean Martin",
-    "title": "Rudolph The Red-Nosed Reindeer",
-    "url": "https://open.spotify.com/track/2L9QLAhrvtP4EYg1lY0Tnw",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
-    "prevRank": 26
+    "artist": "Britney Spears",
+    "title": "My Only Wish (This Year)",
+    "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0216ed688a08ecd351560f4566",
+    "prevRank": 28
    },
    {
     "rank": 27,
@@ -13143,19 +13143,19 @@
    },
    {
     "rank": 28,
-    "artist": "Britney Spears",
-    "title": "My Only Wish (This Year)",
-    "url": "https://open.spotify.com/track/0YWUHZPJVg4iujddsJDwhM",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0216ed688a08ecd351560f4566",
-    "prevRank": 28
+    "artist": "Dean Martin",
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "url": "https://open.spotify.com/track/2L9QLAhrvtP4EYg1lY0Tnw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
+    "prevRank": 26
    },
    {
     "rank": 29,
     "artist": "Rolf Zuckowski",
     "title": "In der Weihnachtsbäckerei",
-    "url": "https://open.spotify.com/track/5RxYjZmEaCYgYZ5Yht7Xc7",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6b73f9c80a6b5f2b84b614f",
-    "prevRank": 29
+    "url": "https://open.spotify.com/track/7gcKoI9KokClK9ZUjNFgZa",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0220a3bdc06fdf5de1ef88e0ce",
+    "prevRank": -1
    },
    {
     "rank": 30,
@@ -13167,22 +13167,6 @@
    },
    {
     "rank": 31,
-    "artist": "Jonas Brothers",
-    "title": "Like It's Christmas",
-    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1",
-    "prevRank": 31
-   },
-   {
-    "rank": 32,
-    "artist": "Darlene Love",
-    "title": "Christmas (Baby Please Come Home)",
-    "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4",
-    "prevRank": 32
-   },
-   {
-    "rank": 33,
     "artist": "Coldplay",
     "title": "Christmas Lights",
     "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
@@ -13190,15 +13174,23 @@
     "prevRank": 33
    },
    {
-    "rank": 34,
-    "artist": "John Williams",
-    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
-    "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f497846e25233023ca7cb8b1",
-    "prevRank": 34
+    "rank": 32,
+    "artist": "Akim4t4",
+    "title": "Y&Y (sag nochmal)",
+    "url": "https://open.spotify.com/track/0Fusk8kkbsfbjUmHIB4Yie",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0220f88a01993e107ee9d6c",
+    "prevRank": -1
    },
    {
-    "rank": 35,
+    "rank": 33,
+    "artist": "Jonas Brothers",
+    "title": "Like It's Christmas",
+    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1",
+    "prevRank": 31
+   },
+   {
+    "rank": 34,
     "artist": "Olivia Dean",
     "title": "The Christmas Song",
     "url": "https://open.spotify.com/track/4WRb5qAPnvMbUIrnjLaggC",
@@ -13206,12 +13198,20 @@
     "prevRank": 35
    },
    {
+    "rank": 35,
+    "artist": "Darlene Love",
+    "title": "Christmas (Baby Please Come Home)",
+    "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4",
+    "prevRank": 32
+   },
+   {
     "rank": 36,
-    "artist": "Sarah Connor",
-    "title": "Ring Out The Bells",
-    "url": "https://open.spotify.com/track/2ykBpMiRAKvii89MMclhp9",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02afcf65caebe49ed4f57e47ee",
-    "prevRank": 36
+    "artist": "Sampagne",
+    "title": "365",
+    "url": "https://open.spotify.com/track/45AD9GnnvhA74swBx9CGDc",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0231892b9ef650a9bfa3b31c23",
+    "prevRank": -1
    },
    {
     "rank": 37,
@@ -13223,6 +13223,22 @@
    },
    {
     "rank": 38,
+    "artist": "Sarah Connor",
+    "title": "Ring Out The Bells",
+    "url": "https://open.spotify.com/track/2ykBpMiRAKvii89MMclhp9",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02afcf65caebe49ed4f57e47ee",
+    "prevRank": 36
+   },
+   {
+    "rank": 39,
+    "artist": "John Williams",
+    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+    "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f497846e25233023ca7cb8b1",
+    "prevRank": 34
+   },
+   {
+    "rank": 40,
     "artist": "Chuck Berry",
     "title": "Run Rudolph Run",
     "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF",
@@ -13230,31 +13246,7 @@
     "prevRank": 38
    },
    {
-    "rank": 39,
-    "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
-    "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
-    "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5f598be32d3027b9578ecd6",
-    "prevRank": 39
-   },
-   {
-    "rank": 40,
-    "artist": "Frank Sinatra",
-    "title": "Jingle Bells - Remastered 1999",
-    "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594",
-    "prevRank": 40
-   },
-   {
     "rank": 41,
-    "artist": "Daryl Hall & John Oates",
-    "title": "Jingle Bell Rock - Daryl's Version",
-    "url": "https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02758f7f6791ee819e6c2999b4",
-    "prevRank": 41
-   },
-   {
-    "rank": 42,
     "artist": "Eagles",
     "title": "Please Come Home for Christmas - 2013 Remaster",
     "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
@@ -13262,23 +13254,15 @@
     "prevRank": 42
    },
    {
+    "rank": 42,
+    "artist": "Frank Sinatra",
+    "title": "Jingle Bells - Remastered 1999",
+    "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594",
+    "prevRank": 40
+   },
+   {
     "rank": 43,
-    "artist": "The Pogues, Kirsty MacColl",
-    "title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
-    "prevRank": 43
-   },
-   {
-    "rank": 44,
-    "artist": "Nat King Cole",
-    "title": "Deck The Hall - Remastered 1999",
-    "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
-    "prevRank": 44
-   },
-   {
-    "rank": 45,
     "artist": "Slade",
     "title": "Merry Xmas Everybody",
     "url": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p",
@@ -13286,20 +13270,36 @@
     "prevRank": 45
    },
    {
+    "rank": 44,
+    "artist": "Daryl Hall & John Oates",
+    "title": "Jingle Bell Rock - Daryl's Version",
+    "url": "https://open.spotify.com/track/6pVW5LRWgeLaHudxauOTJU",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02758f7f6791ee819e6c2999b4",
+    "prevRank": 41
+   },
+   {
+    "rank": 45,
+    "artist": "The Pogues, Kirsty MacColl",
+    "title": "Fairytale of New York (feat. Kirsty MacColl)",
+    "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
+    "prevRank": 43
+   },
+   {
     "rank": 46,
-    "artist": "Meghan Trainor",
-    "title": "I'll Be Home",
-    "url": "https://open.spotify.com/track/0lTurWECr2XL607eJAj1A3",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020753a386572b590eb0728227",
-    "prevRank": 46
+    "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
+    "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+    "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5f598be32d3027b9578ecd6",
+    "prevRank": 39
    },
    {
     "rank": 47,
-    "artist": "Frank Sinatra, B. Swanson Quartet",
-    "title": "Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)",
-    "url": "https://open.spotify.com/track/4kKdvXD0ez7jp1296JmAts",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029457e3a848ca8bc8270f6057",
-    "prevRank": 47
+    "artist": "Katy Perry",
+    "title": "Cozy Little Christmas",
+    "url": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b24ac6c9632013d83ee90876",
+    "prevRank": 49
    },
    {
     "rank": 48,
@@ -13311,19 +13311,19 @@
    },
    {
     "rank": 49,
-    "artist": "Katy Perry",
-    "title": "Cozy Little Christmas",
-    "url": "https://open.spotify.com/track/02FaKXXL7KUtRc7K0k54tL",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b24ac6c9632013d83ee90876",
-    "prevRank": 49
+    "artist": "Meghan Trainor",
+    "title": "I'll Be Home",
+    "url": "https://open.spotify.com/track/0lTurWECr2XL607eJAj1A3",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020753a386572b590eb0728227",
+    "prevRank": 46
    },
    {
     "rank": 50,
-    "artist": "Band Aid 30",
-    "title": "Do They Know It's Christmas? - 2014",
-    "url": "https://open.spotify.com/track/6MAwuKSMaiWS2N40ncEdEc",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bbdf61822247f0459c4c765d",
-    "prevRank": 50
+    "artist": "Ed Sheeran",
+    "title": "Under the Tree (from “That Christmas”)",
+    "url": "https://open.spotify.com/track/3emyfamOMxgrus8oZQh6Mx",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024656e522904b589d57c48dcc",
+    "prevRank": -1
    }
   ],
   "usa": [
@@ -13369,19 +13369,19 @@
    },
    {
     "rank": 6,
+    "artist": "Nat King Cole",
+    "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+    "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
+    "prevRank": 7
+   },
+   {
+    "rank": 7,
     "artist": "The Ronettes",
     "title": "Sleigh Ride",
     "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d",
     "prevRank": 6
-   },
-   {
-    "rank": 7,
-    "artist": "Nat King Cole",
-    "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
-    "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
-    "prevRank": -1
    },
    {
     "rank": 8,
@@ -13393,30 +13393,6 @@
    },
    {
     "rank": 9,
-    "artist": "Ariana Grande",
-    "title": "Santa Tell Me",
-    "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
-    "prevRank": 9
-   },
-   {
-    "rank": 10,
-    "artist": "Kelly Clarkson",
-    "title": "Underneath the Tree",
-    "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905",
-    "prevRank": 10
-   },
-   {
-    "rank": 11,
-    "artist": "Dean Martin",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
-    "prevRank": 11
-   },
-   {
-    "rank": 12,
     "artist": "José Feliciano",
     "title": "Feliz Navidad",
     "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
@@ -13424,15 +13400,31 @@
     "prevRank": 12
    },
    {
-    "rank": 13,
-    "artist": "Michael Bublé",
-    "title": "Holly Jolly Christmas",
-    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
-    "prevRank": 13
+    "rank": 10,
+    "artist": "Dean Martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
+    "prevRank": 11
    },
    {
-    "rank": 14,
+    "rank": 11,
+    "artist": "Ariana Grande",
+    "title": "Santa Tell Me",
+    "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+    "prevRank": 9
+   },
+   {
+    "rank": 12,
+    "artist": "Kelly Clarkson",
+    "title": "Underneath the Tree",
+    "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905",
+    "prevRank": 10
+   },
+   {
+    "rank": 13,
     "artist": "Chuck Berry",
     "title": "Run Rudolph Run",
     "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF",
@@ -13440,15 +13432,15 @@
     "prevRank": 14
    },
    {
-    "rank": 15,
-    "artist": "Sia",
-    "title": "Snowman",
-    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-    "prevRank": 15
+    "rank": 14,
+    "artist": "Michael Bublé",
+    "title": "Holly Jolly Christmas",
+    "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
+    "prevRank": 13
    },
    {
-    "rank": 16,
+    "rank": 15,
     "artist": "Michael Bublé",
     "title": "It's Beginning to Look a Lot like Christmas",
     "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1",
@@ -13456,7 +13448,7 @@
     "prevRank": 16
    },
    {
-    "rank": 17,
+    "rank": 16,
     "artist": "Perry Como, The Fontane Sisters, Mitchell Ayres & His Orchestra",
     "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
     "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
@@ -13464,7 +13456,7 @@
     "prevRank": 17
    },
    {
-    "rank": 18,
+    "rank": 17,
     "artist": "Paul McCartney",
     "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
     "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
@@ -13472,20 +13464,28 @@
     "prevRank": 18
    },
    {
-    "rank": 19,
-    "artist": "Justin Bieber",
-    "title": "Mistletoe",
-    "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02150735e299793260f515b194",
-    "prevRank": -1
-   },
-   {
-    "rank": 20,
+    "rank": 18,
     "artist": "Eagles",
     "title": "Please Come Home for Christmas - 2013 Remaster",
     "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d4362a2b2e39422000f8ed3",
     "prevRank": 20
+   },
+   {
+    "rank": 19,
+    "artist": "Sia",
+    "title": "Snowman",
+    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+    "prevRank": 15
+   },
+   {
+    "rank": 20,
+    "artist": "Bing Crosby, The Andrews Sisters",
+    "title": "Mele Kalikimaka (Merry Christmas)",
+    "url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028004cd6b343732b0e1e666f5",
+    "prevRank": 22
    },
    {
     "rank": 21,
@@ -13497,30 +13497,14 @@
    },
    {
     "rank": 22,
-    "artist": "Bing Crosby, The Andrews Sisters",
-    "title": "Mele Kalikimaka (Merry Christmas)",
-    "url": "https://open.spotify.com/track/04vLj9QUXoKdRlsp3gkURo",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028004cd6b343732b0e1e666f5",
-    "prevRank": 22
-   },
-   {
-    "rank": 23,
     "artist": "Nat King Cole",
     "title": "Deck The Hall - Remastered 1999",
     "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
-    "prevRank": -1
+    "prevRank": 23
    },
    {
-    "rank": 24,
-    "artist": "John Lennon, Yoko Ono",
-    "title": "Happy Xmas (War Is Over) - Remastered 2010",
-    "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261a389971d7842d02b0623ab",
-    "prevRank": 24
-   },
-   {
-    "rank": 25,
+    "rank": 23,
     "artist": "Bing Crosby, Ken Darby Singers, John Scott Trotter & His Orchestra",
     "title": "White Christmas - 1947 Version",
     "url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
@@ -13528,15 +13512,23 @@
     "prevRank": 25
    },
    {
-    "rank": 26,
-    "artist": "Elvis Presley",
-    "title": "Blue Christmas",
-    "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a2a6d54759001ebdfe9a37a1",
-    "prevRank": 26
+    "rank": 24,
+    "artist": "Justin Bieber",
+    "title": "Mistletoe",
+    "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02150735e299793260f515b194",
+    "prevRank": 19
    },
    {
-    "rank": 27,
+    "rank": 25,
+    "artist": "Vince Guaraldi Trio",
+    "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+    "url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a1a04f5b1f06b342028e9a09",
+    "prevRank": 32
+   },
+   {
+    "rank": 26,
     "artist": "The Beach Boys",
     "title": "Little Saint Nick - Stereo Version",
     "url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
@@ -13544,7 +13536,23 @@
     "prevRank": 27
    },
    {
+    "rank": 27,
+    "artist": "Elvis Presley",
+    "title": "Blue Christmas",
+    "url": "https://open.spotify.com/track/3QiAAp20rPC3dcAtKtMaqQ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a2a6d54759001ebdfe9a37a1",
+    "prevRank": 26
+   },
+   {
     "rank": 28,
+    "artist": "John Lennon, Yoko Ono",
+    "title": "Happy Xmas (War Is Over) - Remastered 2010",
+    "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261a389971d7842d02b0623ab",
+    "prevRank": 24
+   },
+   {
+    "rank": 29,
     "artist": "Frank Sinatra",
     "title": "Jingle Bells - Remastered 1999",
     "url": "https://open.spotify.com/track/4HEOgBHRCExyYVeTyrXsnL",
@@ -13552,20 +13560,12 @@
     "prevRank": 28
    },
    {
-    "rank": 29,
-    "artist": "Frank Sinatra",
-    "title": "Have Yourself A Merry Little Christmas - Remastered 1999",
-    "url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594",
-    "prevRank": 29
-   },
-   {
     "rank": 30,
     "artist": "Donny Hathaway",
     "title": "This Christmas",
     "url": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0215b4801ea97bec74170e35b0",
-    "prevRank": -1
+    "prevRank": 30
    },
    {
     "rank": 31,
@@ -13577,11 +13577,11 @@
    },
    {
     "rank": 32,
-    "artist": "Vince Guaraldi Trio",
-    "title": "Christmas Time Is Here - Vocal / Remastered 2026",
-    "url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a1a04f5b1f06b342028e9a09",
-    "prevRank": 32
+    "artist": "Frank Sinatra",
+    "title": "Have Yourself A Merry Little Christmas - Remastered 1999",
+    "url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594",
+    "prevRank": 29
    },
    {
     "rank": 33,
@@ -13609,22 +13609,14 @@
    },
    {
     "rank": 36,
-    "artist": "Elton John",
-    "title": "Step Into Christmas - Remastered 1995",
-    "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d005d6881d80313c1127580",
-    "prevRank": 36
+    "artist": "The Jackson 5",
+    "title": "I Saw Mommy Kissing Santa Claus",
+    "url": "https://open.spotify.com/track/15sxLiiChE5dCW3Y756oas",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0208a0fe33e91b991d2c9c9cde",
+    "prevRank": 39
    },
    {
     "rank": 37,
-    "artist": "Kelly Clarkson, Ariana Grande",
-    "title": "Santa, Can’t You Hear Me",
-    "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f2f787970d13c57dfc7f4b",
-    "prevRank": 37
-   },
-   {
-    "rank": 38,
     "artist": "Burl Ives",
     "title": "Rudolph The Red-Nosed Reindeer",
     "url": "https://open.spotify.com/track/47otoIkhx3fkdivEXL5OB6",
@@ -13632,12 +13624,20 @@
     "prevRank": 38
    },
    {
+    "rank": 38,
+    "artist": "Elton John",
+    "title": "Step Into Christmas - Remastered 1995",
+    "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d005d6881d80313c1127580",
+    "prevRank": 36
+   },
+   {
     "rank": 39,
-    "artist": "The Jackson 5",
-    "title": "I Saw Mommy Kissing Santa Claus",
-    "url": "https://open.spotify.com/track/15sxLiiChE5dCW3Y756oas",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0208a0fe33e91b991d2c9c9cde",
-    "prevRank": 39
+    "artist": "Kelly Clarkson, Ariana Grande",
+    "title": "Santa, Can’t You Hear Me",
+    "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f2f787970d13c57dfc7f4b",
+    "prevRank": 37
    },
    {
     "rank": 40,
@@ -13649,11 +13649,11 @@
    },
    {
     "rank": 41,
-    "artist": "Gwen Stefani, Blake Shelton",
-    "title": "You Make It Feel Like Christmas (with Blake Shelton)",
-    "url": "https://open.spotify.com/track/3SjaE7SExrVnRZi45KXT3O",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b66011c60568cca5a2da9f5",
-    "prevRank": 41
+    "artist": "Bruce Springsteen",
+    "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+    "url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a68798b2ac41fde44823eb5",
+    "prevRank": 43
    },
    {
     "rank": 42,
@@ -13665,54 +13665,6 @@
    },
    {
     "rank": 43,
-    "artist": "Bruce Springsteen",
-    "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
-    "url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a68798b2ac41fde44823eb5",
-    "prevRank": 43
-   },
-   {
-    "rank": 44,
-    "artist": "Olivia Rodrigo",
-    "title": "take me home (4 christmas)",
-    "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02046e076b1fba2bac0770f65f",
-    "prevRank": 44
-   },
-   {
-    "rank": 45,
-    "artist": "Jonas Brothers",
-    "title": "Like It's Christmas",
-    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1",
-    "prevRank": 45
-   },
-   {
-    "rank": 46,
-    "artist": "Sabrina Carpenter",
-    "title": "A Nonsense Christmas",
-    "url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024601ead4fc2b9b65627b8298",
-    "prevRank": 46
-   },
-   {
-    "rank": 47,
-    "artist": "Stevie Wonder",
-    "title": "What Christmas Means To Me - Single Version / Mono",
-    "url": "https://open.spotify.com/track/2FU5iJ2k78i8lKN9gsme63",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fb1b58edfefc4a1a9ebe1c45",
-    "prevRank": -1
-   },
-   {
-    "rank": 48,
-    "artist": "Mariah Carey",
-    "title": "Christmas (Baby Please Come Home)",
-    "url": "https://open.spotify.com/track/3PIDciSFdrQxSQSihim3hN",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-    "prevRank": 48
-   },
-   {
-    "rank": 49,
     "artist": "Bing Crosby",
     "title": "Do You Hear What I Hear? - Remastered 2006",
     "url": "https://open.spotify.com/track/4cQ9ucRx0brWky04cw1Mxr",
@@ -13720,12 +13672,60 @@
     "prevRank": 49
    },
    {
+    "rank": 44,
+    "artist": "Gwen Stefani, Blake Shelton",
+    "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+    "url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1ead165a7504b97e66ea7c4",
+    "prevRank": -1
+   },
+   {
+    "rank": 45,
+    "artist": "Stevie Wonder",
+    "title": "What Christmas Means To Me - Single Version / Mono",
+    "url": "https://open.spotify.com/track/2FU5iJ2k78i8lKN9gsme63",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fb1b58edfefc4a1a9ebe1c45",
+    "prevRank": 47
+   },
+   {
+    "rank": 46,
+    "artist": "Jonas Brothers",
+    "title": "Like It's Christmas",
+    "url": "https://open.spotify.com/track/5NUXAUIItJAxBIUOdm0gUf",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f05b66e91b543697964385a1",
+    "prevRank": 45
+   },
+   {
+    "rank": 47,
+    "artist": "Olivia Rodrigo",
+    "title": "take me home (4 christmas)",
+    "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02046e076b1fba2bac0770f65f",
+    "prevRank": 44
+   },
+   {
+    "rank": 48,
+    "artist": "Dean Martin",
+    "title": "Silver Bells",
+    "url": "https://open.spotify.com/track/4QX5pZQpQTgVlkqfUTDim0",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e2cd235faefb5f45cc1050bc",
+    "prevRank": -1
+   },
+   {
+    "rank": 49,
+    "artist": "Perry Como",
+    "title": "(There's No Place Like) Home for the Holidays - 1959 Version",
+    "url": "https://open.spotify.com/track/0hvN2v6fAcB6xWyW7UaooA",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028b73946056c94e40928046cb",
+    "prevRank": -1
+   },
+   {
     "rank": 50,
-    "artist": "Band Aid",
-    "title": "Do They Know It's Christmas? - 1984 Version",
-    "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d549b09f0264901929eaa6e8",
-    "prevRank": 50
+    "artist": "Andy Williams",
+    "title": "Happy Holiday / The Holiday Season",
+    "url": "https://open.spotify.com/track/3sDdyBHQ60Cs1opmIyRvhp",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc5b8079eaec602335cc6e5d",
+    "prevRank": -1
    }
   ],
   "tuerkei": [
@@ -13747,11 +13747,11 @@
    },
    {
     "rank": 3,
-    "artist": "CRUSH, EDIS",
-    "title": "illüzyon",
-    "url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca1704a044f7fc4187bb7da1",
-    "prevRank": 3
+    "artist": "Ahiyan",
+    "title": "Kralın Kızı",
+    "url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02188eee3ba9a236b733333de8",
+    "prevRank": 5
    },
    {
     "rank": 4,
@@ -13763,11 +13763,11 @@
    },
    {
     "rank": 5,
-    "artist": "Ahiyan",
-    "title": "Kralın Kızı",
-    "url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02188eee3ba9a236b733333de8",
-    "prevRank": 5
+    "artist": "CRUSH, EDIS",
+    "title": "illüzyon",
+    "url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca1704a044f7fc4187bb7da1",
+    "prevRank": 3
    },
    {
     "rank": 6,
@@ -13779,11 +13779,11 @@
    },
    {
     "rank": 7,
-    "artist": "BLOK3",
-    "title": "Kırgınım",
-    "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 7
+    "artist": "Emir Can İğrek",
+    "title": "Geçmiş Geçmişte",
+    "url": "https://open.spotify.com/track/1uqJRzjN2AOwAkT2sBO3Xv",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0215a59c405a9978b7883f225c",
+    "prevRank": 9
    },
    {
     "rank": 8,
@@ -13795,22 +13795,14 @@
    },
    {
     "rank": 9,
-    "artist": "Emir Can İğrek",
-    "title": "Geçmiş Geçmişte",
-    "url": "https://open.spotify.com/track/1uqJRzjN2AOwAkT2sBO3Xv",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0215a59c405a9978b7883f225c",
-    "prevRank": 9
+    "artist": "BLOK3",
+    "title": "Kırgınım",
+    "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
+    "prevRank": 7
    },
    {
     "rank": 10,
-    "artist": "Motive",
-    "title": "YIN YANG",
-    "url": "https://open.spotify.com/track/1hvPVRogJLyumymUkWivXx",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d55cc116abf2fe8ab2e0d227",
-    "prevRank": 10
-   },
-   {
-    "rank": 11,
     "artist": "Mabel Matiz",
     "title": "Umrumdışı",
     "url": "https://open.spotify.com/track/14xSndBPmB5bsYmKbwkhnB",
@@ -13818,28 +13810,36 @@
     "prevRank": 11
    },
    {
+    "rank": 11,
+    "artist": "Motive",
+    "title": "YIN YANG",
+    "url": "https://open.spotify.com/track/1hvPVRogJLyumymUkWivXx",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d55cc116abf2fe8ab2e0d227",
+    "prevRank": 10
+   },
+   {
     "rank": 12,
-    "artist": "Lvbel C5, AKDO, lucia c6",
-    "title": "LAMBoOoOoOo",
-    "url": "https://open.spotify.com/track/3mkp8SAwCEQuZpNqFqYALD",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023944ef4e80a6625917f5b38e",
-    "prevRank": 12
-   },
-   {
-    "rank": 13,
-    "artist": "BLOK3, Poizi",
-    "title": "Çok Güzel Gülüyorsun",
-    "url": "https://open.spotify.com/track/7rsrUU3OGXQwTHWWMZwlw8",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 13
-   },
-   {
-    "rank": 14,
     "artist": "Başar Keklik",
     "title": "Gonca Mualla",
     "url": "https://open.spotify.com/track/7pLDzl6wSd5HNzvacPSEk2",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020b2cd53588c059f74ecb7803",
     "prevRank": 14
+   },
+   {
+    "rank": 13,
+    "artist": "manifest",
+    "title": "TRALALA",
+    "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dae056def422ee617c5ad0d8",
+    "prevRank": 16
+   },
+   {
+    "rank": 14,
+    "artist": "BLOK3, Poizi",
+    "title": "Çok Güzel Gülüyorsun",
+    "url": "https://open.spotify.com/track/7rsrUU3OGXQwTHWWMZwlw8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
+    "prevRank": 13
    },
    {
     "rank": 15,
@@ -13851,11 +13851,11 @@
    },
    {
     "rank": 16,
-    "artist": "manifest",
-    "title": "TRALALA",
-    "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dae056def422ee617c5ad0d8",
-    "prevRank": 16
+    "artist": "Lvbel C5, AKDO, lucia c6",
+    "title": "LAMBoOoOoOo",
+    "url": "https://open.spotify.com/track/3mkp8SAwCEQuZpNqFqYALD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023944ef4e80a6625917f5b38e",
+    "prevRank": 12
    },
    {
     "rank": 17,
@@ -13875,14 +13875,6 @@
    },
    {
     "rank": 19,
-    "artist": "Bora Duran",
-    "title": "Döndüm",
-    "url": "https://open.spotify.com/track/2pc1hu3tfc90Ito191MM9J",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c69c512b0e3d0ed3f7480a7",
-    "prevRank": 19
-   },
-   {
-    "rank": 20,
     "artist": "Yung Ouzo, Tanerman",
     "title": "en baba rüzgarda yanar ateş (GODBLESS)",
     "url": "https://open.spotify.com/track/2GJ2xsbWkrQNOgy45RRKU4",
@@ -13890,15 +13882,15 @@
     "prevRank": 20
    },
    {
-    "rank": 21,
-    "artist": "AURA",
-    "title": "2036",
-    "url": "https://open.spotify.com/track/3KTliAku3po0jQOJMf4kXw",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a30402ea1b88f980a71e51cc",
-    "prevRank": 21
+    "rank": 20,
+    "artist": "Bora Duran",
+    "title": "Döndüm",
+    "url": "https://open.spotify.com/track/2pc1hu3tfc90Ito191MM9J",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c69c512b0e3d0ed3f7480a7",
+    "prevRank": 19
    },
    {
-    "rank": 22,
+    "rank": 21,
     "artist": "BLOK3",
     "title": "KUSURA BAKMA",
     "url": "https://open.spotify.com/track/1uxByMuB5lMP8iwMhkzwFu",
@@ -13906,12 +13898,20 @@
     "prevRank": 22
    },
    {
+    "rank": 22,
+    "artist": "AURA",
+    "title": "2036",
+    "url": "https://open.spotify.com/track/3KTliAku3po0jQOJMf4kXw",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a30402ea1b88f980a71e51cc",
+    "prevRank": 21
+   },
+   {
     "rank": 23,
-    "artist": "Motive",
-    "title": "Kimin Umrunda ?",
-    "url": "https://open.spotify.com/track/6lJwC00zxqw7JmNRCzURei",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b84231479d7a36da900f38f0",
-    "prevRank": 23
+    "artist": "BLOK3",
+    "title": "Değiştiremezsin Yazılmışsa",
+    "url": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
+    "prevRank": 25
    },
    {
     "rank": 24,
@@ -13923,30 +13923,6 @@
    },
    {
     "rank": 25,
-    "artist": "BLOK3",
-    "title": "Değiştiremezsin Yazılmışsa",
-    "url": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 25
-   },
-   {
-    "rank": 26,
-    "artist": "Kayahan",
-    "title": "Onsuz Olmuyor",
-    "url": "https://open.spotify.com/track/44gdhFuZLubVlJ0uJvjSOz",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246bec8c5ab8df75b3ca1261e",
-    "prevRank": 26
-   },
-   {
-    "rank": 27,
-    "artist": "Murat Boz",
-    "title": "Gün Ağardı",
-    "url": "https://open.spotify.com/track/7KglDqFffEIOzF1mkx1N0o",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029dfc5ebaffb685b8492ceb13",
-    "prevRank": 27
-   },
-   {
-    "rank": 28,
     "artist": "manifest, Ajda Pekkan",
     "title": "Hileli",
     "url": "https://open.spotify.com/track/4eBE6hpwm7aJxIY4iwgwU8",
@@ -13954,47 +13930,7 @@
     "prevRank": 28
    },
    {
-    "rank": 29,
-    "artist": "Neşe Karaböcek",
-    "title": "Beni Ellere Bıraktın",
-    "url": "https://open.spotify.com/track/6eteYKYVUjNoBEQ3OQkp3H",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02127905a22bb4ca57d735f4ab",
-    "prevRank": 29
-   },
-   {
-    "rank": 30,
-    "artist": "Eypio",
-    "title": "Şahidim",
-    "url": "https://open.spotify.com/track/3xnGK6EsiHUrDdHqjrbDC3",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023194ea4525e13b4d5cf48595",
-    "prevRank": 30
-   },
-   {
-    "rank": 31,
-    "artist": "İzel",
-    "title": "Işıklı Yol",
-    "url": "https://open.spotify.com/track/2ZM3RY8gGKVMbfXMhx0wCJ",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02223a7d050f80d8bb9a29b00e",
-    "prevRank": 31
-   },
-   {
-    "rank": 32,
-    "artist": "Onur Atmaca",
-    "title": "Oy Dedim",
-    "url": "https://open.spotify.com/track/5oS6MhVXXQ0bdoumQJw2US",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261d36e635c7d135c9ca0a0dd",
-    "prevRank": 32
-   },
-   {
-    "rank": 33,
-    "artist": "Sagopa Kajmer",
-    "title": "Oldu Olanlar - Sago K 2022 Remix",
-    "url": "https://open.spotify.com/track/6uJHn8HeSrglMQSZ7stMIB",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02621fe38a73b2a45e9be957d3",
-    "prevRank": 33
-   },
-   {
-    "rank": 34,
+    "rank": 26,
     "artist": "Dedublüman, Sıla",
     "title": "Acı Bal - Dedub Sessions II",
     "url": "https://open.spotify.com/track/1oYZDobKrPvJCfiiU4Xe3H",
@@ -14002,20 +13938,84 @@
     "prevRank": 34
    },
    {
-    "rank": 35,
-    "artist": "Motive",
-    "title": "Yüce Aşk",
-    "url": "https://open.spotify.com/track/4nmGipl4hRBing7os8hAVM",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce9c92c245bb70da3fe0c470",
-    "prevRank": 35
+    "rank": 27,
+    "artist": "Neşe Karaböcek",
+    "title": "Beni Ellere Bıraktın",
+    "url": "https://open.spotify.com/track/6eteYKYVUjNoBEQ3OQkp3H",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02127905a22bb4ca57d735f4ab",
+    "prevRank": 29
    },
    {
-    "rank": 36,
+    "rank": 28,
+    "artist": "Kayahan",
+    "title": "Onsuz Olmuyor",
+    "url": "https://open.spotify.com/track/44gdhFuZLubVlJ0uJvjSOz",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246bec8c5ab8df75b3ca1261e",
+    "prevRank": 26
+   },
+   {
+    "rank": 29,
+    "artist": "İzel",
+    "title": "Işıklı Yol",
+    "url": "https://open.spotify.com/track/2ZM3RY8gGKVMbfXMhx0wCJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02223a7d050f80d8bb9a29b00e",
+    "prevRank": 31
+   },
+   {
+    "rank": 30,
+    "artist": "Murat Boz",
+    "title": "Gün Ağardı",
+    "url": "https://open.spotify.com/track/7KglDqFffEIOzF1mkx1N0o",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029dfc5ebaffb685b8492ceb13",
+    "prevRank": 27
+   },
+   {
+    "rank": 31,
+    "artist": "Motive",
+    "title": "Kimin Umrunda ?",
+    "url": "https://open.spotify.com/track/6lJwC00zxqw7JmNRCzURei",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b84231479d7a36da900f38f0",
+    "prevRank": 23
+   },
+   {
+    "rank": 32,
+    "artist": "Poizi",
+    "title": "Başımda Belalar",
+    "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5a68d5e1d7115826c3f2ca7",
+    "prevRank": 39
+   },
+   {
+    "rank": 33,
+    "artist": "Onur Atmaca",
+    "title": "Oy Dedim",
+    "url": "https://open.spotify.com/track/5oS6MhVXXQ0bdoumQJw2US",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261d36e635c7d135c9ca0a0dd",
+    "prevRank": 32
+   },
+   {
+    "rank": 34,
     "artist": "Wegh",
     "title": "Geri Ver",
     "url": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257a8fe9eac772817bdce0c47",
     "prevRank": 36
+   },
+   {
+    "rank": 35,
+    "artist": "Sagopa Kajmer",
+    "title": "Oldu Olanlar - Sago K 2022 Remix",
+    "url": "https://open.spotify.com/track/6uJHn8HeSrglMQSZ7stMIB",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02621fe38a73b2a45e9be957d3",
+    "prevRank": 33
+   },
+   {
+    "rank": 36,
+    "artist": "Motive",
+    "title": "Yüce Aşk",
+    "url": "https://open.spotify.com/track/4nmGipl4hRBing7os8hAVM",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce9c92c245bb70da3fe0c470",
+    "prevRank": 35
    },
    {
     "rank": 37,
@@ -14027,22 +14027,14 @@
    },
    {
     "rank": 38,
-    "artist": "Ayna",
-    "title": "Yeniden de Sevebiliriz... Akdeniz",
-    "url": "https://open.spotify.com/track/77dvJ1W6YyXVlVPbhfNbK1",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db57e7711221ba8b100c57e6",
-    "prevRank": 38
+    "artist": "Eypio",
+    "title": "Şahidim",
+    "url": "https://open.spotify.com/track/3xnGK6EsiHUrDdHqjrbDC3",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023194ea4525e13b4d5cf48595",
+    "prevRank": 30
    },
    {
     "rank": 39,
-    "artist": "Poizi",
-    "title": "Başımda Belalar",
-    "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5a68d5e1d7115826c3f2ca7",
-    "prevRank": 39
-   },
-   {
-    "rank": 40,
     "artist": "manifest",
     "title": "Toz Pembe",
     "url": "https://open.spotify.com/track/24CSPGkF9QB1zW07dgtZhr",
@@ -14050,55 +14042,7 @@
     "prevRank": 40
    },
    {
-    "rank": 41,
-    "artist": "Ati242",
-    "title": "Maraton",
-    "url": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef515a24ca4190ad477b3363",
-    "prevRank": 41
-   },
-   {
-    "rank": 42,
-    "artist": "Zeki Arkun",
-    "title": "KISKANÇ",
-    "url": "https://open.spotify.com/track/5s0NsfcDicif5VsZdI8lY5",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
-    "prevRank": 42
-   },
-   {
-    "rank": 43,
-    "artist": "BEGE, Nova Norda",
-    "title": "Yeniden",
-    "url": "https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213f638a673b2afedca54589f",
-    "prevRank": 43
-   },
-   {
-    "rank": 44,
-    "artist": "Motive",
-    "title": "Akila",
-    "url": "https://open.spotify.com/track/6TiCIA7EPfjSqpfRP5XKDf",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da72e32fbd67fafdf6983379",
-    "prevRank": 44
-   },
-   {
-    "rank": 45,
-    "artist": "Zeki Arkun",
-    "title": "VEDA BUSESİ",
-    "url": "https://open.spotify.com/track/0g5PQ6iQKufImz6HZPwEdz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
-    "prevRank": 45
-   },
-   {
-    "rank": 46,
-    "artist": "Kubilay Karça",
-    "title": "Ayaza Serdim",
-    "url": "https://open.spotify.com/track/7wZRlmI91BOt7JF7rMOrej",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02824f05bccea67f58616ce796",
-    "prevRank": 46
-   },
-   {
-    "rank": 47,
+    "rank": 40,
     "artist": "Semicenk",
     "title": "Gözlerin Yabancı",
     "url": "https://open.spotify.com/track/3HectfTMBv5tSPF0pBJAu1",
@@ -14106,15 +14050,31 @@
     "prevRank": 47
    },
    {
-    "rank": 48,
-    "artist": "Eypio",
-    "title": "Sana Rağmen",
-    "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028950f44439d28834874e935c",
-    "prevRank": 48
+    "rank": 41,
+    "artist": "BEGE, Nova Norda",
+    "title": "Yeniden",
+    "url": "https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213f638a673b2afedca54589f",
+    "prevRank": 43
    },
    {
-    "rank": 49,
+    "rank": 42,
+    "artist": "Ayna",
+    "title": "Yeniden de Sevebiliriz... Akdeniz",
+    "url": "https://open.spotify.com/track/77dvJ1W6YyXVlVPbhfNbK1",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db57e7711221ba8b100c57e6",
+    "prevRank": 38
+   },
+   {
+    "rank": 43,
+    "artist": "Ati242",
+    "title": "Maraton",
+    "url": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef515a24ca4190ad477b3363",
+    "prevRank": 41
+   },
+   {
+    "rank": 44,
     "artist": "Era7capone, MODIE, KERO",
     "title": "LOCADA 4 MODEL",
     "url": "https://open.spotify.com/track/2bf5eC12DWkcA6vKBGkjB8",
@@ -14122,12 +14082,52 @@
     "prevRank": 49
    },
    {
+    "rank": 45,
+    "artist": "Zeki Arkun",
+    "title": "KISKANÇ",
+    "url": "https://open.spotify.com/track/5s0NsfcDicif5VsZdI8lY5",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
+    "prevRank": 42
+   },
+   {
+    "rank": 46,
+    "artist": "EGE!",
+    "title": "bici bici",
+    "url": "https://open.spotify.com/track/0KXMyMpfDZVbLJIy2LYSqo",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02082453e5c515e3122d2c0e16",
+    "prevRank": -1
+   },
+   {
+    "rank": 47,
+    "artist": "Motive",
+    "title": "Akila",
+    "url": "https://open.spotify.com/track/6TiCIA7EPfjSqpfRP5XKDf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da72e32fbd67fafdf6983379",
+    "prevRank": 44
+   },
+   {
+    "rank": 48,
+    "artist": "Zeki Arkun",
+    "title": "VEDA BUSESİ",
+    "url": "https://open.spotify.com/track/0g5PQ6iQKufImz6HZPwEdz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
+    "prevRank": 45
+   },
+   {
+    "rank": 49,
+    "artist": "Eypio",
+    "title": "Sana Rağmen",
+    "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028950f44439d28834874e935c",
+    "prevRank": 48
+   },
+   {
     "rank": 50,
-    "artist": "manifest",
-    "title": "Daha İyi",
-    "url": "https://open.spotify.com/track/2AhfH5OG1o12XEqGZUgEPT",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d929de2276b676e8e4772e4e",
-    "prevRank": 50
+    "artist": "Kubilay Karça",
+    "title": "Ayaza Serdim",
+    "url": "https://open.spotify.com/track/7wZRlmI91BOt7JF7rMOrej",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02824f05bccea67f58616ce796",
+    "prevRank": 46
    }
   ],
   "uk": [
@@ -14137,7 +14137,7 @@
     "title": "Last Christmas",
     "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-    "prevRank": 0
+    "prevRank": 1
    },
    {
     "rank": 2,
@@ -14145,7 +14145,7 @@
     "title": "All I Want for Christmas Is You",
     "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-    "prevRank": 0
+    "prevRank": 2
    },
    {
     "rank": 3,
@@ -14153,7 +14153,7 @@
     "title": "Rockin' Around The Christmas Tree",
     "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-    "prevRank": 0
+    "prevRank": 3
    },
    {
     "rank": 4,
@@ -14161,7 +14161,7 @@
     "title": "Jingle Bell Rock",
     "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
-    "prevRank": 0
+    "prevRank": 4
    },
    {
     "rank": 5,
@@ -14169,7 +14169,7 @@
     "title": "Fairytale of New York (feat. Kirsty MacColl)",
     "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
-    "prevRank": 0
+    "prevRank": 5
    },
    {
     "rank": 6,
@@ -14177,7 +14177,7 @@
     "title": "Underneath the Tree",
     "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905",
-    "prevRank": 0
+    "prevRank": 6
    },
    {
     "rank": 7,
@@ -14185,7 +14185,7 @@
     "title": "Santa Tell Me",
     "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
-    "prevRank": 0
+    "prevRank": 7
    },
    {
     "rank": 8,
@@ -14193,7 +14193,7 @@
     "title": "Snowman",
     "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-    "prevRank": 0
+    "prevRank": 8
    },
    {
     "rank": 9,
@@ -14201,7 +14201,7 @@
     "title": "It's the Most Wonderful Time of the Year",
     "url": "https://open.spotify.com/track/5hslUAKq9I9CG2bAulFkHN",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc5b8079eaec602335cc6e5d",
-    "prevRank": 0
+    "prevRank": 9
    },
    {
     "rank": 10,
@@ -14209,7 +14209,7 @@
     "title": "Step Into Christmas - Remastered 1995",
     "url": "https://open.spotify.com/track/6sBWmE23q6xQHlnEZ8jYPT",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024d005d6881d80313c1127580",
-    "prevRank": 0
+    "prevRank": 10
    },
    {
     "rank": 11,
@@ -14217,7 +14217,7 @@
     "title": "Feliz Navidad",
     "url": "https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ddf52275ffabcc1151c65cae",
-    "prevRank": 0
+    "prevRank": 11
    },
    {
     "rank": 12,
@@ -14225,7 +14225,7 @@
     "title": "Merry Christmas Everyone",
     "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
-    "prevRank": 0
+    "prevRank": 12
    },
    {
     "rank": 13,
@@ -14233,7 +14233,7 @@
     "title": "Sleigh Ride",
     "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d",
-    "prevRank": 0
+    "prevRank": 13
    },
    {
     "rank": 14,
@@ -14241,7 +14241,7 @@
     "title": "Let It Snow! Let It Snow! Let It Snow!",
     "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d88028a85c771f37374c8ea",
-    "prevRank": 0
+    "prevRank": 14
    },
    {
     "rank": 15,
@@ -14249,7 +14249,7 @@
     "title": "Holly Jolly Christmas",
     "url": "https://open.spotify.com/track/6rqn19AqjcM5wgI1hCYciJ",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
-    "prevRank": 0
+    "prevRank": 15
    },
    {
     "rank": 16,
@@ -14257,7 +14257,7 @@
     "title": "Happy Xmas (War Is Over) - Remastered 2010",
     "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261a389971d7842d02b0623ab",
-    "prevRank": 0
+    "prevRank": 16
    },
    {
     "rank": 17,
@@ -14265,7 +14265,7 @@
     "title": "Christmas (Baby Please Come Home)",
     "url": "https://open.spotify.com/track/2ggxtMt8Y6kFkoJonQ1gSO",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd7a4fa3bc9f9ce069a647f4",
-    "prevRank": 0
+    "prevRank": 17
    },
    {
     "rank": 18,
@@ -14273,7 +14273,7 @@
     "title": "Driving Home for Christmas - 2019 Remaster",
     "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02952d1b269c3e6db7bf69974b",
-    "prevRank": 0
+    "prevRank": 18
    },
    {
     "rank": 19,
@@ -14281,7 +14281,7 @@
     "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
     "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023cef016d13d82873d45af84a",
-    "prevRank": 0
+    "prevRank": 19
    },
    {
     "rank": 20,
@@ -14289,7 +14289,7 @@
     "title": "Do They Know It's Christmas? - 1984 Version",
     "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d549b09f0264901929eaa6e8",
-    "prevRank": 0
+    "prevRank": 20
    },
    {
     "rank": 21,
@@ -14297,7 +14297,7 @@
     "title": "It's Beginning to Look a Lot like Christmas",
     "url": "https://open.spotify.com/track/3it2BvJfyhPEWF3kD2TZJ1",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0e67635ab4a1bc52847cfc2",
-    "prevRank": 0
+    "prevRank": 21
    },
    {
     "rank": 22,
@@ -14305,7 +14305,7 @@
     "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
     "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
-    "prevRank": 0
+    "prevRank": 22
    },
    {
     "rank": 23,
@@ -14313,15 +14313,15 @@
     "title": "I Wish It Could Be Christmas Everyday",
     "url": "https://open.spotify.com/track/1mH6tZC6iXIHPI6EixCwxw",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029109e03c3af357db6c39c085",
-    "prevRank": 0
+    "prevRank": 23
    },
    {
     "rank": 24,
     "artist": "Justin Bieber",
     "title": "Mistletoe",
-    "url": "https://open.spotify.com/track/54K9GOVJqIaDZNXLnnxiKc",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02150735e299793260f515b194",
-    "prevRank": 0
+    "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af0aff7f601df9ed6d2d531d",
+    "prevRank": -1
    },
    {
     "rank": 25,
@@ -14329,7 +14329,7 @@
     "title": "Babydoll",
     "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
-    "prevRank": 0
+    "prevRank": 25
    },
    {
     "rank": 26,
@@ -14337,7 +14337,7 @@
     "title": "Santa, Can’t You Hear Me",
     "url": "https://open.spotify.com/track/2O3MQ6H3gjrIWDcpeTrikT",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257f2f787970d13c57dfc7f4b",
-    "prevRank": 0
+    "prevRank": 26
    },
    {
     "rank": 27,
@@ -14345,7 +14345,7 @@
     "title": "Merry Christmas",
     "url": "https://open.spotify.com/track/6hRRoMkDbP71W5qP2EuLGH",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e5156542d6671ca5e98fa28",
-    "prevRank": 0
+    "prevRank": 27
    },
    {
     "rank": 28,
@@ -14353,7 +14353,7 @@
     "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
     "url": "https://open.spotify.com/track/4tHqQMWSqmL6YjXwsqthDI",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f497846e25233023ca7cb8b1",
-    "prevRank": 0
+    "prevRank": 28
    },
    {
     "rank": 29,
@@ -14361,7 +14361,7 @@
     "title": "Stop The Wedding!",
     "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
-    "prevRank": 0
+    "prevRank": 29
    },
    {
     "rank": 30,
@@ -14369,7 +14369,7 @@
     "title": "Merry Xmas Everybody",
     "url": "https://open.spotify.com/track/3noyDtJyrCdjFy2sPTqS8p",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02758f4d7a3f9e85e7f54c9342",
-    "prevRank": 0
+    "prevRank": 30
    },
    {
     "rank": 31,
@@ -14377,7 +14377,7 @@
     "title": "Please Come Home for Christmas - 2013 Remaster",
     "url": "https://open.spotify.com/track/3QIoEi8Enr9uHffwInGIsC",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d4362a2b2e39422000f8ed3",
-    "prevRank": 0
+    "prevRank": 31
    },
    {
     "rank": 32,
@@ -14385,7 +14385,7 @@
     "title": "Winter Wonderland",
     "url": "https://open.spotify.com/track/4MQOInul4Fa1ymK6ocq0jM",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2a2c62937062eeb9465e3dc",
-    "prevRank": 0
+    "prevRank": 32
    },
    {
     "rank": 33,
@@ -14393,7 +14393,7 @@
     "title": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
     "url": "https://open.spotify.com/track/6s2wpWPFPAgKg2LXxi1Oee",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a68798b2ac41fde44823eb5",
-    "prevRank": 0
+    "prevRank": 33
    },
    {
     "rank": 34,
@@ -14401,7 +14401,7 @@
     "title": "Deck The Hall - Remastered 1999",
     "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02949c89eb8a7466785716df04",
-    "prevRank": 0
+    "prevRank": 34
    },
    {
     "rank": 35,
@@ -14409,7 +14409,7 @@
     "title": "Run Rudolph Run",
     "url": "https://open.spotify.com/track/7kvNJ7gprYUP1Z5T5pmuLF",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02849bb2723ebca078338e26c2",
-    "prevRank": 0
+    "prevRank": 35
    },
    {
     "rank": 36,
@@ -14417,7 +14417,7 @@
     "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
     "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d5f598be32d3027b9578ecd6",
-    "prevRank": 0
+    "prevRank": 36
    },
    {
     "rank": 37,
@@ -14425,7 +14425,7 @@
     "title": "Christmas Lights",
     "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025f30d36db3dd22681531d1da",
-    "prevRank": 0
+    "prevRank": 37
    },
    {
     "rank": 38,
@@ -14433,7 +14433,7 @@
     "title": "take me home (4 christmas)",
     "url": "https://open.spotify.com/track/4UjYZS6Jbt3lee27qmiNOu",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02046e076b1fba2bac0770f65f",
-    "prevRank": 0
+    "prevRank": 38
    },
    {
     "rank": 39,
@@ -14441,7 +14441,7 @@
     "title": "One More Sleep",
     "url": "https://open.spotify.com/track/78pn8k7RogKo2oxl0DyX6d",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b9eeb2705c983089c2412a80",
-    "prevRank": 0
+    "prevRank": 39
    },
    {
     "rank": 40,
@@ -14449,7 +14449,7 @@
     "title": "Rein Me In (with Olivia Dean)",
     "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
-    "prevRank": 0
+    "prevRank": 40
    },
    {
     "rank": 41,
@@ -14457,7 +14457,7 @@
     "title": "Have Yourself A Merry Little Christmas - Remastered 1999",
     "url": "https://open.spotify.com/track/2FPfeYlrbSBR8PwCU0zaqq",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0294fd2e614d0862bdd2592594",
-    "prevRank": 0
+    "prevRank": 41
    },
    {
     "rank": 42,
@@ -14465,7 +14465,7 @@
     "title": "Merry Christmas, Please Don't Call",
     "url": "https://open.spotify.com/track/0UOG0zUn7t8m8QcxfzR7AH",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027fbed05d7226834da74c652b",
-    "prevRank": 0
+    "prevRank": 42
    },
    {
     "rank": 43,
@@ -14473,7 +14473,7 @@
     "title": "2000 Miles - Spotify Singles Holiday",
     "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bab88a76034cd962ac206c68",
-    "prevRank": 0
+    "prevRank": 43
    },
    {
     "rank": 44,
@@ -14481,7 +14481,7 @@
     "title": "Hallelujah",
     "url": "https://open.spotify.com/track/550rQQCGkrTzvp4SfpOPzx",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fbeaac6a873e249523e948d",
-    "prevRank": 0
+    "prevRank": 44
    },
    {
     "rank": 45,
@@ -14489,7 +14489,7 @@
     "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
     "url": "https://open.spotify.com/track/2OQ6a4CfUeYskpTTgyawyJ",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1ead165a7504b97e66ea7c4",
-    "prevRank": 0
+    "prevRank": 45
    },
    {
     "rank": 46,
@@ -14497,7 +14497,7 @@
     "title": "A Nonsense Christmas",
     "url": "https://open.spotify.com/track/7yogx3TwxGwSxO2QITsT2q",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024601ead4fc2b9b65627b8298",
-    "prevRank": 0
+    "prevRank": 46
    },
    {
     "rank": 47,
@@ -14505,7 +14505,7 @@
     "title": "Man I Need",
     "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
-    "prevRank": 0
+    "prevRank": 47
    },
    {
     "rank": 48,
@@ -14513,7 +14513,7 @@
     "title": "Lonely This Christmas",
     "url": "https://open.spotify.com/track/6dezMSYKYgAZsEUgEAtzLY",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e34a453a2f9de06e2c228f27",
-    "prevRank": 0
+    "prevRank": 48
    },
    {
     "rank": 49,
@@ -14521,7 +14521,7 @@
     "title": "This Christmas",
     "url": "https://open.spotify.com/track/7MSYSOobsombc1mbDWFxtD",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0215b4801ea97bec74170e35b0",
-    "prevRank": 0
+    "prevRank": 49
    },
    {
     "rank": 50,
@@ -14529,7 +14529,7 @@
     "title": "Little Saint Nick - Stereo Version",
     "url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0201fddd583cbfb63684ca2a6a",
-    "prevRank": 0
+    "prevRank": 50
    }
   ]
  }
