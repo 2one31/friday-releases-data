@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 11,
+ "dataVersion": 12,
  "generatedAt": "2026-12-28T20:49:08Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -41614,6 +41614,810 @@
     "url": "https://open.spotify.com/track/2ueyUC8q05jd6JBuEGo7ne",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8af6945643dd8e41e447425",
     "prevRank": -1
+   }
+  ],
+  "frankreich": [
+   {
+    "rank": 1,
+    "artist": "L2B",
+    "title": "Dedans",
+    "url": "https://open.spotify.com/track/76afFB8dlUYFhW1INRfi01",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297c0edcaf6d3feabe7ffe69f",
+    "prevRank": 0
+   },
+   {
+    "rank": 2,
+    "artist": "Tiakola, Jorja Smith",
+    "title": "Jet Lag",
+    "url": "https://open.spotify.com/track/5CYfZNnRoSRzMwaLyl4ey1",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02df0dc3baa35a92fc787e6e33",
+    "prevRank": 0
+   },
+   {
+    "rank": 3,
+    "artist": "Le Crime, TK",
+    "title": "Bodycount",
+    "url": "https://open.spotify.com/track/4tJWZr9CkDDbiUPOShhvZY",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024aaef5426cdc44542d1c8a69",
+    "prevRank": 0
+   },
+   {
+    "rank": 4,
+    "artist": "Aya Nakamura",
+    "title": "Tchiki",
+    "url": "https://open.spotify.com/track/4aWNY7a5Zi25pZ18Nm1R30",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
+    "prevRank": 0
+   },
+   {
+    "rank": 5,
+    "artist": "Vacra, La Rvfleuze",
+    "title": "Fille à Papa",
+    "url": "https://open.spotify.com/track/2x7ItKbPQXhqXad1SwVnwS",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aba4577db2879cde6f4c70ba",
+    "prevRank": 0
+   },
+   {
+    "rank": 6,
+    "artist": "Tiakola",
+    "title": "Mélo Décalé",
+    "url": "https://open.spotify.com/track/7u9rlQE3TbZPjNCQFdoLvO",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02df0dc3baa35a92fc787e6e33",
+    "prevRank": 0
+   },
+   {
+    "rank": 7,
+    "artist": "Mauvais djo",
+    "title": "4",
+    "url": "https://open.spotify.com/track/2IEzETw6a4UmDVw0j0hjJt",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028d3669de09658a80e28e5c2f",
+    "prevRank": 0
+   },
+   {
+    "rank": 8,
+    "artist": "Mauvais djo",
+    "title": "12",
+    "url": "https://open.spotify.com/track/7C6qjGYDI7h28Nh4lQWYDo",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
+    "prevRank": 0
+   },
+   {
+    "rank": 9,
+    "artist": "Jok'air, Linema",
+    "title": "Nouméa",
+    "url": "https://open.spotify.com/track/6bTiBd9SYQxF4MbELTekG7",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bac38bd1e9607cae4434f996",
+    "prevRank": 0
+   },
+   {
+    "rank": 10,
+    "artist": "Cherry Pie",
+    "title": "BIR HAKEIM",
+    "url": "https://open.spotify.com/track/20AoADOeIlKHKTB9BmIwez",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0ababf28958db86d2307c59",
+    "prevRank": 0
+   },
+   {
+    "rank": 11,
+    "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
+    "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
+    "prevRank": 0
+   },
+   {
+    "rank": 12,
+    "artist": "Tiakola, Theodora",
+    "title": "La Nocturne",
+    "url": "https://open.spotify.com/track/2fsZNGcGb7KVfcp3PlXgcD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02df0dc3baa35a92fc787e6e33",
+    "prevRank": 0
+   },
+   {
+    "rank": 13,
+    "artist": "TeddyBear",
+    "title": "Chaussures Roses",
+    "url": "https://open.spotify.com/track/2PFHIvrZjUsJ79KIOKxdXk",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e8cec4e8608137a302dbdc78",
+    "prevRank": 0
+   },
+   {
+    "rank": 14,
+    "artist": "Mauvais djo",
+    "title": "Maladie",
+    "url": "https://open.spotify.com/track/33Plu4Rq3ZmOfLLNQcAGva",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028d3669de09658a80e28e5c2f",
+    "prevRank": 0
+   },
+   {
+    "rank": 15,
+    "artist": "Aya Nakamura, La Rvfleuze",
+    "title": "Sexy Nana",
+    "url": "https://open.spotify.com/track/6MSgVHt9pS3z20DNtBonCc",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
+    "prevRank": 0
+   },
+   {
+    "rank": 16,
+    "artist": "RnBoi",
+    "title": "J'assume",
+    "url": "https://open.spotify.com/track/35dxj0V4UJLHh5f062fCma",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026094ca11f30e906dd53174b0",
+    "prevRank": 0
+   },
+   {
+    "rank": 17,
+    "artist": "Mauvais djo",
+    "title": "Pilé",
+    "url": "https://open.spotify.com/track/0PMhBcbq0a5EDngAlVQLAy",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028d3669de09658a80e28e5c2f",
+    "prevRank": 0
+   },
+   {
+    "rank": 18,
+    "artist": "disiz, Theodora",
+    "title": "melodrama",
+    "url": "https://open.spotify.com/track/55vPnuXfuzXNW75JpuSczF",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02690365cf88e5be15e0f91652",
+    "prevRank": 0
+   },
+   {
+    "rank": 19,
+    "artist": "Le Crime, Gambi",
+    "title": "Amiri",
+    "url": "https://open.spotify.com/track/7GvUVtvpRmxlun1sUnAHNt",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024aaef5426cdc44542d1c8a69",
+    "prevRank": 0
+   },
+   {
+    "rank": 20,
+    "artist": "Lagui",
+    "title": "Roulette Russe",
+    "url": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027085f93985c97f99b1134efc",
+    "prevRank": 0
+   },
+   {
+    "rank": 21,
+    "artist": "Djaksparo, Gambi",
+    "title": "Scuba",
+    "url": "https://open.spotify.com/track/3p1NIjk7tUKV57RJlMZtTT",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021bb2a56618d058302a4ee372",
+    "prevRank": 0
+   },
+   {
+    "rank": 22,
+    "artist": "Mauvais djo",
+    "title": "Wagyu",
+    "url": "https://open.spotify.com/track/1OwIgOyy1hJuQ6ZSMpg2MU",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
+    "prevRank": 0
+   },
+   {
+    "rank": 23,
+    "artist": "Ninho",
+    "title": "La vie qu'on mène",
+    "url": "https://open.spotify.com/track/0Jh6iWjna1wk5le0Ahn7No",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c7e885a89abd9500f39a1d0",
+    "prevRank": 0
+   },
+   {
+    "rank": 24,
+    "artist": "SDM",
+    "title": "ÇA CHAUFFE",
+    "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454bcfab37d763eb077bf03d",
+    "prevRank": 0
+   },
+   {
+    "rank": 25,
+    "artist": "Nono La Grinta",
+    "title": "LOVE YOU",
+    "url": "https://open.spotify.com/track/0SYGJCm9PpTvO7g14EZQex",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023250bc8f253c45d0a96ff5b4",
+    "prevRank": 0
+   },
+   {
+    "rank": 26,
+    "artist": "PLK",
+    "title": "Pocahontas",
+    "url": "https://open.spotify.com/track/6P0oYDUPYf2CNJxcokIH09",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281e87c483fb4f5448e3b5539",
+    "prevRank": 0
+   },
+   {
+    "rank": 27,
+    "artist": "Lagui",
+    "title": "Olivia Valere",
+    "url": "https://open.spotify.com/track/6UThEXDDl7N3CWeFxYTMnm",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bad6432f093635a43f4a7777",
+    "prevRank": 0
+   },
+   {
+    "rank": 28,
+    "artist": "Nono La Grinta",
+    "title": "Paris",
+    "url": "https://open.spotify.com/track/3kql0qldZ3x5qUxwmUgYGa",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d51502fea36c21429432c88c",
+    "prevRank": 0
+   },
+   {
+    "rank": 29,
+    "artist": "Mous-K, Lagui",
+    "title": "Gandhi",
+    "url": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b644fd9dd22de0d627711c68",
+    "prevRank": 0
+   },
+   {
+    "rank": 30,
+    "artist": "Aya Nakamura",
+    "title": "La pétasse",
+    "url": "https://open.spotify.com/track/2FGUvuu07YxBUcK4fQ0nom",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
+    "prevRank": 0
+   },
+   {
+    "rank": 31,
+    "artist": "Damso",
+    "title": "Ε. Signaler",
+    "url": "https://open.spotify.com/track/0z0izoGFPCoPJKFi41azyb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8ab9910c70f649f1498ff61",
+    "prevRank": 0
+   },
+   {
+    "rank": 32,
+    "artist": "Bello&Dallas",
+    "title": "Séminaire",
+    "url": "https://open.spotify.com/track/2m0OFkYLkK2SysSwje4xAd",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac496ec72329a774430963ce",
+    "prevRank": 0
+   },
+   {
+    "rank": 33,
+    "artist": "Bouss",
+    "title": "Naomi Campbell",
+    "url": "https://open.spotify.com/track/1VClVW9jBWCuggaSXvakPJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284529020ece11541f62d3a67",
+    "prevRank": 0
+   },
+   {
+    "rank": 34,
+    "artist": "Leto",
+    "title": "Pineapple",
+    "url": "https://open.spotify.com/track/4nSweEUxbfUssea5Hj1yw4",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fad4c9ef1ddb1752d0a82ca3",
+    "prevRank": 0
+   },
+   {
+    "rank": 35,
+    "artist": "Lagui, Freeze corleone",
+    "title": "Matcha",
+    "url": "https://open.spotify.com/track/3kCbnSnuyn0LrmyZz4QYKi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc954775a13e5c26a58ac5e4",
+    "prevRank": 0
+   },
+   {
+    "rank": 36,
+    "artist": "ESTL",
+    "title": "Te rencontrer encore",
+    "url": "https://open.spotify.com/track/5SqwlP6o9AjDRO1yNu7b09",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02923bd42b69d51dff8de8c78e",
+    "prevRank": 0
+   },
+   {
+    "rank": 37,
+    "artist": "KAROL G, Judeline, rusowsky",
+    "title": "BbY WOW",
+    "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
+    "prevRank": 0
+   },
+   {
+    "rank": 38,
+    "artist": "Niska, litleboy lsbeats767, Miimii KDS",
+    "title": "Allo Doudou",
+    "url": "https://open.spotify.com/track/7ifMy6is2OsYKY21l12BKk",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b5daeb86002d99981b6806c7",
+    "prevRank": 0
+   },
+   {
+    "rank": 39,
+    "artist": "Jamie Miller",
+    "title": "Babydoll",
+    "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
+    "prevRank": 0
+   },
+   {
+    "rank": 40,
+    "artist": "GIMS, Mauvais djo",
+    "title": "VIVE LA MONNAIE",
+    "url": "https://open.spotify.com/track/1wNmBZcYBdIf3Dp6P96Vn8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025213f3f1cfd85a16eddcb720",
+    "prevRank": 0
+   },
+   {
+    "rank": 41,
+    "artist": "Ninho",
+    "title": "Lettre à une femme",
+    "url": "https://open.spotify.com/track/10rwyGbKAWZ8JZbL7uHl28",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022684a8a4bd3f6813ff594e36",
+    "prevRank": 0
+   },
+   {
+    "rank": 42,
+    "artist": "Bramsito, Niska",
+    "title": "Criminel",
+    "url": "https://open.spotify.com/track/6JAezQjLfd5CopZ5klhzHu",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027930486e26f6564be75ac84f",
+    "prevRank": 0
+   },
+   {
+    "rank": 43,
+    "artist": "Timal",
+    "title": "Sicario",
+    "url": "https://open.spotify.com/track/7CQW2QMr6WGaksSqn5Y4Lf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d5b13db07b016b05c5db198",
+    "prevRank": 0
+   },
+   {
+    "rank": 44,
+    "artist": "Adèle Castillon",
+    "title": "Été avec toi",
+    "url": "https://open.spotify.com/track/0I6ak8nLMqI4k233VOBVCd",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
+    "prevRank": 0
+   },
+   {
+    "rank": 45,
+    "artist": "JKSN",
+    "title": "Spow",
+    "url": "https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d278649991f3b662a3737f00",
+    "prevRank": 0
+   },
+   {
+    "rank": 46,
+    "artist": "Werenoi",
+    "title": "Chemin d'or",
+    "url": "https://open.spotify.com/track/5kfAx6phDHPpz5g8IAPyc2",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454178915a2bb0bb78cfebaf",
+    "prevRank": 0
+   },
+   {
+    "rank": 47,
+    "artist": "La Rvfleuze, COLORS",
+    "title": "Argent Sale - A COLORS SHOW",
+    "url": "https://open.spotify.com/track/0UbEeYuehzUktmPlhMtfA8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e18339fa86707ccf2cd59eab",
+    "prevRank": 0
+   },
+   {
+    "rank": 48,
+    "artist": "Ninho",
+    "title": "Un Poco",
+    "url": "https://open.spotify.com/track/3MVTefqbeNX5yHFOmnHy3X",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b2b45ba815670e92164581c5",
+    "prevRank": 0
+   },
+   {
+    "rank": 49,
+    "artist": "SDM",
+    "title": "CARTIER SANTOS",
+    "url": "https://open.spotify.com/track/1Mzg6bu3hkCwJKEf7v49MN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270f8508745ea2e7fff2f510f",
+    "prevRank": 0
+   },
+   {
+    "rank": 50,
+    "artist": "Theodora",
+    "title": "Habiba",
+    "url": "https://open.spotify.com/track/1ixnGkLXZJuEueqJioIjmm",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f083f74c0d3f8a76c509f23",
+    "prevRank": 0
+   }
+  ],
+  "spanien": [
+   {
+    "rank": 1,
+    "artist": "Cyril Kamer",
+    "title": "Megan Foxxx",
+    "url": "https://open.spotify.com/track/3TJxVOXtwo3OGOvDKgWNie",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023ca2af0245ae5103fad9bce5",
+    "prevRank": 0
+   },
+   {
+    "rank": 2,
+    "artist": "Myke Towers",
+    "title": "Te Imagino",
+    "url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
+    "prevRank": 0
+   },
+   {
+    "rank": 3,
+    "artist": "Lucho RK",
+    "title": "RETRICA",
+    "url": "https://open.spotify.com/track/7AZ2LheRr13nDXyVrXKKMQ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 4,
+    "artist": "Quevedo, Elvis Crespo",
+    "title": "LA GRACIOSA",
+    "url": "https://open.spotify.com/track/0TJYJrUDKQ1btt4g0Xwklw",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b84b5d956376cb8e55425f5",
+    "prevRank": 0
+   },
+   {
+    "rank": 5,
+    "artist": "Clarent, Quevedo",
+    "title": "Jukiar",
+    "url": "https://open.spotify.com/track/1nnh1lotoDxDMcIgiyB1zi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c930732daf64ea336e5ff9c",
+    "prevRank": 0
+   },
+   {
+    "rank": 6,
+    "artist": "Gonzy, Sech",
+    "title": "CONQUISTADOR",
+    "url": "https://open.spotify.com/track/0hdRWFJXgO7Kul4UjycbHe",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02232f6990c75125ec984e95d3",
+    "prevRank": 0
+   },
+   {
+    "rank": 7,
+    "artist": "mvrk, Quevedo",
+    "title": "YES",
+    "url": "https://open.spotify.com/track/1W64BKmImb9ANaVl10mhcD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
+    "prevRank": 0
+   },
+   {
+    "rank": 8,
+    "artist": "KAROL G, Judeline, rusowsky",
+    "title": "BbY WOW",
+    "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
+    "prevRank": 0
+   },
+   {
+    "rank": 9,
+    "artist": "Lucho RK",
+    "title": "RIGHT NOW",
+    "url": "https://open.spotify.com/track/5DQlWplGHmjCRPZtZyet4i",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 10,
+    "artist": "SHARAPOVA, ENYGMA",
+    "title": "TRAMBOLIKEO",
+    "url": "https://open.spotify.com/track/2lJ98b0Cm4KqveFYeYhw8b",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021350056488efa231b7c19473",
+    "prevRank": 0
+   },
+   {
+    "rank": 11,
+    "artist": "Kristina, Quevedo, Came Beats",
+    "title": "SOY MEJOR 2.0",
+    "url": "https://open.spotify.com/track/0rBmgEXrNfd0Qa9xEDvn6X",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022519de82996f5779dedd8c45",
+    "prevRank": 0
+   },
+   {
+    "rank": 12,
+    "artist": "Anuel AA",
+    "title": "Las mas bonitas son p#tas",
+    "url": "https://open.spotify.com/track/03mxohHsDtJf7B95DK7gvg",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 13,
+    "artist": "Jay Wheeler, Omar Courtz",
+    "title": "De Lejitos - Remix",
+    "url": "https://open.spotify.com/track/5dgREmLlxVJn6h8U0CofEo",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c132fb4ba462a3859c4f2ff3",
+    "prevRank": 0
+   },
+   {
+    "rank": 14,
+    "artist": "mvrk, Quevedo",
+    "title": "Otro Hotel",
+    "url": "https://open.spotify.com/track/6x5guVR2PVKqBtpeftrslI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
+    "prevRank": 0
+   },
+   {
+    "rank": 15,
+    "artist": "Anuel AA, De La Rose",
+    "title": "Sexo Nama",
+    "url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 16,
+    "artist": "Lucho RK",
+    "title": "SUMISA",
+    "url": "https://open.spotify.com/track/0eGMdy3PE9JcMTFGarNWS3",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 17,
+    "artist": "Hey Kid",
+    "title": "saber de ti",
+    "url": "https://open.spotify.com/track/5QSLOVn7evWfLc11BrLTCu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd513cf73b6de408294673ef",
+    "prevRank": 0
+   },
+   {
+    "rank": 18,
+    "artist": "ROA, Anuel AA",
+    "title": "VAMO A VEL",
+    "url": "https://open.spotify.com/track/10NP7LyY0Hs7p6xqAckosJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b07de57a12f32ad7493ab300",
+    "prevRank": 0
+   },
+   {
+    "rank": 19,
+    "artist": "Lucho RK",
+    "title": "AIRE",
+    "url": "https://open.spotify.com/track/4FNsQDspil49kbpjvI7G3Y",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 20,
+    "artist": "Anuel AA",
+    "title": "Vuelve",
+    "url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 21,
+    "artist": "Quevedo, Nueva Línea",
+    "title": "AL GOLPITO",
+    "url": "https://open.spotify.com/track/6LD1tYOKReFqZh5ZdCdxIz",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b84b5d956376cb8e55425f5",
+    "prevRank": 0
+   },
+   {
+    "rank": 22,
+    "artist": "Lucho RK",
+    "title": "SORDO DE UN PIE - interludio",
+    "url": "https://open.spotify.com/track/484KFKs3HA4EBKZKXR1p9X",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 23,
+    "artist": "Lucho RK",
+    "title": "CONTIGO",
+    "url": "https://open.spotify.com/track/4YfiXtaSvZsRKwHwdI0qcL",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 0
+   },
+   {
+    "rank": 24,
+    "artist": "La Pantera, Quevedo",
+    "title": "DOGGY",
+    "url": "https://open.spotify.com/track/5IH0WQO6rQyKaq9s7sKBQD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255ddb2191873b9177e271492",
+    "prevRank": 0
+   },
+   {
+    "rank": 25,
+    "artist": "Anuel AA, Ovy On The Drums",
+    "title": "Neblina",
+    "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 26,
+    "artist": "Aitana",
+    "title": "SUPERESTRELLA",
+    "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e9c382b5b9b3221428da47c2",
+    "prevRank": 0
+   },
+   {
+    "rank": 27,
+    "artist": "Ozuna, De La Rose",
+    "title": "Malas Ideas",
+    "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026dbcd18ee367f7a4603cb9ba",
+    "prevRank": 0
+   },
+   {
+    "rank": 28,
+    "artist": "Anuel AA, Blessd, Wisin",
+    "title": "Instagram",
+    "url": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 29,
+    "artist": "Kybba, Ryan Castro, Bad Gyal, Topboy TGR",
+    "title": "Se Le Ve",
+    "url": "https://open.spotify.com/track/0ExNALbmBpY7IAZ2dzupnv",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228f1339fc31bdba46751678d",
+    "prevRank": 0
+   },
+   {
+    "rank": 30,
+    "artist": "Køddy G, THE FAVORITES, Fharid On the Beat",
+    "title": "Peli De Terror",
+    "url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0269486e4f8b0192aadba8c847",
+    "prevRank": 0
+   },
+   {
+    "rank": 31,
+    "artist": "Anuel AA, Haze",
+    "title": "Amanece",
+    "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 32,
+    "artist": "Hades66",
+    "title": "LNMLDM",
+    "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0230c6441076b24df8cbb57445",
+    "prevRank": 0
+   },
+   {
+    "rank": 33,
+    "artist": "Ya Ice Dilan, Rey Tony, Helabusador, JipMusic Global, Dj Honda",
+    "title": "Dichavate",
+    "url": "https://open.spotify.com/track/6Ab2trdJulkRRhaJ9zVGQa",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b27ddff7799d494c71b6b308",
+    "prevRank": 0
+   },
+   {
+    "rank": 34,
+    "artist": "Lucho RK, La Pantera",
+    "title": "TOCATE SOLA",
+    "url": "https://open.spotify.com/track/1ouj0AkMXny8V1su2tuoci",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dde3d16b29b14773781a0931",
+    "prevRank": 0
+   },
+   {
+    "rank": 35,
+    "artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
+    "title": "Cuando No Era Cantante RMX - Remix",
+    "url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
+    "prevRank": 0
+   },
+   {
+    "rank": 36,
+    "artist": "Bulin 47, Kevin Wai, Breyco En Producidera",
+    "title": "Dame Hombro",
+    "url": "https://open.spotify.com/track/1FXksRH3lFxHPlBauolc3C",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025e0543ee544108c29141901d",
+    "prevRank": 0
+   },
+   {
+    "rank": 37,
+    "artist": "Judeline",
+    "title": "La Falda",
+    "url": "https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022519eb3d852c50b8a7891b92",
+    "prevRank": 0
+   },
+   {
+    "rank": 38,
+    "artist": "Alleh",
+    "title": "carita linda ;)",
+    "url": "https://open.spotify.com/track/3zbvljUN8GNsqgDWVXUpas",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c98326c2f17d336abc69da",
+    "prevRank": 0
+   },
+   {
+    "rank": 39,
+    "artist": "Alleh",
+    "title": "MUY RÁPIDO",
+    "url": "https://open.spotify.com/track/2HoMYpIdOfnnYZp7TbDKM7",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c98326c2f17d336abc69da",
+    "prevRank": 0
+   },
+   {
+    "rank": 40,
+    "artist": "La Pantera",
+    "title": "Quiero más",
+    "url": "https://open.spotify.com/track/0P95y11fiaArEEDcT995WF",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca4982d10588f35750f07a7d",
+    "prevRank": 0
+   },
+   {
+    "rank": 41,
+    "artist": "Clarent, Omar Courtz",
+    "title": "Ojos Brujos",
+    "url": "https://open.spotify.com/track/4tAwuKIsQeflnb51Er77cU",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c930732daf64ea336e5ff9c",
+    "prevRank": 0
+   },
+   {
+    "rank": 42,
+    "artist": "Ñengo Flow",
+    "title": "Baby Lover",
+    "url": "https://open.spotify.com/track/3kWMm2iFysQf0j1857c1vk",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028027684a0bac31a4e2b5f6f3",
+    "prevRank": 0
+   },
+   {
+    "rank": 43,
+    "artist": "Quevedo",
+    "title": "EL BAIFO",
+    "url": "https://open.spotify.com/track/3e9zgP2N318DmC6qP7kdNj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b84b5d956376cb8e55425f5",
+    "prevRank": 0
+   },
+   {
+    "rank": 44,
+    "artist": "Niña Pastori",
+    "title": "Palillos y Panderos",
+    "url": "https://open.spotify.com/track/57ND119bD1fI0pkxH8sH05",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6031f02e041d30eb690afb0",
+    "prevRank": 0
+   },
+   {
+    "rank": 45,
+    "artist": "W Sound, Hades66, Ovy On The Drums",
+    "title": "Happy Monday - W Sound 10",
+    "url": "https://open.spotify.com/track/3IOUSbYmye1CFqdUjXYLFF",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0205894745af220bbb3eef9272",
+    "prevRank": 0
+   },
+   {
+    "rank": 46,
+    "artist": "Anuel AA, Cosculluela, Chris Jedi",
+    "title": "Los Diablos",
+    "url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 0
+   },
+   {
+    "rank": 47,
+    "artist": "Romeo Santos, Prince Royce",
+    "title": "Dardos",
+    "url": "https://open.spotify.com/track/5SudOD9R1Of6CsJVWZy6CQ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0291750ed467a5ecc14beaa03f",
+    "prevRank": 0
+   },
+   {
+    "rank": 48,
+    "artist": "Danny Ocean",
+    "title": "Me Rehúso",
+    "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8243a13e6f41310a5fa7b96",
+    "prevRank": 0
+   },
+   {
+    "rank": 49,
+    "artist": "La Pantera, Lucho RK, Pana YMB",
+    "title": "PINKY PROMISE 2",
+    "url": "https://open.spotify.com/track/6hFzA2zbArwtGpmTQEsxnn",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029882894bb44d88b498812655",
+    "prevRank": 0
+   },
+   {
+    "rank": 50,
+    "artist": "Conep",
+    "title": "After",
+    "url": "https://open.spotify.com/track/6xNVBgIRbb9cHKR1ipzIfm",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc4c6fd337d7bb4ee4602f0d",
+    "prevRank": 0
    }
   ],
   "uk": [
