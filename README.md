@@ -24,3 +24,13 @@ Pflege im Wochenlauf: Mo–Do Sneak-Ankündigungen in
 erschienene Sneaks in die Wochenliste übernehmen und `upcoming`
 auf den nächsten Freitag setzen; Enrichment über
 `backend/enrich_v82.py` + `backend/apply_v82.py`.
+
+Seit v12.3 (dataVersion 15) zusätzlich: `artists` – großes
+Künstler-Verzeichnis je Szene (Deutschrap, US-Rap, Türkisch,
+Französisch, Latin, UK-Rap, Pop, R&B) mit tausenden echten
+Künstlernamen in Bekanntheits-Reihenfolge, damit die
+Künstler-Suche in der App auch Namen ohne aktuellen Release
+findet (z. B. Morpheuz). Quellen: Release-/Sneak-/Chart-Bestand,
+Spotify-Szenen-Playlists, Wikidata (Genre/Land) und MusicBrainz
+(Tag/Land); nur öffentliche Künstlernamen, keine persönlichen
+Daten.
