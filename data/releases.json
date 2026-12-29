@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 13,
+ "dataVersion": 14,
  "generatedAt": "2026-12-28T20:49:08Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -44250,5 +44250,6 @@
    "note": "January 1 2027 midnight, all streaming, Hip-Hop/R&B/Southern Soul.",
    "smallArtist": false
   }
- ]
+ ],
+ "submissionEndpoint": "https://freleases-submissions.tuanates.workers.dev/submit"
 }
