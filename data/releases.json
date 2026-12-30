@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 16,
+ "dataVersion": 17,
  "generatedAt": "2026-12-28T20:49:08Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -28,7 +28,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280baf39f332d6d9d50bf2f2f",
      "releaseDate": "2026-12-23",
-     "popularityScore": 95
+     "popularityScore": 95,
+     "videoUrl": "https://www.youtube.com/watch?v=6cH-HpXQx7g",
+     "videoType": "musicvideo"
     },
     {
      "id": 1173,
@@ -41,7 +43,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bc954775a13e5c26a58ac5e4",
      "releaseDate": "2026-12-23",
-     "popularityScore": 95
+     "popularityScore": 95,
+     "videoUrl": "https://www.youtube.com/watch?v=Kh4GX56cdrA",
+     "videoType": "musicvideo"
     },
     {
      "id": 382,
@@ -74,7 +78,9 @@
        "url": "https://open.spotify.com/track/1ffE1iNOHO6PTE07Zfn3Uv",
        "explicit": true,
        "durationMs": 151584,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0f2895a08b5b338bdc7b8f8"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0f2895a08b5b338bdc7b8f8",
+       "videoUrl": "https://www.youtube.com/watch?v=Bq1eMf_ly5E",
+       "videoType": "musicvideo"
       },
       {
        "n": 3,
@@ -118,7 +124,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4487259382",
      "deezerTrackId": 4487259382,
-     "popularityScore": 79
+     "popularityScore": 79,
+     "videoUrl": "https://www.youtube.com/watch?v=Bq1eMf_ly5E",
+     "videoType": "musicvideo"
     },
     {
      "id": 1174,
@@ -131,7 +139,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d271efa430b8f201d8d954ae",
      "releaseDate": "2026-12-25",
-     "popularityScore": 78
+     "popularityScore": 78,
+     "videoUrl": "https://www.youtube.com/watch?v=9_qPwl_F2m0",
+     "videoType": "musicvideo"
     },
     {
      "id": 1175,
@@ -162,7 +172,9 @@
        "url": "https://open.spotify.com/track/176LjqukPyqdpvIkYq7x5s",
        "explicit": false,
        "durationMs": 205063,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022e24f5df44e7b5f021ca1c9e"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022e24f5df44e7b5f021ca1c9e",
+       "videoUrl": "https://www.youtube.com/watch?v=Z1GieJgp6j8",
+       "videoType": "visualizer"
       },
       {
        "n": 3,
@@ -240,7 +252,9 @@
        "url": "https://open.spotify.com/track/7hIfWWPr9vJDRIrBoRMilC",
        "explicit": false,
        "durationMs": 156076,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f5f847022113a431bd8926b"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f5f847022113a431bd8926b",
+       "videoUrl": "https://www.youtube.com/watch?v=jodJzaVZfj8&list=RDjodJzaVZfj8",
+       "videoType": "musicvideo"
       },
       {
        "n": 6,
@@ -363,7 +377,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d735288aaf879ec2b8b4794d",
      "releaseDate": "2026-12-24",
-     "popularityScore": 74
+     "popularityScore": 74,
+     "videoUrl": "https://www.youtube.com/watch?v=O3cNvAD0iRg",
+     "videoType": "musicvideo"
     },
     {
      "id": 1178,
@@ -385,7 +401,9 @@
        "url": "https://open.spotify.com/track/2jEqmWi60a3ULaJUFqbLQ1",
        "explicit": true,
        "durationMs": 112258,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0254dd7b2b46cc68699808a943"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0254dd7b2b46cc68699808a943",
+       "videoUrl": "https://www.youtube.com/watch?v=TjuC6WRjt-4",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -507,7 +525,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce032551118ac55209501d8b",
      "releaseDate": "2026-12-25",
-     "popularityScore": 66
+     "popularityScore": 66,
+     "videoUrl": "https://www.youtube.com/watch?v=FYYakGldyxE",
+     "videoType": "musicvideo"
     },
     {
      "id": 48,
@@ -549,7 +569,9 @@
        "url": "https://open.spotify.com/track/36uMf06I3pctZEwQvV9ySO",
        "explicit": true,
        "durationMs": 196363,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9a5017369159840a690cb27"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9a5017369159840a690cb27",
+       "videoUrl": "https://www.youtube.com/watch?v=6cH-HpXQx7g",
+       "videoType": "musicvideo"
       },
       {
        "n": 4,
@@ -835,7 +857,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0271bb29831c2db95025be9824"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0271bb29831c2db95025be9824",
+       "videoUrl": "https://www.youtube.com/watch?v=ZPXogDWS1P8",
+       "videoType": "musicvideo"
       },
       {
        "n": 12,
@@ -931,7 +955,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026999e57607f7735d06a50485",
      "releaseDate": "2026-12-23",
-     "popularityScore": 62
+     "popularityScore": 62,
+     "videoUrl": "https://www.youtube.com/watch?v=Br9o_qcSW_U",
+     "videoType": "musicvideo"
     },
     {
      "id": 390,
@@ -973,7 +999,9 @@
        "url": "https://open.spotify.com/track/1WYFwsuxXLXwb2CXoa0mhy",
        "explicit": true,
        "durationMs": 208920,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e19615aa35fa4a63caf6fd6"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e19615aa35fa4a63caf6fd6",
+       "videoUrl": "https://www.youtube.com/watch?v=9KIhqoUznvU",
+       "videoType": "official-audio"
       }
      ]
     },
@@ -990,7 +1018,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4472048982",
      "deezerTrackId": 4472048982,
-     "popularityScore": 59
+     "popularityScore": 59,
+     "videoUrl": "https://www.youtube.com/watch?v=kJIGgIK8H3Y",
+     "videoType": "musicvideo"
     },
     {
      "id": 336,
@@ -1005,7 +1035,9 @@
      "releaseDate": "2026-12-23",
      "deezerUrl": "https://www.deezer.com/track/4488342992",
      "deezerTrackId": 4488342992,
-     "popularityScore": 59
+     "popularityScore": 59,
+     "videoUrl": "https://www.youtube.com/watch?v=6pQsV82wo5o",
+     "videoType": "musicvideo"
     },
     {
      "id": 1182,
@@ -1018,7 +1050,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02078999e3b178d22979a8db2e",
      "releaseDate": "2026-12-22",
-     "popularityScore": 58
+     "popularityScore": 58,
+     "videoUrl": "https://www.youtube.com/watch?v=DRRO3j2I4HA",
+     "videoType": "lyric"
     },
     {
      "id": 971,
@@ -1239,7 +1273,9 @@
        "url": "https://open.spotify.com/track/353SF30suEvC8PxIFEhBOK",
        "explicit": false,
        "durationMs": 142222,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd06baff4add91a23d01cc9e"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bd06baff4add91a23d01cc9e",
+       "videoUrl": "https://www.youtube.com/watch?v=fpIkST4gEM8",
+       "videoType": "musicvideo"
       },
       {
        "n": 6,
@@ -1325,7 +1361,9 @@
      "releaseDate": "2026-12-24",
      "deezerUrl": "https://www.deezer.com/track/4485945532",
      "deezerTrackId": 4485945532,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=1l5EUZI8k78",
+     "videoType": "musicvideo"
     },
     {
      "id": 337,
@@ -1340,7 +1378,9 @@
      "releaseDate": "2026-12-21",
      "deezerUrl": "https://www.deezer.com/track/4473462242",
      "deezerTrackId": 4473462242,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=aS5KnnQosKY",
+     "videoType": "musicvideo"
     },
     {
      "id": 977,
@@ -1355,7 +1395,9 @@
      "releaseDate": "2026-12-23",
      "deezerUrl": "https://www.deezer.com/track/4495483051",
      "deezerTrackId": 4495483051,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=lrMnvnadyn4",
+     "videoType": "musicvideo"
     },
     {
      "id": 367,
@@ -1370,7 +1412,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4488620442",
      "deezerTrackId": 4488620442,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=hE2Ai33nHSI",
+     "videoType": "musicvideo"
     },
     {
      "id": 53,
@@ -1385,7 +1429,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4484906292",
      "deezerTrackId": 4484906292,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=2k4hd0mWhlI",
+     "videoType": "musicvideo"
     },
     {
      "id": 990,
@@ -1415,7 +1461,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4478907652",
      "deezerTrackId": 4478907652,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=hSCbC_9l6cA",
+     "videoType": "musicvideo"
     },
     {
      "id": 42,
@@ -1430,7 +1478,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4435902831",
      "deezerTrackId": 4435902831,
-     "popularityScore": 55
+     "popularityScore": 55,
+     "videoUrl": "https://www.youtube.com/watch?v=d_JarAwQOL0",
+     "videoType": "visualizer"
     },
     {
      "id": 364,
@@ -1484,7 +1534,9 @@
        "url": "https://open.spotify.com/track/3IwEGwzrz81N5MBqLZG2iP",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c95b6c22a373a6d244e5ad16"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c95b6c22a373a6d244e5ad16",
+       "videoUrl": "https://www.youtube.com/watch?v=7D1OS8dSgwc",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -1758,7 +1810,9 @@
        "url": "https://open.spotify.com/track/0y80etF5rrU1L6xCSNyVVR",
        "explicit": true,
        "durationMs": 165378,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce35f581c1b521eca8e027bf"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce35f581c1b521eca8e027bf",
+       "videoUrl": "https://www.youtube.com/watch?v=SUR0gpcmhBs",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -2000,7 +2054,9 @@
        "url": "https://open.spotify.com/track/5VclPMLdrtPdKqFj9NzD3d",
        "explicit": false,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028417e0ca8b69401ef114fad7"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028417e0ca8b69401ef114fad7",
+       "videoUrl": "https://www.youtube.com/watch?v=en90OO3hscc",
+       "videoType": "musicvideo"
       }
      ]
     },
@@ -2026,7 +2082,9 @@
        "url": "https://open.spotify.com/track/5sM6jfXw18trywimAP0hSe",
        "explicit": true,
        "durationMs": 29760,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1ddfa6b6e82d4db673bf324"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1ddfa6b6e82d4db673bf324",
+       "videoUrl": "https://www.youtube.com/watch?v=MHqLFNu093c",
+       "videoType": "visualizer"
       },
       {
        "n": 2,
@@ -2184,7 +2242,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4483813202",
      "deezerTrackId": 4483813202,
-     "popularityScore": 52
+     "popularityScore": 52,
+     "videoUrl": "https://www.youtube.com/watch?v=jgJUQej3pVY&list=RDjgJUQej3pVY&start_radio=1",
+     "videoType": "official-audio"
     },
     {
      "id": 717,
@@ -2226,7 +2286,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ad71d4db8049732069c2261"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ad71d4db8049732069c2261",
+       "videoUrl": "https://www.youtube.com/watch?v=RplaUx-ZlDM",
+       "videoType": "musicvideo"
       },
       {
        "n": 4,
@@ -2378,7 +2440,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02137746a4458bfa255ab3aefa"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02137746a4458bfa255ab3aefa",
+       "videoUrl": "https://www.youtube.com/watch?v=OPxUiXSqsRo",
+       "videoType": "musicvideo"
       },
       {
        "n": 11,
@@ -2637,7 +2701,9 @@
        "url": "https://open.spotify.com/track/0M6lxxw4cPqGjwmS09T7bO",
        "explicit": false,
        "durationMs": 154434,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ca98b0d8b4a3c782bcf3b5"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ca98b0d8b4a3c782bcf3b5",
+       "videoUrl": "https://www.youtube.com/watch?v=uPXMmN-llr4",
+       "videoType": "musicvideo"
       },
       {
        "n": 4,
@@ -3191,7 +3257,9 @@
        "url": "https://open.spotify.com/track/3D3yRTOXVLZ1ghBYUEyOBt",
        "explicit": true,
        "durationMs": 250592,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02edd83acb5c14800013c5dd96"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02edd83acb5c14800013c5dd96",
+       "videoUrl": "https://www.youtube.com/watch?v=_fepoiNiaaU",
+       "videoType": "musicvideo"
       },
       {
        "n": 8,
@@ -3316,7 +3384,9 @@
        "url": "https://open.spotify.com/track/3G21Ny10AC3DVuwhvxGnp6",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd53bbf7413b9a53a9498c82"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bd53bbf7413b9a53a9498c82",
+       "videoUrl": "https://www.youtube.com/watch?v=hP4f19M40bg",
+       "videoType": "musicvideo"
       },
       {
        "n": 3,
@@ -3762,7 +3832,9 @@
        "url": "https://open.spotify.com/track/2xfgQnoaxJghawWGPKps8T",
        "explicit": false,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a7b705d5bf85b109be0c359"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a7b705d5bf85b109be0c359",
+       "videoUrl": "https://www.youtube.com/watch?v=bm4X9ei3MXI",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -3845,7 +3917,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4481444642",
      "deezerTrackId": 4481444642,
-     "popularityScore": 48
+     "popularityScore": 48,
+     "videoUrl": "https://www.youtube.com/watch?v=tLX7kpBQp-4",
+     "videoType": "lyric"
     },
     {
      "id": 887,
@@ -3860,7 +3934,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4498495391",
      "deezerTrackId": 4498495391,
-     "popularityScore": 48
+     "popularityScore": 48,
+     "videoUrl": "https://www.youtube.com/watch?v=VlaHhG_Gn88",
+     "videoType": "musicvideo"
     },
     {
      "id": 1333,
@@ -3873,7 +3949,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0275a1465dc3261540207fb84e",
      "releaseDate": "2026-12-23",
-     "popularityScore": 48
+     "popularityScore": 48,
+     "videoUrl": "https://www.youtube.com/watch?v=gfdJbWYv57g",
+     "videoType": "musicvideo"
     },
     {
      "id": 21,
@@ -3924,7 +4002,9 @@
        "url": "https://open.spotify.com/track/7EG9lAjNzp3l1TN2eEe8AQ",
        "explicit": true,
        "durationMs": 166946,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fa94d161b2f9811c7020b564"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fa94d161b2f9811c7020b564",
+       "videoUrl": "https://www.youtube.com/watch?v=mMQ5YjaWwHw",
+       "videoType": "musicvideo"
       },
       {
        "n": 5,
@@ -4119,7 +4199,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0276ecdbdf4e6d58d08c2ef60b"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0276ecdbdf4e6d58d08c2ef60b",
+       "videoUrl": "https://www.youtube.com/watch?v=umtQObWZp0Q",
+       "videoType": "official-audio"
       },
       {
        "n": 2,
@@ -4557,7 +4639,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027214fc238b1ad095fdb5505b"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027214fc238b1ad095fdb5505b",
+       "videoUrl": "https://www.youtube.com/watch?v=TosiZt8052A",
+       "videoType": "musicvideo"
       }
      ]
     },
@@ -4745,6 +4829,8 @@
      "deezerUrl": "https://www.deezer.com/track/4491105932",
      "deezerTrackId": 4491105932,
      "popularityScore": 46,
+     "videoUrl": "https://www.youtube.com/watch?v=WFjeRKZPFec",
+     "videoType": "official-audio",
      "tracks": [
       {
        "n": 1,
@@ -4923,7 +5009,9 @@
        "url": "https://open.spotify.com/track/2OAR74AhxoMsJ2dZGNm6x2",
        "explicit": false,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021736294a493eb463dd840f75"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021736294a493eb463dd840f75",
+       "videoUrl": "https://www.youtube.com/watch?v=HacRSoJbds8",
+       "videoType": "lyric"
       },
       {
        "n": 2,
@@ -5236,7 +5324,9 @@
        "url": "https://open.spotify.com/track/0NHJhf3lm6Pklj3BMtHI4P",
        "explicit": false,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7e52e32ca7e4b1434247736"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7e52e32ca7e4b1434247736",
+       "videoUrl": "https://www.youtube.com/watch?v=2i7Tg4rsa_U",
+       "videoType": "official-audio"
       },
       {
        "n": 2,
@@ -5361,7 +5451,9 @@
        "url": "https://open.spotify.com/track/0L4LIFIFE1W50TWNQCvjSn",
        "explicit": true,
        "durationMs": 137130,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c5c35e57ee1c15425a9bb27"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c5c35e57ee1c15425a9bb27",
+       "videoUrl": "https://www.youtube.com/watch?v=O5dUT6CG5bs",
+       "videoType": "musicvideo"
       },
       {
        "n": 6,
@@ -5441,7 +5533,9 @@
        "url": "https://open.spotify.com/track/0l3C0cBsJCOspNrWbu6yep",
        "explicit": true,
        "durationMs": 177523,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a383c7b25cd69610ff5f252a"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a383c7b25cd69610ff5f252a",
+       "videoUrl": "https://www.youtube.com/watch?v=-TSTFbl3DFg",
+       "videoType": "musicvideo"
       },
       {
        "n": 3,
@@ -5727,7 +5821,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023099ad59c3477597f09561cf"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023099ad59c3477597f09561cf",
+       "videoUrl": "https://www.youtube.com/watch?v=0x_j63ZyWjI",
+       "videoType": "musicvideo"
       },
       {
        "n": 8,
@@ -5914,7 +6010,9 @@
        "url": "https://open.spotify.com/track/1LKEeZpDHTuO1yec6F0hrX",
        "explicit": false,
        "durationMs": 231040,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c2a144844683a3e0d8552c66"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c2a144844683a3e0d8552c66",
+       "videoUrl": "https://www.youtube.com/watch?v=lGBjC31QiTc",
+       "videoType": "musicvideo"
       },
       {
        "n": 4,
@@ -7190,7 +7288,9 @@
        "url": "",
        "explicit": true,
        "durationMs": 0,
-       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b73f1d55bd1de11efa4a461e"
+       "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b73f1d55bd1de11efa4a461e",
+       "videoUrl": "https://www.youtube.com/watch?v=JJf077Am6mU",
+       "videoType": "musicvideo"
       },
       {
        "n": 9,
@@ -7947,7 +8047,9 @@
      "watchlist": false,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024befaf4da32f4a8e52664b63",
      "releaseDate": "2026-12-25",
-     "popularityScore": 46
+     "popularityScore": 46,
+     "videoUrl": "https://www.youtube.com/watch?v=AcikuXY7ImQ&list=RDAcikuXY7ImQ",
+     "videoType": "musicvideo"
     },
     {
      "id": 4,
@@ -7962,7 +8064,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4457488462",
      "deezerTrackId": 4457488462,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=G0utLaZpGuE",
+     "videoType": "musicvideo"
     },
     {
      "id": 528,
@@ -7977,7 +8081,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4423722041",
      "deezerTrackId": 4423722041,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=MZHFIqMvsX8",
+     "videoType": "musicvideo"
     },
     {
      "id": 2,
@@ -7992,7 +8098,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4472299352",
      "deezerTrackId": 4472299352,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=34-5vqeJuEc",
+     "videoType": "musicvideo"
     },
     {
      "id": 553,
@@ -8007,7 +8115,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4497131371",
      "deezerTrackId": 4497131371,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=RWpby40_HFE",
+     "videoType": "musicvideo"
     },
     {
      "id": 339,
@@ -8022,7 +8132,9 @@
      "releaseDate": "2026-12-23",
      "deezerUrl": "https://www.deezer.com/track/4427499121",
      "deezerTrackId": 4427499121,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=HmMgThT8rE8",
+     "videoType": "visualizer"
     },
     {
      "id": 527,
@@ -8037,7 +8149,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4481549592",
      "deezerTrackId": 4481549592,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=SYlLQ7tiG5M",
+     "videoType": "musicvideo"
     },
     {
      "id": 1001,
@@ -8082,7 +8196,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4465023752",
      "deezerTrackId": 4465023752,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=gZBFwXTqY3s",
+     "videoType": "musicvideo"
     },
     {
      "id": 358,
@@ -8097,7 +8213,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4483060692",
      "deezerTrackId": 4483060692,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=Qcky20Eo0T8",
+     "videoType": "musicvideo"
     },
     {
      "id": 521,
@@ -8112,7 +8230,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4462389132",
      "deezerTrackId": 4462389132,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=kzTtsmFxaHU",
+     "videoType": "musicvideo"
     },
     {
      "id": 349,
@@ -8127,7 +8247,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4457053042",
      "deezerTrackId": 4457053042,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=WHOR8SFoyDQ",
+     "videoType": "lyric"
     },
     {
      "id": 730,
@@ -8157,7 +8279,9 @@
      "releaseDate": "2026-12-22",
      "deezerUrl": "https://www.deezer.com/track/4479640572",
      "deezerTrackId": 4479640572,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=Np-trcUjLIg",
+     "videoType": "musicvideo"
     },
     {
      "id": 683,
@@ -8217,7 +8341,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4484451392",
      "deezerTrackId": 4484451392,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=gypvM1Es6xU",
+     "videoType": "visualizer"
     },
     {
      "id": 404,
@@ -8232,7 +8358,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4483331172",
      "deezerTrackId": 4483331172,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=MakOo9uHEqk",
+     "videoType": "visualizer"
     },
     {
      "id": 27,
@@ -8247,7 +8375,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4483176152",
      "deezerTrackId": 4483176152,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=Kxx5c8F_YBc",
+     "videoType": "visualizer"
     },
     {
      "id": 28,
@@ -8277,7 +8407,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4480758452",
      "deezerTrackId": 4480758452,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=WDXN7PZvGdc",
+     "videoType": "official-audio"
     },
     {
      "id": 374,
@@ -8307,7 +8439,9 @@
      "releaseDate": "2026-12-20",
      "deezerUrl": "https://www.deezer.com/track/4486234302",
      "deezerTrackId": 4486234302,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=-nNcb5g4f5A",
+     "videoType": "musicvideo"
     },
     {
      "id": 523,
@@ -8322,7 +8456,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4448013341",
      "deezerTrackId": 4448013341,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=en90OO3hscc",
+     "videoType": "musicvideo"
     },
     {
      "id": 473,
@@ -8337,7 +8473,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4475972782",
      "deezerTrackId": 4475972782,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=44zcCisQF-Q",
+     "videoType": "musicvideo"
     },
     {
      "id": 345,
@@ -8367,7 +8505,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4488194472",
      "deezerTrackId": 4488194472,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=G9LJhBJGxCU",
+     "videoType": "musicvideo"
     },
     {
      "id": 33,
@@ -8397,7 +8537,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4488207662",
      "deezerTrackId": 4488207662,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=bUCfmTZ5PhA",
+     "videoType": "musicvideo"
     },
     {
      "id": 362,
@@ -8412,7 +8554,9 @@
      "releaseDate": "2026-12-23",
      "deezerUrl": "https://www.deezer.com/track/4494894521",
      "deezerTrackId": 4494894521,
-     "popularityScore": 45
+     "popularityScore": 45,
+     "videoUrl": "https://www.youtube.com/watch?v=2lxPPi1a_0A",
+     "videoType": "musicvideo"
     },
     {
      "id": 1183,
@@ -8449,7 +8593,9 @@
        "url": "https://open.spotify.com/track/2xVOJlVgEPHgG830qTlY8j",
        "explicit": false,
        "durationMs": 326500,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ae1ac9706602e7ce75f4eaec"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ae1ac9706602e7ce75f4eaec",
+       "videoUrl": "https://www.youtube.com/watch?v=1uMUZ9tpsUQ",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -8510,7 +8656,9 @@
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e6b10a6e61ff7347133db94f",
      "releaseDate": "2026-12-22",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=DQipXa9X1F8",
+     "videoType": "musicvideo"
     },
     {
      "id": 1186,
@@ -8524,7 +8672,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0218ba50e4ac24309a0a35cf79",
      "releaseDate": "2026-12-25",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=-dPA8MF0sTA",
+     "videoType": "lyric"
     },
     {
      "id": 1187,
@@ -8538,7 +8688,9 @@
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028bc2f7c75f8c7c7c0eedeb4a",
      "releaseDate": "2026-12-23",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=_ycZ7Zxz8mI",
+     "videoType": "musicvideo"
     },
     {
      "id": 1188,
@@ -8566,7 +8718,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc89c211134f2ef3ffbdefab",
      "releaseDate": "2026-12-24",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=5-2xrK0FZjE",
+     "videoType": "official-audio"
     },
     {
      "id": 1190,
@@ -8580,7 +8734,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0215b0af793a6eb0953ec3f884",
      "releaseDate": "2026-12-25",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=GNLhImdQkDI",
+     "videoType": "musicvideo"
     },
     {
      "id": 1191,
@@ -8594,7 +8750,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ab5e2145c62a9272a2dbe2ea",
      "releaseDate": "2026-12-21",
      "popularityScore": 45,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=MMNCgrbM8Gk",
+     "videoType": "musicvideo"
     },
     {
      "id": 1192,
@@ -8729,7 +8887,9 @@
        "url": "https://open.spotify.com/track/5tw0pRSWqSlZ50s9UpFdO0",
        "explicit": true,
        "durationMs": 114840,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c46375d87e3bf3aa80875a9"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c46375d87e3bf3aa80875a9",
+       "videoUrl": "https://www.youtube.com/watch?v=_xCGLmj-_hg",
+       "videoType": "visualizer"
       },
       {
        "n": 2,
@@ -8799,7 +8959,9 @@
        "url": "https://open.spotify.com/track/3Ko2HLoAYqAXGqfy8iNPyn",
        "explicit": true,
        "durationMs": 154299,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e37309162690ddbc3e90200"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026e37309162690ddbc3e90200",
+       "videoUrl": "https://www.youtube.com/watch?v=9SKoeHB8cRg",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -9137,6 +9299,8 @@
      "deezerUrl": "https://www.deezer.com/track/4493413711",
      "deezerTrackId": 4493413711,
      "popularityScore": 43,
+     "videoUrl": "https://www.youtube.com/watch?v=Tb6PzU6NAZ8",
+     "videoType": "musicvideo",
      "tracks": [
       {
        "n": 1,
@@ -9323,7 +9487,9 @@
        "url": "https://open.spotify.com/track/3L2z4Epblmt7Mj6vS2c7rs",
        "explicit": false,
        "durationMs": 239078,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02442c206e40239e1e5b89da99"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02442c206e40239e1e5b89da99",
+       "videoUrl": "https://www.youtube.com/watch?v=DzU9ENKC2w0",
+       "videoType": "musicvideo"
       }
      ]
     },
@@ -9464,7 +9630,9 @@
        "url": "https://open.spotify.com/track/3u0CTqJiYr5vkcfm23kG6w",
        "explicit": false,
        "durationMs": 162912,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf6a4df42c062fc686f4e81f"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf6a4df42c062fc686f4e81f",
+       "videoUrl": "https://www.youtube.com/watch?v=PvK8DFajbew",
+       "videoType": "musicvideo"
       },
       {
        "n": 2,
@@ -9711,7 +9879,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4490334032",
      "deezerTrackId": 4490334032,
-     "popularityScore": 42
+     "popularityScore": 42,
+     "videoUrl": "https://www.youtube.com/watch?v=IK0Nd6_JMhA",
+     "videoType": "musicvideo"
     },
     {
      "id": 25,
@@ -9741,7 +9911,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4482877772",
      "deezerTrackId": 4482877772,
-     "popularityScore": 42
+     "popularityScore": 42,
+     "videoUrl": "https://www.youtube.com/watch?v=mMQ5YjaWwHw",
+     "videoType": "musicvideo"
     },
     {
      "id": 615,
@@ -9831,7 +10003,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4496780281",
      "deezerTrackId": 4496780281,
-     "popularityScore": 42
+     "popularityScore": 42,
+     "videoUrl": "https://www.youtube.com/watch?v=hP4f19M40bg",
+     "videoType": "musicvideo"
     },
     {
      "id": 531,
@@ -9846,7 +10020,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4415348961",
      "deezerTrackId": 4415348961,
-     "popularityScore": 42
+     "popularityScore": 42,
+     "videoUrl": "https://www.youtube.com/watch?v=MrO9waF_LFE",
+     "videoType": "musicvideo"
     },
     {
      "id": 876,
@@ -9876,7 +10052,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4494324871",
      "deezerTrackId": 4494324871,
-     "popularityScore": 42
+     "popularityScore": 42,
+     "videoUrl": "https://www.youtube.com/watch?v=BQBN3gmk9Qg",
+     "videoType": "musicvideo"
     },
     {
      "id": 393,
@@ -10223,7 +10401,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4486936262",
      "deezerTrackId": 4486936262,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=ozI5Vtwq41M",
+     "videoType": "musicvideo"
     },
     {
      "id": 983,
@@ -10283,7 +10463,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4473260842",
      "deezerTrackId": 4473260842,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=AkOt28qBPys",
+     "videoType": "musicvideo"
     },
     {
      "id": 847,
@@ -10358,7 +10540,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4491598382",
      "deezerTrackId": 4491598382,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=bdbPe9zTOlA",
+     "videoType": "musicvideo"
     },
     {
      "id": 606,
@@ -10448,7 +10632,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4465200462",
      "deezerTrackId": 4465200462,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=bIqiPGdjcWc",
+     "videoType": "musicvideo"
     },
     {
      "id": 491,
@@ -10478,7 +10664,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4480157572",
      "deezerTrackId": 4480157572,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=cC74iua81Fw",
+     "videoType": "musicvideo"
     },
     {
      "id": 594,
@@ -10538,7 +10726,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4417792301",
      "deezerTrackId": 4417792301,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=IKGM6pyU7KA",
+     "videoType": "musicvideo"
     },
     {
      "id": 359,
@@ -10628,7 +10818,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4469955862",
      "deezerTrackId": 4469955862,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=jJUxmkUhpJA",
+     "videoType": "musicvideo"
     },
     {
      "id": 530,
@@ -10643,7 +10835,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4481840502",
      "deezerTrackId": 4481840502,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=5G7kta1BLYk",
+     "videoType": "musicvideo"
     },
     {
      "id": 353,
@@ -10673,7 +10867,9 @@
      "releaseDate": "2026-12-21",
      "deezerUrl": "https://www.deezer.com/track/4480229602",
      "deezerTrackId": 4480229602,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=Bzq1B8uGQU8",
+     "videoType": "visualizer"
     },
     {
      "id": 684,
@@ -10703,7 +10899,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4442253031",
      "deezerTrackId": 4442253031,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=18wqkRLIaSU",
+     "videoType": "musicvideo"
     },
     {
      "id": 854,
@@ -10733,7 +10931,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4495111051",
      "deezerTrackId": 4495111051,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=2cACh7HzdZg",
+     "videoType": "official-audio"
     },
     {
      "id": 985,
@@ -10748,7 +10948,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4405524861",
      "deezerTrackId": 4405524861,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=9gMKSvosqzI",
+     "videoType": "visualizer"
     },
     {
      "id": 986,
@@ -10823,7 +11025,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4491653612",
      "deezerTrackId": 4491653612,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=EbVl0wBRbII",
+     "videoType": "visualizer"
     },
     {
      "id": 56,
@@ -10883,7 +11087,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4484728622",
      "deezerTrackId": 4484728622,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=DnfoYROdISI",
+     "videoType": "musicvideo"
     },
     {
      "id": 857,
@@ -10898,7 +11104,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4488226232",
      "deezerTrackId": 4488226232,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=se7fM0gEYKs",
+     "videoType": "musicvideo"
     },
     {
      "id": 490,
@@ -10943,7 +11151,9 @@
      "releaseDate": "2026-12-20",
      "deezerUrl": "https://www.deezer.com/track/4485088592",
      "deezerTrackId": 4485088592,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=ZKamrvjjOBk",
+     "videoType": "musicvideo"
     },
     {
      "id": 370,
@@ -10988,7 +11198,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4470909192",
      "deezerTrackId": 4470909192,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=N9dnoqUMJ6k",
+     "videoType": "visualizer"
     },
     {
      "id": 524,
@@ -11123,7 +11335,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4439147611",
      "deezerTrackId": 4439147611,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=84xzO0qpUtY",
+     "videoType": "lyric"
     },
     {
      "id": 863,
@@ -11138,7 +11352,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4497263301",
      "deezerTrackId": 4497263301,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=-zSZ-ulmXGk",
+     "videoType": "official-audio"
     },
     {
      "id": 539,
@@ -11243,7 +11459,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4478786522",
      "deezerTrackId": 4478786522,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=_T0yWV42P2I",
+     "videoType": "musicvideo"
     },
     {
      "id": 377,
@@ -11303,7 +11521,9 @@
      "releaseDate": "2026-12-24",
      "deezerUrl": "https://www.deezer.com/track/4467823312",
      "deezerTrackId": 4467823312,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=-lXkXniuV1g",
+     "videoType": "musicvideo"
     },
     {
      "id": 867,
@@ -11318,7 +11538,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4469362562",
      "deezerTrackId": 4469362562,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=mgvKnGR_b9w",
+     "videoType": "musicvideo"
     },
     {
      "id": 542,
@@ -11333,7 +11555,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4492983991",
      "deezerTrackId": 4492983991,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=9BJ6PAGfHPA",
+     "videoType": "musicvideo"
     },
     {
      "id": 534,
@@ -11348,7 +11572,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4466481272",
      "deezerTrackId": 4466481272,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=2D2zSowg2aM",
+     "videoType": "visualizer"
     },
     {
      "id": 375,
@@ -11378,7 +11604,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4496186101",
      "deezerTrackId": 4496186101,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=GxnKvB1MRms",
+     "videoType": "musicvideo"
     },
     {
      "id": 595,
@@ -11408,7 +11636,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4455502632",
      "deezerTrackId": 4455502632,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=bGoTQ0HSUjs",
+     "videoType": "musicvideo"
     },
     {
      "id": 340,
@@ -11513,7 +11743,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4465217912",
      "deezerTrackId": 4465217912,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=gkBceNFxxxc",
+     "videoType": "musicvideo"
     },
     {
      "id": 496,
@@ -11573,7 +11805,9 @@
      "releaseDate": "2026-12-24",
      "deezerUrl": "https://www.deezer.com/track/4478026132",
      "deezerTrackId": 4478026132,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=yr4v8_ZYLpw",
+     "videoType": "official-audio"
     },
     {
      "id": 401,
@@ -11708,7 +11942,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4463405632",
      "deezerTrackId": 4463405632,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=KR3BN8wOaNs",
+     "videoType": "official-audio"
     },
     {
      "id": 487,
@@ -11828,7 +12064,9 @@
      "releaseDate": "2026-12-24",
      "deezerUrl": "https://www.deezer.com/track/4428449231",
      "deezerTrackId": 4428449231,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=-VOHePqq4dc",
+     "videoType": "musicvideo"
     },
     {
      "id": 516,
@@ -11858,7 +12096,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4472913302",
      "deezerTrackId": 4472913302,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=U8JYm6JQtkQ&utm_source=oden&utm_medium=referral&utm_campaign=oden",
+     "videoType": "musicvideo"
     },
     {
      "id": 696,
@@ -11978,7 +12218,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4495614821",
      "deezerTrackId": 4495614821,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+     "videoType": "musicvideo"
     },
     {
      "id": 545,
@@ -12038,7 +12280,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4479983362",
      "deezerTrackId": 4479983362,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=Fvlsfqciv6w",
+     "videoType": "musicvideo"
     },
     {
      "id": 699,
@@ -12053,7 +12297,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4491431422",
      "deezerTrackId": 4491431422,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=PDn0nZxMUc8",
+     "videoType": "musicvideo"
     },
     {
      "id": 733,
@@ -12188,7 +12434,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4476140922",
      "deezerTrackId": 4476140922,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=He61XxTnhcQ",
+     "videoType": "visualizer"
     },
     {
      "id": 482,
@@ -12323,7 +12571,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4454790201",
      "deezerTrackId": 4454790201,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=iFYUUah6WfA",
+     "videoType": "musicvideo"
     },
     {
      "id": 511,
@@ -12368,7 +12618,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4474899252",
      "deezerTrackId": 4474899252,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=MBZnJQkPe30",
+     "videoType": "musicvideo"
     },
     {
      "id": 379,
@@ -12458,7 +12710,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4490152092",
      "deezerTrackId": 4490152092,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=Aak3X8CLezU",
+     "videoType": "musicvideo"
     },
     {
      "id": 494,
@@ -12563,7 +12817,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4319367842",
      "deezerTrackId": 4319367842,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=qVXxYIijcB8",
+     "videoType": "musicvideo"
     },
     {
      "id": 30,
@@ -12668,7 +12924,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4462388992",
      "deezerTrackId": 4462388992,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=YeGX7Tr3GZ8",
+     "videoType": "musicvideo"
     },
     {
      "id": 900,
@@ -12683,7 +12941,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4462577722",
      "deezerTrackId": 4462577722,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=1semTEd8O0g",
+     "videoType": "musicvideo"
     },
     {
      "id": 843,
@@ -12698,7 +12958,9 @@
      "releaseDate": "2026-12-24",
      "deezerUrl": "https://www.deezer.com/track/4492806761",
      "deezerTrackId": 4492806761,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=itas5L_6WRQ",
+     "videoType": "visualizer"
     },
     {
      "id": 885,
@@ -12758,7 +13020,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4472859572",
      "deezerTrackId": 4472859572,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=-gLXDVX-zew",
+     "videoType": "official-audio"
     },
     {
      "id": 540,
@@ -12803,7 +13067,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4445918191",
      "deezerTrackId": 4445918191,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=DyD9Tgz6_0U",
+     "videoType": "visualizer"
     },
     {
      "id": 413,
@@ -12968,7 +13234,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4492523101",
      "deezerTrackId": 4492523101,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=GlN7fnMEs0Y",
+     "videoType": "musicvideo"
     },
     {
      "id": 499,
@@ -13178,7 +13446,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4468637842",
      "deezerTrackId": 4468637842,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=wkMoS6ctTHI",
+     "videoType": "musicvideo"
     },
     {
      "id": 609,
@@ -13208,7 +13478,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4462972052",
      "deezerTrackId": 4462972052,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=E6DRGA1TkiI",
+     "videoType": "musicvideo"
     },
     {
      "id": 999,
@@ -13253,7 +13525,9 @@
      "releaseDate": "2026-12-20",
      "deezerUrl": "https://www.deezer.com/track/4475481472",
      "deezerTrackId": 4475481472,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=m8jvIiWdWTw",
+     "videoType": "official-audio"
     },
     {
      "id": 529,
@@ -13268,7 +13542,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4462719252",
      "deezerTrackId": 4462719252,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=kKblYCKC250",
+     "videoType": "lyric"
     },
     {
      "id": 896,
@@ -13328,7 +13604,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4481397412",
      "deezerTrackId": 4481397412,
-     "popularityScore": 38
+     "popularityScore": 38,
+     "videoUrl": "https://www.youtube.com/watch?v=-vAqkNcKYnk",
+     "videoType": "visualizer"
     },
     {
      "id": 981,
@@ -13522,7 +13800,9 @@
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02faa546fd7aadb36e5b501c1f",
      "releaseDate": "2026-12-25",
      "popularityScore": 38,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=80i5sPt2igU",
+     "videoType": "musicvideo"
     },
     {
      "id": 1338,
@@ -13624,7 +13904,9 @@
      "watchlist": true,
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0275ca98b0d8b4a3c782bcf3b5",
      "releaseDate": "2026-12-25",
-     "popularityScore": 34
+     "popularityScore": 34,
+     "videoUrl": "https://www.youtube.com/watch?v=uPXMmN-llr4",
+     "videoType": "musicvideo"
     },
     {
      "id": 590,
@@ -13639,7 +13921,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4480901142",
      "deezerTrackId": 4480901142,
-     "popularityScore": 34
+     "popularityScore": 34,
+     "videoUrl": "https://www.youtube.com/watch?v=y_FuUKUlOuY",
+     "videoType": "visualizer"
     },
     {
      "id": 1341,
@@ -13815,7 +14099,9 @@
        "url": "https://open.spotify.com/track/6AfOitZ4KiAUqv6T4evohx",
        "explicit": true,
        "durationMs": 247383,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a430268564c3c66a6859fcd1"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a430268564c3c66a6859fcd1",
+       "videoUrl": "https://www.youtube.com/watch?v=O-6IM5C2E8M",
+       "videoType": "musicvideo"
       }
      ]
     },
@@ -13873,7 +14159,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022535575f0f4866c7ad8d539c",
      "releaseDate": "2026-12-25",
      "popularityScore": 32,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=e29Xt29mip8",
+     "videoType": "musicvideo"
     },
     {
      "id": 1205,
@@ -14116,7 +14404,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce8bc9ee68f7fa79ad8c7162",
      "releaseDate": "2026-12-19",
      "popularityScore": 32,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=bfocyHPObN0",
+     "videoType": "musicvideo"
     },
     {
      "id": 1215,
@@ -14337,7 +14627,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022968aac2bdf0159747f3569f",
      "releaseDate": "2026-12-24",
      "popularityScore": 32,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=EU3P2L00bXo",
+     "videoType": "musicvideo"
     },
     {
      "id": 1221,
@@ -15084,7 +15376,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4487583772",
      "deezerTrackId": 4487583772,
-     "popularityScore": 30
+     "popularityScore": 30,
+     "videoUrl": "https://www.youtube.com/watch?v=pbde3kVlc30",
+     "videoType": "lyric"
     },
     {
      "id": 695,
@@ -15114,7 +15408,9 @@
      "releaseDate": "2026-12-19",
      "deezerUrl": "https://www.deezer.com/track/4486253692",
      "deezerTrackId": 4486253692,
-     "popularityScore": 30
+     "popularityScore": 30,
+     "videoUrl": "https://www.youtube.com/watch?v=WwxPxQIK2wQ",
+     "videoType": "musicvideo"
     },
     {
      "id": 414,
@@ -15144,7 +15440,9 @@
      "releaseDate": "2026-12-25",
      "deezerUrl": "https://www.deezer.com/track/4483111112",
      "deezerTrackId": 4483111112,
-     "popularityScore": 30
+     "popularityScore": 30,
+     "videoUrl": "https://www.youtube.com/watch?v=JRrUc3iQKU8",
+     "videoType": "visualizer"
     },
     {
      "id": 331,
@@ -15192,7 +15490,9 @@
        "url": "https://open.spotify.com/track/131HUodQcjRSAlvKABn5A0",
        "explicit": true,
        "durationMs": 174782,
-       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e750636e1813eb7b41bcb5b"
+       "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023e750636e1813eb7b41bcb5b",
+       "videoUrl": "https://www.youtube.com/watch?v=y_FuUKUlOuY",
+       "videoType": "visualizer"
       },
       {
        "n": 3,
@@ -15409,7 +15709,9 @@
      "deezerUrl": "https://www.deezer.com/track/4490774472",
      "deezerTrackId": 4490774472,
      "popularityScore": 22,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=tJyUdsPBsdg",
+     "videoType": "lyric"
     },
     {
      "id": 532,
@@ -15457,7 +15759,9 @@
      "deezerUrl": "https://www.deezer.com/track/4495573081",
      "deezerTrackId": 4495573081,
      "popularityScore": 22,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=WDyUu9yfMDs",
+     "videoType": "musicvideo"
     },
     {
      "id": 543,
@@ -15473,7 +15777,9 @@
      "deezerUrl": "https://www.deezer.com/track/4457320782",
      "deezerTrackId": 4457320782,
      "popularityScore": 22,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=x2EZL-mxqvs",
+     "videoType": "musicvideo"
     },
     {
      "id": 704,
@@ -15521,7 +15827,9 @@
      "deezerUrl": "https://www.deezer.com/track/4469883782",
      "deezerTrackId": 4469883782,
      "popularityScore": 22,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=eNANeY6RCAo",
+     "videoType": "official-audio"
     },
     {
      "id": 371,
@@ -15537,7 +15845,9 @@
      "deezerUrl": "https://www.deezer.com/track/4477965652",
      "deezerTrackId": 4477965652,
      "popularityScore": 22,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=a8ZOpIsWDGg",
+     "videoType": "musicvideo"
     },
     {
      "id": 708,
@@ -15823,7 +16133,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cdf4c4df9ccbfd57c97330a",
      "releaseDate": "2026-12-25",
      "popularityScore": 10,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=EIPYzwBQWZM",
+     "videoType": "visualizer"
     },
     {
      "id": 29,
@@ -15879,7 +16191,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d0e2431b7b4fe1c98998f64f",
      "releaseDate": "2026-12-25",
      "popularityScore": 10,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=8zxu2SqTmVU",
+     "videoType": "musicvideo"
     },
     {
      "id": 400,
@@ -15893,7 +16207,9 @@
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026a822fa3c0c4bfd86458531f",
      "releaseDate": "2026-12-21",
      "popularityScore": 10,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=m3yWfgBlhGE",
+     "videoType": "musicvideo"
     },
     {
      "id": 693,
@@ -15991,7 +16307,9 @@
      "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0287b714e881fa2fb865ebd95f",
      "releaseDate": "2026-12-25",
      "popularityScore": 10,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=HJKILSVtAJM",
+     "videoType": "visualizer"
     },
     {
      "id": 705,
@@ -16019,7 +16337,9 @@
      "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02440a6d463f00647ad8c6c7c3",
      "releaseDate": "2026-12-25",
      "popularityScore": 10,
-     "smallArtist": true
+     "smallArtist": true,
+     "videoUrl": "https://www.youtube.com/watch?v=xY2FOEs1w1o",
+     "videoType": "visualizer"
     },
     {
      "id": 687,
