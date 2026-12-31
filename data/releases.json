@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "dataVersion": 17,
+ "dataVersion": 18,
  "generatedAt": "2026-12-28T20:49:08Z",
  "latestFriday": "2026-12-25",
  "watchlist": [
@@ -40728,7 +40728,7 @@
    ]
   }
  ],
- "chartsUpdatedAt": "2026-12-30",
+ "chartsUpdatedAt": "2026-12-31",
  "charts": {
   "deutschland": [
    {
@@ -40777,7 +40777,7 @@
     "title": "Babydoll",
     "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
-    "prevRank": 8
+    "prevRank": 6
    },
    {
     "rank": 7,
@@ -40789,147 +40789,147 @@
    },
    {
     "rank": 8,
+    "artist": "Pashanim",
+    "title": "liegen bleiben freestyle",
+    "url": "https://open.spotify.com/track/5HssVGGh6r9r49HSmQSmbf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a7c05a955f412e049d47103",
+    "prevRank": -1
+   },
+   {
+    "rank": 9,
+    "artist": "Pashanim",
+    "title": "chanel charmant",
+    "url": "https://open.spotify.com/track/3Rxbaca4igrpoimxjAKmJk",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026a7c05a955f412e049d47103",
+    "prevRank": -1
+   },
+   {
+    "rank": 10,
     "artist": "Ashe",
     "title": "Stop The Wedding!",
     "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
-    "prevRank": 11
+    "prevRank": 8
    },
    {
-    "rank": 9,
+    "rank": 11,
     "artist": "Season 25",
     "title": "Shotta's.",
     "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cc268ffcfdf387d7bfb56de3",
-    "prevRank": 12
+    "prevRank": 9
    },
    {
-    "rank": 10,
+    "rank": 12,
     "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
     "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
-    "prevRank": 14
+    "prevRank": 10
    },
    {
-    "rank": 11,
+    "rank": 13,
     "artist": "Helene Fischer",
     "title": "WAS HAST DU MIT MIR GEMACHT",
     "url": "https://open.spotify.com/track/6NhhZcnTA8ThjUfc1BPZY7",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0297702f483912e125848da621",
-    "prevRank": 15
+    "prevRank": 11
    },
    {
-    "rank": 12,
+    "rank": 14,
     "artist": "ADÉLA",
     "title": "Ain't In LA",
     "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
-    "prevRank": 22
+    "prevRank": 12
    },
    {
-    "rank": 13,
+    "rank": 15,
     "artist": "Temper City",
     "title": "Self Aware",
     "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6c26d2ae723f7ab553d64cc",
-    "prevRank": 18
+    "prevRank": 13
    },
    {
-    "rank": 14,
+    "rank": 16,
     "artist": "Justin Bieber, Nicki Minaj",
     "title": "Beauty And A Beat",
     "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1d02a6cec967f8b6b78f76e",
-    "prevRank": 24
+    "prevRank": 14
    },
    {
-    "rank": 15,
+    "rank": 17,
     "artist": "Katy Perry",
     "title": "The One That Got Away",
     "url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d955011a3ed477dc77865ad",
-    "prevRank": 27
+    "prevRank": 15
    },
    {
-    "rank": 16,
-    "artist": "Faouzia",
-    "title": "UNETHICAL",
-    "url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026224a61efd4fe783c1832bd7",
-    "prevRank": 32
-   },
-   {
-    "rank": 17,
+    "rank": 18,
     "artist": "Zara Larsson",
     "title": "Lush Life",
     "url": "https://open.spotify.com/track/1rIKgCH4H52lrvDcz50hS8",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b53c29ba99cee67851903feb",
-    "prevRank": 28
-   },
-   {
-    "rank": 18,
-    "artist": "Ski Aggu, Ericson",
-    "title": "Verschwommen",
-    "url": "https://open.spotify.com/track/31vk09XYn5aKoz54RQPTMk",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02956cd77fc320557be79f0f57",
-    "prevRank": 33
+    "prevRank": 17
    },
    {
     "rank": 19,
+    "artist": "Faouzia",
+    "title": "UNETHICAL",
+    "url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026224a61efd4fe783c1832bd7",
+    "prevRank": 16
+   },
+   {
+    "rank": 20,
     "artist": "KAROL G, Judeline, rusowsky",
     "title": "BbY WOW",
     "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-    "prevRank": 38
-   },
-   {
-    "rank": 20,
-    "artist": "Sia",
-    "title": "Snowman",
-    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-    "prevRank": 9
+    "prevRank": 19
    },
    {
     "rank": 21,
+    "artist": "Ski Aggu, Ericson",
+    "title": "Verschwommen",
+    "url": "https://open.spotify.com/track/31vk09XYn5aKoz54RQPTMk",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02956cd77fc320557be79f0f57",
+    "prevRank": 18
+   },
+   {
+    "rank": 22,
+    "artist": "HUGEL, Ultra Naté",
+    "title": "Movin' To The Sun",
+    "url": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4d17d7e6cf481caaac75484",
+    "prevRank": 28
+   },
+   {
+    "rank": 23,
     "artist": "Natasha Bedingfield",
     "title": "Pocketful of Sunshine",
     "url": "https://open.spotify.com/track/1uigwk5hNV84zRd5YQQRTk",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02861f87fea3ad0f7b23453780",
-    "prevRank": 30
-   },
-   {
-    "rank": 22,
-    "artist": "The Neighbourhood",
-    "title": "Sweater Weather",
-    "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
-    "prevRank": 26
-   },
-   {
-    "rank": 23,
-    "artist": "Wham!",
-    "title": "Last Christmas",
-    "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-    "prevRank": 6
+    "prevRank": 21
    },
    {
     "rank": 24,
+    "artist": "Chapo102, 102 Boyz",
+    "title": "Schön, dass du da warst",
+    "url": "https://open.spotify.com/track/5QwZ0cUK4zI0NcSi8CIJ0d",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ca0a9372c9809d6b5abbb48",
+    "prevRank": 27
+   },
+   {
+    "rank": 25,
     "artist": "Shakira, Burna Boy",
     "title": "Dai Dai",
     "url": "https://open.spotify.com/track/0kosUz0jePvjiz4ctmR6wL",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0203cadf1b3fe324c1dc710ed4",
-    "prevRank": 37
-   },
-   {
-    "rank": 25,
-    "artist": "PAPKE",
-    "title": "GAUNA SPORT",
-    "url": "https://open.spotify.com/track/4PQRgenrNdEXjMT6mnTG17",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b2387c5503c3b926cecaa34",
-    "prevRank": 41
+    "prevRank": 24
    },
    {
     "rank": 26,
@@ -40937,31 +40937,31 @@
     "title": "back to friends",
     "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024229702de91cb3d3a4383302",
-    "prevRank": 36
+    "prevRank": 26
    },
    {
     "rank": 27,
-    "artist": "Chapo102, 102 Boyz",
-    "title": "Schön, dass du da warst",
-    "url": "https://open.spotify.com/track/5QwZ0cUK4zI0NcSi8CIJ0d",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ca0a9372c9809d6b5abbb48",
-    "prevRank": -1
+    "artist": "The Neighbourhood",
+    "title": "Sweater Weather",
+    "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
+    "prevRank": 22
    },
    {
     "rank": 28,
-    "artist": "HUGEL, Ultra Naté",
-    "title": "Movin' To The Sun",
-    "url": "https://open.spotify.com/track/4vTsKN15Kqo3Geo9r7FhAN",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e4d17d7e6cf481caaac75484",
-    "prevRank": 45
-   },
-   {
-    "rank": 29,
     "artist": "sombr",
     "title": "My Body Isn't Ready",
     "url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255615e9242bd96706c68a743",
-    "prevRank": 39
+    "prevRank": 29
+   },
+   {
+    "rank": 29,
+    "artist": "PAPKE",
+    "title": "GAUNA SPORT",
+    "url": "https://open.spotify.com/track/4PQRgenrNdEXjMT6mnTG17",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b2387c5503c3b926cecaa34",
+    "prevRank": 25
    },
    {
     "rank": 30,
@@ -40969,166 +40969,166 @@
     "title": "Just Give Me a Reason (feat. Nate Ruess)",
     "url": "https://open.spotify.com/track/1mKXFLRA179hdOWQBwUk9e",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0224a1ac503b55e6eef9a7bb8c",
-    "prevRank": 35
+    "prevRank": 30
    },
    {
     "rank": 31,
-    "artist": "Bonez MC, RAF Camora, Maxwell",
-    "title": "CHAMPIONS",
-    "url": "https://open.spotify.com/track/3J707OjlNg9UR47MTAIO9o",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025fee0d784e89cf75b6301382",
-    "prevRank": 50
-   },
-   {
-    "rank": 32,
-    "artist": "va1e, 808TOSH",
-    "title": "Heimweh",
-    "url": "https://open.spotify.com/track/74wkrOf8O7imH0fNTRxOAs",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d52905a6e6d076e9a7c377c0",
-    "prevRank": -1
-   },
-   {
-    "rank": 33,
-    "artist": "Olivia Rodrigo",
-    "title": "the cure",
-    "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
-    "prevRank": 44
-   },
-   {
-    "rank": 34,
     "artist": "Djo",
     "title": "End of Beginning",
     "url": "https://open.spotify.com/track/3qhlB30KknSejmIvZZLjOD",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02987466cc3363ea26094ca3c4",
-    "prevRank": 43
+    "prevRank": 34
    },
    {
-    "rank": 35,
-    "artist": "Tory Lanez",
-    "title": "The Color Violet",
-    "url": "https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c5f23cbf0b1ab7e37d0dc67",
-    "prevRank": -1
+    "rank": 32,
+    "artist": "Olivia Rodrigo",
+    "title": "the cure",
+    "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+    "prevRank": 33
    },
    {
-    "rank": 36,
-    "artist": "Travis Scott, Grand Theft Auto VI",
-    "title": "Burn This Shit Down (from GTAVI: The Album)",
-    "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fa89435dbcfc1d7d4c2e30a",
-    "prevRank": -1
+    "rank": 33,
+    "artist": "va1e, 808TOSH",
+    "title": "Heimweh",
+    "url": "https://open.spotify.com/track/74wkrOf8O7imH0fNTRxOAs",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d52905a6e6d076e9a7c377c0",
+    "prevRank": 32
    },
    {
-    "rank": 37,
-    "artist": "Ravyn Lenae",
-    "title": "Love Me Not",
-    "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e62daaea2c7b94053e1c142",
-    "prevRank": 42
-   },
-   {
-    "rank": 38,
-    "artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
-    "title": "Can't Hold Us (feat. Ray Dalton)",
-    "url": "https://open.spotify.com/track/22skzmqfdWrjJylampe0kt",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a6b364528b128a4a17d100d",
-    "prevRank": 46
-   },
-   {
-    "rank": 39,
-    "artist": "Icegergert, A-THIS 52",
-    "title": "Не виновен",
-    "url": "https://open.spotify.com/track/1Rxw1WEBCgpQU58ppdvwfT",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0227ffa009c4807e73bdb11c18",
-    "prevRank": -1
-   },
-   {
-    "rank": 40,
-    "artist": "Katy Perry",
-    "title": "Legendary Lovers",
-    "url": "https://open.spotify.com/track/0pOZYYEJawmTAPtkzYKSa2",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021e9a057052d59004caf47e22",
-    "prevRank": -1
-   },
-   {
-    "rank": 41,
+    "rank": 34,
     "artist": "The Police",
     "title": "Every Breath You Take",
     "url": "https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8e97cafeb2acb85b21a777e",
-    "prevRank": 48
+    "prevRank": 41
    },
    {
-    "rank": 42,
-    "artist": "Linkin Park",
-    "title": "In the End",
-    "url": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e2f039481babe23658fc719a",
-    "prevRank": -1
+    "rank": 35,
+    "artist": "Ravyn Lenae",
+    "title": "Love Me Not",
+    "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020e62daaea2c7b94053e1c142",
+    "prevRank": 37
    },
    {
-    "rank": 43,
+    "rank": 36,
+    "artist": "Macklemore, Ryan Lewis, Macklemore & Ryan Lewis, Ray Dalton",
+    "title": "Can't Hold Us (feat. Ray Dalton)",
+    "url": "https://open.spotify.com/track/22skzmqfdWrjJylampe0kt",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a6b364528b128a4a17d100d",
+    "prevRank": 38
+   },
+   {
+    "rank": 37,
+    "artist": "Tory Lanez",
+    "title": "The Color Violet",
+    "url": "https://open.spotify.com/track/3azJifCSqg9fRij2yKIbWz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c5f23cbf0b1ab7e37d0dc67",
+    "prevRank": 35
+   },
+   {
+    "rank": 38,
     "artist": "The Goo Goo Dolls",
     "title": "Iris",
     "url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eda9478c39a21e1cdc6609ca",
-    "prevRank": 49
+    "prevRank": 43
+   },
+   {
+    "rank": 39,
+    "artist": "Katy Perry",
+    "title": "Legendary Lovers",
+    "url": "https://open.spotify.com/track/0pOZYYEJawmTAPtkzYKSa2",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021e9a057052d59004caf47e22",
+    "prevRank": 40
+   },
+   {
+    "rank": 40,
+    "artist": "Travis Scott, Grand Theft Auto VI",
+    "title": "Burn This Shit Down (from GTAVI: The Album)",
+    "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022fa89435dbcfc1d7d4c2e30a",
+    "prevRank": 36
+   },
+   {
+    "rank": 41,
+    "artist": "Linkin Park",
+    "title": "In the End",
+    "url": "https://open.spotify.com/track/60a0Rd6pjrkxjPbaKzXjfq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e2f039481babe23658fc719a",
+    "prevRank": 42
+   },
+   {
+    "rank": 42,
+    "artist": "Sia",
+    "title": "Snowman",
+    "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+    "prevRank": 20
+   },
+   {
+    "rank": 43,
+    "artist": "Icegergert, A-THIS 52",
+    "title": "Не виновен",
+    "url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a48c08aee31a73f5fefec286",
+    "prevRank": -1
    },
    {
     "rank": 44,
-    "artist": "Bonez MC, RAF Camora",
-    "title": "Eines Tages",
-    "url": "https://open.spotify.com/track/4t0mOxeMPqr8DyJ5pMwum4",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025599bcb63ebed78ec3dece11",
+    "artist": "Rihanna",
+    "title": "S&M",
+    "url": "https://open.spotify.com/track/7ySUcLPVX7KudhnmNcgY2D",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0231548865f7c729290b96c794",
     "prevRank": -1
    },
    {
     "rank": 45,
-    "artist": "Mariah Carey",
-    "title": "All I Want for Christmas Is You",
-    "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-    "prevRank": 10
-   },
-   {
-    "rank": 46,
-    "artist": "Jazeek",
-    "title": "AKON",
-    "url": "https://open.spotify.com/track/6YFNhYf7A33biVmMG1JSQf",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02994c295dc193fa50dde7f13d",
-    "prevRank": -1
-   },
-   {
-    "rank": 47,
-    "artist": "Michael Jackson",
-    "title": "Billie Jean",
-    "url": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0232a7d87248d1b75463483df5",
-    "prevRank": -1
-   },
-   {
-    "rank": 48,
-    "artist": "Linkin Park",
-    "title": "The Emptiness Machine",
-    "url": "https://open.spotify.com/track/1EDPVGbyPKJPeGqATwXZvN",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028be9eeb8f19696ef2fd3b6b4",
-    "prevRank": -1
-   },
-   {
-    "rank": 49,
     "artist": "Jennifer Lopez, Pitbull",
     "title": "On The Floor",
     "url": "https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d7b2aa3834b82b1cbe899a48",
+    "prevRank": 49
+   },
+   {
+    "rank": 46,
+    "artist": "Ski Aggu, Wir sind Helden, Ericson, Philemon",
+    "title": "Verschwommen x Von hier an blind",
+    "url": "https://open.spotify.com/track/1xuBGilhARR8eVh0Spww0R",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02491c49af46a949addfb46595",
     "prevRank": -1
    },
    {
+    "rank": 47,
+    "artist": "Linkin Park",
+    "title": "The Emptiness Machine",
+    "url": "https://open.spotify.com/track/1EDPVGbyPKJPeGqATwXZvN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028be9eeb8f19696ef2fd3b6b4",
+    "prevRank": 48
+   },
+   {
+    "rank": 48,
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "url": "https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0232a7d87248d1b75463483df5",
+    "prevRank": 47
+   },
+   {
+    "rank": 49,
+    "artist": "Jazeek",
+    "title": "AKON",
+    "url": "https://open.spotify.com/track/6YFNhYf7A33biVmMG1JSQf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02994c295dc193fa50dde7f13d",
+    "prevRank": 46
+   },
+   {
     "rank": 50,
-    "artist": "CEDDO",
-    "title": "arm um mich",
-    "url": "https://open.spotify.com/track/1MsN9NlUC5auGxEBggVsay",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02452f82eaf0af4add33b89176",
+    "artist": "Nirvana",
+    "title": "Smells Like Teen Spirit",
+    "url": "https://open.spotify.com/track/4CeeEOM32jQcH3eN9Q2dGj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fbc71c99f9c1296c56dd51b6",
     "prevRank": -1
    }
   ],
@@ -41143,18 +41143,18 @@
    },
    {
     "rank": 2,
-    "artist": "Ashe",
-    "title": "Stop The Wedding!",
-    "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
-    "prevRank": 3
-   },
-   {
-    "rank": 3,
     "artist": "Olivia Rodrigo",
     "title": "the cure",
     "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025cf234eeb7a2edf44bf64a46",
+    "prevRank": 3
+   },
+   {
+    "rank": 3,
+    "artist": "Ashe",
+    "title": "Stop The Wedding!",
+    "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
     "prevRank": 2
    },
    {
@@ -41171,18 +41171,10 @@
     "title": "Mr. Brightside",
     "url": "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ccdddd46119a4ff53eaf1f5d",
-    "prevRank": 8
+    "prevRank": 5
    },
    {
     "rank": 6,
-    "artist": "SIENNA SPIRO",
-    "title": "The End Of The World - From “Avengers: Doomsday”",
-    "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
-    "prevRank": 9
-   },
-   {
-    "rank": 7,
     "artist": "Olivia Rodrigo",
     "title": "stupid song",
     "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
@@ -41190,28 +41182,36 @@
     "prevRank": 7
    },
    {
+    "rank": 7,
+    "artist": "SIENNA SPIRO",
+    "title": "The End Of The World - From “Avengers: Doomsday”",
+    "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
+    "prevRank": 6
+   },
+   {
     "rank": 8,
+    "artist": "Olivia Dean",
+    "title": "Man I Need",
+    "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e3d69e17dde129037a1f09e2",
+    "prevRank": -1
+   },
+   {
+    "rank": 9,
     "artist": "Malcolm Todd",
     "title": "Earrings",
     "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022c1f34ecc1929fb59908aad1",
-    "prevRank": 6
-   },
-   {
-    "rank": 9,
-    "artist": "Steve Lacy",
-    "title": "nothing",
-    "url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ea9ba86cd9506a004bab042",
-    "prevRank": 10
+    "prevRank": 8
    },
    {
     "rank": 10,
-    "artist": "Olivia Dean",
-    "title": "Man I Need",
-    "url": "https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-    "prevRank": -1
+    "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
+    "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
+    "prevRank": 13
    },
    {
     "rank": 11,
@@ -41223,115 +41223,115 @@
    },
    {
     "rank": 12,
+    "artist": "Steve Lacy",
+    "title": "nothing",
+    "url": "https://open.spotify.com/track/3lIHa4fUwNKOCSS5k3Za0i",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ea9ba86cd9506a004bab042",
+    "prevRank": 9
+   },
+   {
+    "rank": 13,
     "artist": "Don Toliver, Tame Impala, FKA twigs",
     "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
     "url": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027daa0908e25a26eb577f6f26",
-    "prevRank": 5
-   },
-   {
-    "rank": 13,
-    "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
-    "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
-    "prevRank": 14
+    "prevRank": 12
    },
    {
     "rank": 14,
-    "artist": "Whiskey Myers",
-    "title": "Broken Window Serenade",
-    "url": "https://open.spotify.com/track/1VOSSXuWRcBj2rpfxNdX9v",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a56fbcf4c26d35d6e0bd9f1",
-    "prevRank": 15
-   },
-   {
-    "rank": 15,
     "artist": "ADÉLA",
     "title": "Nicole Kidman",
     "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
-    "prevRank": 16
+    "prevRank": 15
+   },
+   {
+    "rank": 15,
+    "artist": "Whiskey Myers",
+    "title": "Broken Window Serenade",
+    "url": "https://open.spotify.com/track/1VOSSXuWRcBj2rpfxNdX9v",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a56fbcf4c26d35d6e0bd9f1",
+    "prevRank": 14
    },
    {
     "rank": 16,
-    "artist": "Steve Lacy",
-    "title": "the feeling",
-    "url": "https://open.spotify.com/track/1OWBh1eVxUdA1Z6UA8r4nh",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024ea9ba86cd9506a004bab042",
-    "prevRank": 19
-   },
-   {
-    "rank": 17,
     "artist": "KAROL G, Judeline, rusowsky",
     "title": "BbY WOW",
     "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-    "prevRank": 21
+    "prevRank": 17
    },
    {
-    "rank": 18,
+    "rank": 17,
     "artist": "ADÉLA",
     "title": "Ain't In LA",
     "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac9d5d5263e9f03802d6864c",
-    "prevRank": 22
+    "prevRank": 18
+   },
+   {
+    "rank": 18,
+    "artist": "Steve Lacy",
+    "title": "the feeling",
+    "url": "https://open.spotify.com/track/1OWBh1eVxUdA1Z6UA8r4nh",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024ea9ba86cd9506a004bab042",
+    "prevRank": 16
    },
    {
     "rank": 19,
-    "artist": "Jamie Miller",
-    "title": "Babydoll",
-    "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
-    "prevRank": 35
-   },
-   {
-    "rank": 20,
     "artist": "sombr",
     "title": "back to friends",
     "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024229702de91cb3d3a4383302",
-    "prevRank": 24
+    "prevRank": 20
    },
    {
-    "rank": 21,
-    "artist": "The Neighbourhood",
-    "title": "Sweater Weather",
-    "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
-    "prevRank": 23
-   },
-   {
-    "rank": 22,
-    "artist": "Ella Langley",
-    "title": "Be Her",
-    "url": "https://open.spotify.com/track/13HD3tYTiz8oSRxWzXEq7g",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028606848da949bbaddf447d87",
-    "prevRank": 29
-   },
-   {
-    "rank": 23,
+    "rank": 20,
     "artist": "Olivia Dean",
     "title": "So Easy (To Fall In Love)",
     "url": "https://open.spotify.com/track/6sGIMrtIzQjdzNndVxe397",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a336bfb6d40bbd90a507417",
-    "prevRank": 31
+    "prevRank": 23
    },
    {
-    "rank": 24,
-    "artist": "Noah Kahan",
-    "title": "Willing and Able",
-    "url": "https://open.spotify.com/track/6pk6E0SZxILzfaAGFngxEs",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d879855b819250d3d00a1a38",
-    "prevRank": 28
+    "rank": 21,
+    "artist": "Ella Langley",
+    "title": "Be Her",
+    "url": "https://open.spotify.com/track/13HD3tYTiz8oSRxWzXEq7g",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028606848da949bbaddf447d87",
+    "prevRank": 22
    },
    {
-    "rank": 25,
+    "rank": 22,
     "artist": "Arctic Monkeys",
     "title": "Do I Wanna Know?",
     "url": "https://open.spotify.com/track/5FVd6KXrgO9B3JPmC8OPst",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ae1c4c5c45aabe565499163",
-    "prevRank": 26
+    "prevRank": 25
+   },
+   {
+    "rank": 23,
+    "artist": "Noah Kahan",
+    "title": "Willing and Able",
+    "url": "https://open.spotify.com/track/6pk6E0SZxILzfaAGFngxEs",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d879855b819250d3d00a1a38",
+    "prevRank": 24
+   },
+   {
+    "rank": 24,
+    "artist": "The Neighbourhood",
+    "title": "Sweater Weather",
+    "url": "https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028265a736a1eb838ad5a0b921",
+    "prevRank": 21
+   },
+   {
+    "rank": 25,
+    "artist": "STELLA LEFTY",
+    "title": "Boston",
+    "url": "https://open.spotify.com/track/2QihEF7BIfPCJjkB0c4Rrv",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b6c2112750367e20464b6b7",
+    "prevRank": 27
    },
    {
     "rank": 26,
@@ -41339,15 +41339,15 @@
     "title": "505",
     "url": "https://open.spotify.com/track/0BxE4FqsDD1Ot4YuBXwAPp",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b1f8da74f225fa1225cdface",
-    "prevRank": 25
+    "prevRank": 26
    },
    {
     "rank": 27,
-    "artist": "STELLA LEFTY",
-    "title": "Boston",
-    "url": "https://open.spotify.com/track/2QihEF7BIfPCJjkB0c4Rrv",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b6c2112750367e20464b6b7",
-    "prevRank": 30
+    "artist": "The Goo Goo Dolls",
+    "title": "Iris",
+    "url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eda9478c39a21e1cdc6609ca",
+    "prevRank": 29
    },
    {
     "rank": 28,
@@ -41355,79 +41355,79 @@
     "title": "Creep",
     "url": "https://open.spotify.com/track/70LcF31zb1H0PyJoS1Sx1r",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ec548c00d3ac2f10be73366d",
-    "prevRank": 27
+    "prevRank": 28
    },
    {
     "rank": 29,
-    "artist": "The Goo Goo Dolls",
-    "title": "Iris",
-    "url": "https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eda9478c39a21e1cdc6609ca",
-    "prevRank": 34
+    "artist": "Jamie Miller",
+    "title": "Babydoll",
+    "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
+    "prevRank": 19
    },
    {
     "rank": 30,
-    "artist": "sombr",
-    "title": "My Body Isn't Ready",
-    "url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255615e9242bd96706c68a743",
-    "prevRank": 40
-   },
-   {
-    "rank": 31,
     "artist": "Noah Kahan",
     "title": "Orbiter",
     "url": "https://open.spotify.com/track/77fL8ATR0dpUDLI0XLmDBV",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c39789e2dbdad5af5736e07a",
-    "prevRank": 38
+    "prevRank": 31
    },
    {
-    "rank": 32,
-    "artist": "Mac Miller, Ty Dolla $ign",
-    "title": "Cinderella (feat. Ty Dolla $ign)",
-    "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e92f776279eaf45d14a33fd",
-    "prevRank": 33
-   },
-   {
-    "rank": 33,
-    "artist": "Ella Langley",
-    "title": "weren't for the wind",
-    "url": "https://open.spotify.com/track/2A22iI0x4EYAVXNpKPhNEM",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02edf9ec71330d53881ee0c2d9",
-    "prevRank": 45
-   },
-   {
-    "rank": 34,
-    "artist": "Foo Fighters",
-    "title": "Everlong",
-    "url": "https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024bc9bcdbdc9ac34e37d8b6bb",
-    "prevRank": 36
-   },
-   {
-    "rank": 35,
-    "artist": "Drake",
-    "title": "Janice STFU",
-    "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
-    "prevRank": 39
-   },
-   {
-    "rank": 36,
+    "rank": 31,
     "artist": "Slayyyter",
     "title": "brand new chanel$",
     "url": "https://open.spotify.com/track/0Tz4SUJBcaw7F90HfZXmyy",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ae88eba898aaa0458dc2806b",
-    "prevRank": 48
+    "prevRank": 36
+   },
+   {
+    "rank": 32,
+    "artist": "sombr",
+    "title": "My Body Isn't Ready",
+    "url": "https://open.spotify.com/track/79RJg6MqIJlBuedcMqB9F0",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255615e9242bd96706c68a743",
+    "prevRank": 30
+   },
+   {
+    "rank": 33,
+    "artist": "Foo Fighters",
+    "title": "Everlong",
+    "url": "https://open.spotify.com/track/5UWwZ5lm5PKu6eKsHAGxOk",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024bc9bcdbdc9ac34e37d8b6bb",
+    "prevRank": 34
+   },
+   {
+    "rank": 34,
+    "artist": "Ella Langley",
+    "title": "weren't for the wind",
+    "url": "https://open.spotify.com/track/2A22iI0x4EYAVXNpKPhNEM",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02edf9ec71330d53881ee0c2d9",
+    "prevRank": 33
+   },
+   {
+    "rank": 35,
+    "artist": "Mac Miller, Ty Dolla $ign",
+    "title": "Cinderella (feat. Ty Dolla $ign)",
+    "url": "https://open.spotify.com/track/2lpygKqzPFtItQ4ss3cgfb",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e92f776279eaf45d14a33fd",
+    "prevRank": 32
+   },
+   {
+    "rank": 36,
+    "artist": "Drake",
+    "title": "Janice STFU",
+    "url": "https://open.spotify.com/track/514joG57v4yKTsfQmz7stz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fe9d3ab9adb1d3b59835b81c",
+    "prevRank": 35
    },
    {
     "rank": 37,
-    "artist": "Dominic Fike",
-    "title": "Babydoll",
-    "url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b1b6f41c1645af9757d5616",
-    "prevRank": 41
+    "artist": "Jeezy, Ne-Yo",
+    "title": "Leave You Alone",
+    "url": "https://open.spotify.com/track/5GOqOUVv7vk0jWDdNToHtA",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0243c17e4cf83437c7892db001",
+    "prevRank": 39
    },
    {
     "rank": 38,
@@ -41435,79 +41435,79 @@
     "title": "Novacane",
     "url": "https://open.spotify.com/track/4osgfFTICMkcGbbigdsa53",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0259a428dc7ef8e0c12b0fe18a",
-    "prevRank": 44
+    "prevRank": 38
    },
    {
     "rank": 39,
-    "artist": "Jeezy, Ne-Yo",
-    "title": "Leave You Alone",
-    "url": "https://open.spotify.com/track/5GOqOUVv7vk0jWDdNToHtA",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0243c17e4cf83437c7892db001",
-    "prevRank": 46
+    "artist": "Dominic Fike",
+    "title": "Babydoll",
+    "url": "https://open.spotify.com/track/7yNf9YjeO5JXUE3JEBgnYc",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b1b6f41c1645af9757d5616",
+    "prevRank": 37
    },
    {
     "rank": 40,
-    "artist": "Childish Gambino",
-    "title": "Les",
-    "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
-    "prevRank": 47
-   },
-   {
-    "rank": 41,
-    "artist": "Fleetwood Mac",
-    "title": "Dreams - 2004 Remaster",
-    "url": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
-    "prevRank": -1
-   },
-   {
-    "rank": 42,
-    "artist": "Gigi Perez",
-    "title": "Sailor Song",
-    "url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0249c26270052e1671add569c1",
-    "prevRank": -1
-   },
-   {
-    "rank": 43,
     "artist": "J. Cole",
     "title": "No Role Modelz",
     "url": "https://open.spotify.com/track/68Dni7IE4VyPkTOH9mRWHr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6e0948bbb0681ff29cdbae8",
-    "prevRank": 50
+    "prevRank": 43
    },
    {
-    "rank": 44,
+    "rank": 41,
     "artist": "Justin Bieber, Nicki Minaj",
     "title": "Beauty And A Beat",
     "url": "https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1d02a6cec967f8b6b78f76e",
-    "prevRank": -1
+    "prevRank": 44
    },
    {
-    "rank": 45,
-    "artist": "Alyssa Grace",
-    "title": "bloodstream",
-    "url": "https://open.spotify.com/track/2oWFJJW9d1bIra3zHjR6GO",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029c031feeff1647deb7577309",
-    "prevRank": 49
+    "rank": 42,
+    "artist": "Childish Gambino",
+    "title": "Les",
+    "url": "https://open.spotify.com/track/7ghKr0pCYyPPyp7t1FH8k4",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026182cfe2e2a090d125c81dc0",
+    "prevRank": 40
    },
    {
-    "rank": 46,
+    "rank": 43,
+    "artist": "Gigi Perez",
+    "title": "Sailor Song",
+    "url": "https://open.spotify.com/track/21IYMdzTrzSe191Cy5eMap",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0249c26270052e1671add569c1",
+    "prevRank": 42
+   },
+   {
+    "rank": 44,
     "artist": "Olivia Rodrigo",
     "title": "drop dead",
     "url": "https://open.spotify.com/track/3fRCAPMMZ8l8P9YKI6OCzD",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026949b83f85d782b21ce70583",
+    "prevRank": 46
+   },
+   {
+    "rank": 45,
+    "artist": "Fleetwood Mac",
+    "title": "Dreams - 2004 Remaster",
+    "url": "https://open.spotify.com/track/0ofHAoxe9vBkTCp2UQIavz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e52a59a28efa4773dd2bfe1b",
+    "prevRank": 41
+   },
+   {
+    "rank": 46,
+    "artist": "Katy Perry",
+    "title": "The One That Got Away",
+    "url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021d955011a3ed477dc77865ad",
     "prevRank": -1
    },
    {
     "rank": 47,
-    "artist": "Wham!",
-    "title": "Last Christmas",
-    "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-    "prevRank": 12
+    "artist": "Sam Fender, Olivia Dean",
+    "title": "Rein Me In (with Olivia Dean)",
+    "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
+    "prevRank": 50
    },
    {
     "rank": 48,
@@ -41515,22 +41515,22 @@
     "title": "oh yeah?",
     "url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024ea9ba86cd9506a004bab042",
-    "prevRank": -1
+    "prevRank": 48
    },
    {
     "rank": 49,
-    "artist": "Frank Ocean",
-    "title": "Thinkin Bout You",
-    "url": "https://open.spotify.com/track/7DfFc7a6Rwfi3YQMRbDMau",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027aede4855f6d0d738012e2e5",
+    "artist": "Evanescence",
+    "title": "Bring Me To Life",
+    "url": "https://open.spotify.com/track/0COqiPhxzoWICwFCS4eZcp",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0225f49ab23f0ec6332efef432",
     "prevRank": -1
    },
    {
     "rank": 50,
-    "artist": "Sam Fender, Olivia Dean",
-    "title": "Rein Me In (with Olivia Dean)",
-    "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270722c52a53ef4a56f0c2eb0",
+    "artist": "Olivia Dean",
+    "title": "A Couple Minutes",
+    "url": "https://open.spotify.com/track/312z6PZ8wwREck8613PkJk",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e029a336bfb6d40bbd90a507417",
     "prevRank": -1
    }
   ],
@@ -41549,7 +41549,7 @@
     "title": "Karaca",
     "url": "https://open.spotify.com/track/6ANUpncl3AVURIVRD6AT7t",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027073a31ae16f8b537f32b76b",
-    "prevRank": 4
+    "prevRank": 2
    },
    {
     "rank": 3,
@@ -41557,23 +41557,23 @@
     "title": "AYRILIYORUZ",
     "url": "https://open.spotify.com/track/1QFkEeBqQXP1naUsu85bYI",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
-    "prevRank": 2
-   },
-   {
-    "rank": 4,
-    "artist": "Ahiyan",
-    "title": "Kralın Kızı",
-    "url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02188eee3ba9a236b733333de8",
     "prevRank": 3
    },
    {
-    "rank": 5,
+    "rank": 4,
     "artist": "Başar Keklik",
     "title": "Gonca Mualla",
     "url": "https://open.spotify.com/track/7pLDzl6wSd5HNzvacPSEk2",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020b2cd53588c059f74ecb7803",
-    "prevRank": 6
+    "prevRank": 5
+   },
+   {
+    "rank": 5,
+    "artist": "Ahiyan",
+    "title": "Kralın Kızı",
+    "url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02188eee3ba9a236b733333de8",
+    "prevRank": 4
    },
    {
     "rank": 6,
@@ -41581,39 +41581,39 @@
     "title": "Geçmiş Geçmişte",
     "url": "https://open.spotify.com/track/1uqJRzjN2AOwAkT2sBO3Xv",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0215a59c405a9978b7883f225c",
-    "prevRank": 8
+    "prevRank": 6
    },
    {
     "rank": 7,
-    "artist": "CRUSH, EDIS",
-    "title": "illüzyon",
-    "url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca1704a044f7fc4187bb7da1",
-    "prevRank": 5
-   },
-   {
-    "rank": 8,
-    "artist": "BLOK3",
-    "title": "Kırgınım",
-    "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 7
-   },
-   {
-    "rank": 9,
     "artist": "BLOK3",
     "title": "Sebebi Yar",
     "url": "https://open.spotify.com/track/1gd1TicErR4bwjR3CYxyra",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 10
+    "prevRank": 9
    },
    {
-    "rank": 10,
+    "rank": 8,
     "artist": "BLOK3",
     "title": "Kayıp Kalp",
     "url": "https://open.spotify.com/track/3H4aYDeSswC31fSOWJtWdg",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 9
+    "prevRank": 10
+   },
+   {
+    "rank": 9,
+    "artist": "CRUSH, EDIS",
+    "title": "illüzyon",
+    "url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca1704a044f7fc4187bb7da1",
+    "prevRank": 7
+   },
+   {
+    "rank": 10,
+    "artist": "BLOK3",
+    "title": "Kırgınım",
+    "url": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
+    "prevRank": 8
    },
    {
     "rank": 11,
@@ -41637,7 +41637,7 @@
     "title": "Aşka",
     "url": "https://open.spotify.com/track/3Hv8vpUGlnlN6Z8G86hNNC",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02053ce17695388838712a92c1",
-    "prevRank": 15
+    "prevRank": 13
    },
    {
     "rank": 14,
@@ -41653,10 +41653,18 @@
     "title": "TRALALA",
     "url": "https://open.spotify.com/track/6hPPwiXH4Y4kmc121v9Fdg",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dae056def422ee617c5ad0d8",
-    "prevRank": 13
+    "prevRank": 15
    },
    {
     "rank": 16,
+    "artist": "Neşe Karaböcek",
+    "title": "Beni Ellere Bıraktın",
+    "url": "https://open.spotify.com/track/6eteYKYVUjNoBEQ3OQkp3H",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02127905a22bb4ca57d735f4ab",
+    "prevRank": 17
+   },
+   {
+    "rank": 17,
     "artist": "Candan Erçetin",
     "title": "Gamsız Hayat",
     "url": "https://open.spotify.com/track/0MKjkTpnPt1OI1YFV1N1ZO",
@@ -41664,124 +41672,116 @@
     "prevRank": 16
    },
    {
-    "rank": 17,
-    "artist": "Neşe Karaböcek",
-    "title": "Beni Ellere Bıraktın",
-    "url": "https://open.spotify.com/track/6eteYKYVUjNoBEQ3OQkp3H",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02127905a22bb4ca57d735f4ab",
-    "prevRank": 22
-   },
-   {
     "rank": 18,
-    "artist": "Yung Ouzo, Tanerman",
-    "title": "en baba rüzgarda yanar ateş (GODBLESS)",
-    "url": "https://open.spotify.com/track/2GJ2xsbWkrQNOgy45RRKU4",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280d1ae960a5413a88d133952",
-    "prevRank": 19
-   },
-   {
-    "rank": 19,
-    "artist": "Samet Kardeşler, Sıla Şahin",
-    "title": "Bu Aşk",
-    "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fef01626aa1f6704affcbe2e",
-    "prevRank": 21
-   },
-   {
-    "rank": 20,
-    "artist": "Dedublüman, Sıla",
-    "title": "Acı Bal - Dedub Sessions II",
-    "url": "https://open.spotify.com/track/1oYZDobKrPvJCfiiU4Xe3H",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1f337f2170325a8379addb9",
-    "prevRank": 30
-   },
-   {
-    "rank": 21,
-    "artist": "Lvbel C5, AKDO, lucia c6",
-    "title": "LAMBoOoOoOo",
-    "url": "https://open.spotify.com/track/3mkp8SAwCEQuZpNqFqYALD",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023944ef4e80a6625917f5b38e",
-    "prevRank": 31
-   },
-   {
-    "rank": 22,
     "artist": "Bora Duran",
     "title": "Döndüm",
     "url": "https://open.spotify.com/track/2pc1hu3tfc90Ito191MM9J",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c69c512b0e3d0ed3f7480a7",
+    "prevRank": 22
+   },
+   {
+    "rank": 19,
+    "artist": "Yung Ouzo, Tanerman",
+    "title": "en baba rüzgarda yanar ateş (GODBLESS)",
+    "url": "https://open.spotify.com/track/2GJ2xsbWkrQNOgy45RRKU4",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280d1ae960a5413a88d133952",
     "prevRank": 18
    },
    {
-    "rank": 23,
+    "rank": 20,
     "artist": "Bahadır Tatlıöz",
     "title": "Emrindeyim",
     "url": "https://open.spotify.com/track/1DnQAOS8H6PtnhpAFCFa1a",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02eb1119a4815794383e3935ef",
-    "prevRank": 27
+    "prevRank": 23
    },
    {
-    "rank": 24,
+    "rank": 21,
     "artist": "BLOK3",
     "title": "KUSURA BAKMA",
     "url": "https://open.spotify.com/track/1uxByMuB5lMP8iwMhkzwFu",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 23
+    "prevRank": 24
    },
    {
-    "rank": 25,
-    "artist": "Kayahan",
-    "title": "Onsuz Olmuyor",
-    "url": "https://open.spotify.com/track/44gdhFuZLubVlJ0uJvjSOz",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246bec8c5ab8df75b3ca1261e",
-    "prevRank": -1
+    "rank": 22,
+    "artist": "Dedublüman, Sıla",
+    "title": "Acı Bal - Dedub Sessions II",
+    "url": "https://open.spotify.com/track/1oYZDobKrPvJCfiiU4Xe3H",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f1f337f2170325a8379addb9",
+    "prevRank": 20
    },
    {
-    "rank": 26,
+    "rank": 23,
     "artist": "AURA",
     "title": "2036",
     "url": "https://open.spotify.com/track/3KTliAku3po0jQOJMf4kXw",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a30402ea1b88f980a71e51cc",
-    "prevRank": 17
+    "prevRank": 26
    },
    {
-    "rank": 27,
-    "artist": "KAVAK, BAKAN",
-    "title": "PIONEER",
-    "url": "https://open.spotify.com/track/4bgJhSS0oGtdBNIGF0IN3X",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028366d352878a3e8596cfb24a",
-    "prevRank": 25
-   },
-   {
-    "rank": 28,
+    "rank": 24,
     "artist": "İzel",
     "title": "Işıklı Yol",
     "url": "https://open.spotify.com/track/2ZM3RY8gGKVMbfXMhx0wCJ",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02223a7d050f80d8bb9a29b00e",
-    "prevRank": 26
+    "prevRank": 28
    },
    {
-    "rank": 29,
-    "artist": "manifest, Ajda Pekkan",
-    "title": "Hileli",
-    "url": "https://open.spotify.com/track/4eBE6hpwm7aJxIY4iwgwU8",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0268bf830b9d954889967c81b2",
-    "prevRank": 20
+    "rank": 25,
+    "artist": "Samet Kardeşler, Sıla Şahin",
+    "title": "Bu Aşk",
+    "url": "https://open.spotify.com/track/6HZlnr3eRUrPY9nnMRhQ06",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fef01626aa1f6704affcbe2e",
+    "prevRank": 19
    },
    {
-    "rank": 30,
-    "artist": "BLOK3",
-    "title": "Değiştiremezsin Yazılmışsa",
-    "url": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
-    "prevRank": 35
-   },
-   {
-    "rank": 31,
+    "rank": 26,
     "artist": "Onur Atmaca",
     "title": "Oy Dedim",
     "url": "https://open.spotify.com/track/5oS6MhVXXQ0bdoumQJw2US",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0261d36e635c7d135c9ca0a0dd",
-    "prevRank": 24
+    "prevRank": 31
+   },
+   {
+    "rank": 27,
+    "artist": "manifest, Ajda Pekkan",
+    "title": "Hileli",
+    "url": "https://open.spotify.com/track/4eBE6hpwm7aJxIY4iwgwU8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0268bf830b9d954889967c81b2",
+    "prevRank": 29
+   },
+   {
+    "rank": 28,
+    "artist": "BLOK3",
+    "title": "Değiştiremezsin Yazılmışsa",
+    "url": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0229728fe23025da14d5695ddb",
+    "prevRank": 30
+   },
+   {
+    "rank": 29,
+    "artist": "KAVAK, BAKAN",
+    "title": "PIONEER",
+    "url": "https://open.spotify.com/track/4bgJhSS0oGtdBNIGF0IN3X",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028366d352878a3e8596cfb24a",
+    "prevRank": 27
+   },
+   {
+    "rank": 30,
+    "artist": "Kayahan",
+    "title": "Onsuz Olmuyor",
+    "url": "https://open.spotify.com/track/44gdhFuZLubVlJ0uJvjSOz",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0246bec8c5ab8df75b3ca1261e",
+    "prevRank": 25
+   },
+   {
+    "rank": 31,
+    "artist": "Murat Boz",
+    "title": "Gün Ağardı",
+    "url": "https://open.spotify.com/track/7KglDqFffEIOzF1mkx1N0o",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029dfc5ebaffb685b8492ceb13",
+    "prevRank": 33
    },
    {
     "rank": 32,
@@ -41789,15 +41789,15 @@
     "title": "Şahidim",
     "url": "https://open.spotify.com/track/3xnGK6EsiHUrDdHqjrbDC3",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023194ea4525e13b4d5cf48595",
-    "prevRank": 34
+    "prevRank": 32
    },
    {
     "rank": 33,
-    "artist": "Murat Boz",
-    "title": "Gün Ağardı",
-    "url": "https://open.spotify.com/track/7KglDqFffEIOzF1mkx1N0o",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029dfc5ebaffb685b8492ceb13",
-    "prevRank": 28
+    "artist": "Poizi",
+    "title": "Başımda Belalar",
+    "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5a68d5e1d7115826c3f2ca7",
+    "prevRank": 37
    },
    {
     "rank": 34,
@@ -41805,55 +41805,55 @@
     "title": "Oldu Olanlar - Sago K 2022 Remix",
     "url": "https://open.spotify.com/track/6uJHn8HeSrglMQSZ7stMIB",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02621fe38a73b2a45e9be957d3",
-    "prevRank": 37
+    "prevRank": 34
    },
    {
     "rank": 35,
-    "artist": "Motive",
-    "title": "Kimin Umrunda ?",
-    "url": "https://open.spotify.com/track/6lJwC00zxqw7JmNRCzURei",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b84231479d7a36da900f38f0",
-    "prevRank": 32
-   },
-   {
-    "rank": 36,
     "artist": "EFO, Gökhan Doğanay",
     "title": "BİRTANEM",
     "url": "https://open.spotify.com/track/0q9LnWZu5zaCpPYFLKvPxy",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b5d83c03f158ace7585a3676",
-    "prevRank": 39
-   },
-   {
-    "rank": 37,
-    "artist": "Poizi",
-    "title": "Başımda Belalar",
-    "url": "https://open.spotify.com/track/78wzqnO4Ixrb4o1CAd4YZN",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5a68d5e1d7115826c3f2ca7",
-    "prevRank": 38
-   },
-   {
-    "rank": 38,
-    "artist": "Ebru Gündeş",
-    "title": "Beyaz",
-    "url": "https://open.spotify.com/track/01BIEhvSOowecScRovMFll",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ba632c08e3ca8342c20017a5",
     "prevRank": 36
    },
    {
-    "rank": 39,
+    "rank": 36,
+    "artist": "Motive",
+    "title": "Kimin Umrunda ?",
+    "url": "https://open.spotify.com/track/6lJwC00zxqw7JmNRCzURei",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b84231479d7a36da900f38f0",
+    "prevRank": 35
+   },
+   {
+    "rank": 37,
     "artist": "Motive",
     "title": "Yüce Aşk",
     "url": "https://open.spotify.com/track/4nmGipl4hRBing7os8hAVM",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ce9c92c245bb70da3fe0c470",
-    "prevRank": 41
+    "prevRank": 39
+   },
+   {
+    "rank": 38,
+    "artist": "Sibel Can, Soner Sarıkabadayı",
+    "title": "Son Vapur",
+    "url": "https://open.spotify.com/track/0C0AJUOJBn5UldEXmaQldu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0214f34efa841b2fa6f477c278",
+    "prevRank": 49
+   },
+   {
+    "rank": 39,
+    "artist": "Wegh",
+    "title": "Geri Ver",
+    "url": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257a8fe9eac772817bdce0c47",
+    "prevRank": 47
    },
    {
     "rank": 40,
-    "artist": "BEGE, Nova Norda",
-    "title": "Yeniden",
-    "url": "https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213f638a673b2afedca54589f",
-    "prevRank": 29
+    "artist": "Eypio",
+    "title": "Sana Rağmen",
+    "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028950f44439d28834874e935c",
+    "prevRank": 45
    },
    {
     "rank": 41,
@@ -41861,79 +41861,79 @@
     "title": "Maraton",
     "url": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef515a24ca4190ad477b3363",
-    "prevRank": 46
+    "prevRank": 41
    },
    {
     "rank": 42,
-    "artist": "manifest",
-    "title": "Toz Pembe",
-    "url": "https://open.spotify.com/track/24CSPGkF9QB1zW07dgtZhr",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02872e8421fdd7c0e50c76060f",
-    "prevRank": 33
+    "artist": "Ebru Gündeş",
+    "title": "Beyaz",
+    "url": "https://open.spotify.com/track/01BIEhvSOowecScRovMFll",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ba632c08e3ca8342c20017a5",
+    "prevRank": 38
    },
    {
     "rank": 43,
-    "artist": "Ayna",
-    "title": "Yeniden de Sevebiliriz... Akdeniz",
-    "url": "https://open.spotify.com/track/77dvJ1W6YyXVlVPbhfNbK1",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db57e7711221ba8b100c57e6",
-    "prevRank": -1
-   },
-   {
-    "rank": 44,
     "artist": "Zeki Arkun",
     "title": "KISKANÇ",
     "url": "https://open.spotify.com/track/5s0NsfcDicif5VsZdI8lY5",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
+    "prevRank": 44
+   },
+   {
+    "rank": 44,
+    "artist": "Ayna",
+    "title": "Yeniden de Sevebiliriz... Akdeniz",
+    "url": "https://open.spotify.com/track/77dvJ1W6YyXVlVPbhfNbK1",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02db57e7711221ba8b100c57e6",
     "prevRank": 43
    },
    {
     "rank": 45,
-    "artist": "Eypio",
-    "title": "Sana Rağmen",
-    "url": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028950f44439d28834874e935c",
-    "prevRank": 48
+    "artist": "BEGE, Nova Norda",
+    "title": "Yeniden",
+    "url": "https://open.spotify.com/track/0NI41eXQT38CjXsbTvlB6z",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0213f638a673b2afedca54589f",
+    "prevRank": 40
    },
    {
     "rank": 46,
+    "artist": "manifest",
+    "title": "Toz Pembe",
+    "url": "https://open.spotify.com/track/24CSPGkF9QB1zW07dgtZhr",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02872e8421fdd7c0e50c76060f",
+    "prevRank": 42
+   },
+   {
+    "rank": 47,
     "artist": "Zeki Arkun",
     "title": "VEDA BUSESİ",
     "url": "https://open.spotify.com/track/0g5PQ6iQKufImz6HZPwEdz",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dfa3252c31d4dac7eb654ca5",
-    "prevRank": 47
-   },
-   {
-    "rank": 47,
-    "artist": "Wegh",
-    "title": "Geri Ver",
-    "url": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257a8fe9eac772817bdce0c47",
-    "prevRank": 44
+    "prevRank": 46
    },
    {
     "rank": 48,
-    "artist": "Semicenk",
-    "title": "Gözlerin Yabancı",
-    "url": "https://open.spotify.com/track/3HectfTMBv5tSPF0pBJAu1",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6ebf77400d5b04d53f4a7d0",
-    "prevRank": 50
-   },
-   {
-    "rank": 49,
-    "artist": "Sibel Can, Soner Sarıkabadayı",
-    "title": "Son Vapur",
-    "url": "https://open.spotify.com/track/0C0AJUOJBn5UldEXmaQldu",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0214f34efa841b2fa6f477c278",
+    "artist": "Motive",
+    "title": "Akila",
+    "url": "https://open.spotify.com/track/6TiCIA7EPfjSqpfRP5XKDf",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02da72e32fbd67fafdf6983379",
     "prevRank": -1
    },
    {
-    "rank": 50,
+    "rank": 49,
     "artist": "Era7capone, MODIE, KERO",
     "title": "LOCADA 4 MODEL",
     "url": "https://open.spotify.com/track/2bf5eC12DWkcA6vKBGkjB8",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d97da848ca0f94fcdc828d82",
-    "prevRank": 45
+    "prevRank": 50
+   },
+   {
+    "rank": 50,
+    "artist": "Çağla, Era7capone, Büken",
+    "title": "Elimde Duran Fotoğrafın",
+    "url": "https://open.spotify.com/track/2ueyUC8q05jd6JBuEGo7ne",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8af6945643dd8e41e447425",
+    "prevRank": -1
    }
   ],
   "frankreich": [
@@ -42007,7 +42007,7 @@
     "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
     "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5c39659ecbfe9caadcd00b5",
-    "prevRank": 11
+    "prevRank": 9
    },
    {
     "rank": 10,
@@ -42015,18 +42015,10 @@
     "title": "Nouméa",
     "url": "https://open.spotify.com/track/6bTiBd9SYQxF4MbELTekG7",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bac38bd1e9607cae4434f996",
-    "prevRank": 9
+    "prevRank": 10
    },
    {
     "rank": 11,
-    "artist": "TeddyBear",
-    "title": "Chaussures Roses",
-    "url": "https://open.spotify.com/track/2PFHIvrZjUsJ79KIOKxdXk",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e8cec4e8608137a302dbdc78",
-    "prevRank": 13
-   },
-   {
-    "rank": 12,
     "artist": "Tiakola, Theodora",
     "title": "La Nocturne",
     "url": "https://open.spotify.com/track/2fsZNGcGb7KVfcp3PlXgcD",
@@ -42034,12 +42026,20 @@
     "prevRank": 12
    },
    {
+    "rank": 12,
+    "artist": "TeddyBear",
+    "title": "Chaussures Roses",
+    "url": "https://open.spotify.com/track/2PFHIvrZjUsJ79KIOKxdXk",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e8cec4e8608137a302dbdc78",
+    "prevRank": 11
+   },
+   {
     "rank": 13,
     "artist": "Cherry Pie",
     "title": "BIR HAKEIM",
     "url": "https://open.spotify.com/track/20AoADOeIlKHKTB9BmIwez",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0ababf28958db86d2307c59",
-    "prevRank": 10
+    "prevRank": 13
    },
    {
     "rank": 14,
@@ -42055,7 +42055,7 @@
     "title": "J'assume",
     "url": "https://open.spotify.com/track/35dxj0V4UJLHh5f062fCma",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026094ca11f30e906dd53174b0",
-    "prevRank": 16
+    "prevRank": 15
    },
    {
     "rank": 16,
@@ -42063,7 +42063,7 @@
     "title": "Sexy Nana",
     "url": "https://open.spotify.com/track/6MSgVHt9pS3z20DNtBonCc",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
-    "prevRank": 15
+    "prevRank": 16
    },
    {
     "rank": 17,
@@ -42075,43 +42075,43 @@
    },
    {
     "rank": 18,
-    "artist": "SDM",
-    "title": "ÇA CHAUFFE",
-    "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454bcfab37d763eb077bf03d",
-    "prevRank": 24
-   },
-   {
-    "rank": 19,
     "artist": "disiz, Theodora",
     "title": "melodrama",
     "url": "https://open.spotify.com/track/55vPnuXfuzXNW75JpuSczF",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02690365cf88e5be15e0f91652",
-    "prevRank": 18
+    "prevRank": 19
+   },
+   {
+    "rank": 19,
+    "artist": "JKSN",
+    "title": "Spow",
+    "url": "https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d278649991f3b662a3737f00",
+    "prevRank": 28
    },
    {
     "rank": 20,
+    "artist": "SDM",
+    "title": "ÇA CHAUFFE",
+    "url": "https://open.spotify.com/track/5zj2b4dFoGXkpsxV2BkN5x",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454bcfab37d763eb077bf03d",
+    "prevRank": 18
+   },
+   {
+    "rank": 21,
+    "artist": "ESTL",
+    "title": "Te rencontrer encore",
+    "url": "https://open.spotify.com/track/5SqwlP6o9AjDRO1yNu7b09",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02923bd42b69d51dff8de8c78e",
+    "prevRank": 30
+   },
+   {
+    "rank": 22,
     "artist": "Nono La Grinta",
     "title": "LOVE YOU",
     "url": "https://open.spotify.com/track/0SYGJCm9PpTvO7g14EZQex",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023250bc8f253c45d0a96ff5b4",
-    "prevRank": 25
-   },
-   {
-    "rank": 21,
-    "artist": "Bouss",
-    "title": "Naomi Campbell",
-    "url": "https://open.spotify.com/track/1VClVW9jBWCuggaSXvakPJ",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284529020ece11541f62d3a67",
-    "prevRank": 33
-   },
-   {
-    "rank": 22,
-    "artist": "Ninho",
-    "title": "La vie qu'on mène",
-    "url": "https://open.spotify.com/track/0Jh6iWjna1wk5le0Ahn7No",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c7e885a89abd9500f39a1d0",
-    "prevRank": 23
+    "prevRank": 20
    },
    {
     "rank": 23,
@@ -42119,114 +42119,10 @@
     "title": "Roulette Russe",
     "url": "https://open.spotify.com/track/3RgVZ2FbE42vJvpXWsdHFl",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027085f93985c97f99b1134efc",
-    "prevRank": 20
+    "prevRank": 23
    },
    {
     "rank": 24,
-    "artist": "Le Crime, Gambi",
-    "title": "Amiri",
-    "url": "https://open.spotify.com/track/7GvUVtvpRmxlun1sUnAHNt",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024aaef5426cdc44542d1c8a69",
-    "prevRank": 19
-   },
-   {
-    "rank": 25,
-    "artist": "Djaksparo, Gambi",
-    "title": "Scuba",
-    "url": "https://open.spotify.com/track/3p1NIjk7tUKV57RJlMZtTT",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021bb2a56618d058302a4ee372",
-    "prevRank": 21
-   },
-   {
-    "rank": 26,
-    "artist": "Mauvais djo",
-    "title": "Wagyu",
-    "url": "https://open.spotify.com/track/1OwIgOyy1hJuQ6ZSMpg2MU",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
-    "prevRank": 22
-   },
-   {
-    "rank": 27,
-    "artist": "PLK",
-    "title": "Pocahontas",
-    "url": "https://open.spotify.com/track/6P0oYDUPYf2CNJxcokIH09",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281e87c483fb4f5448e3b5539",
-    "prevRank": 26
-   },
-   {
-    "rank": 28,
-    "artist": "JKSN",
-    "title": "Spow",
-    "url": "https://open.spotify.com/track/1ONnmvl60PYW2jyq2SD98R",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d278649991f3b662a3737f00",
-    "prevRank": 45
-   },
-   {
-    "rank": 29,
-    "artist": "Bello&Dallas",
-    "title": "Séminaire",
-    "url": "https://open.spotify.com/track/2m0OFkYLkK2SysSwje4xAd",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac496ec72329a774430963ce",
-    "prevRank": 32
-   },
-   {
-    "rank": 30,
-    "artist": "ESTL",
-    "title": "Te rencontrer encore",
-    "url": "https://open.spotify.com/track/5SqwlP6o9AjDRO1yNu7b09",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02923bd42b69d51dff8de8c78e",
-    "prevRank": 36
-   },
-   {
-    "rank": 31,
-    "artist": "Lagui",
-    "title": "Olivia Valere",
-    "url": "https://open.spotify.com/track/6UThEXDDl7N3CWeFxYTMnm",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bad6432f093635a43f4a7777",
-    "prevRank": 27
-   },
-   {
-    "rank": 32,
-    "artist": "Jamie Miller",
-    "title": "Babydoll",
-    "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
-    "prevRank": 39
-   },
-   {
-    "rank": 33,
-    "artist": "Leto",
-    "title": "Pineapple",
-    "url": "https://open.spotify.com/track/4nSweEUxbfUssea5Hj1yw4",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fad4c9ef1ddb1752d0a82ca3",
-    "prevRank": 34
-   },
-   {
-    "rank": 34,
-    "artist": "Aya Nakamura",
-    "title": "La pétasse",
-    "url": "https://open.spotify.com/track/2FGUvuu07YxBUcK4fQ0nom",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
-    "prevRank": 30
-   },
-   {
-    "rank": 35,
-    "artist": "Lagui, Freeze corleone",
-    "title": "Matcha",
-    "url": "https://open.spotify.com/track/3kCbnSnuyn0LrmyZz4QYKi",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc954775a13e5c26a58ac5e4",
-    "prevRank": 35
-   },
-   {
-    "rank": 36,
-    "artist": "Mous-K, Lagui",
-    "title": "Gandhi",
-    "url": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b644fd9dd22de0d627711c68",
-    "prevRank": 29
-   },
-   {
-    "rank": 37,
     "artist": "KAROL G, Judeline, rusowsky",
     "title": "BbY WOW",
     "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
@@ -42234,36 +42130,140 @@
     "prevRank": 37
    },
    {
-    "rank": 38,
+    "rank": 25,
+    "artist": "Mauvais djo",
+    "title": "Wagyu",
+    "url": "https://open.spotify.com/track/1OwIgOyy1hJuQ6ZSMpg2MU",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021d33718d1150939186d262d8",
+    "prevRank": 26
+   },
+   {
+    "rank": 26,
+    "artist": "Aya Nakamura",
+    "title": "La pétasse",
+    "url": "https://open.spotify.com/track/2FGUvuu07YxBUcK4fQ0nom",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
+    "prevRank": 34
+   },
+   {
+    "rank": 27,
+    "artist": "Ninho",
+    "title": "La vie qu'on mène",
+    "url": "https://open.spotify.com/track/0Jh6iWjna1wk5le0Ahn7No",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c7e885a89abd9500f39a1d0",
+    "prevRank": 22
+   },
+   {
+    "rank": 28,
+    "artist": "PLK",
+    "title": "Pocahontas",
+    "url": "https://open.spotify.com/track/6P0oYDUPYf2CNJxcokIH09",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0281e87c483fb4f5448e3b5539",
+    "prevRank": 27
+   },
+   {
+    "rank": 29,
+    "artist": "Le Crime, Gambi",
+    "title": "Amiri",
+    "url": "https://open.spotify.com/track/7GvUVtvpRmxlun1sUnAHNt",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024aaef5426cdc44542d1c8a69",
+    "prevRank": 24
+   },
+   {
+    "rank": 30,
+    "artist": "Mous-K, Lagui",
+    "title": "Gandhi",
+    "url": "https://open.spotify.com/track/4ApPNtwTmw8FKyUGaWXZKi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b644fd9dd22de0d627711c68",
+    "prevRank": 36
+   },
+   {
+    "rank": 31,
+    "artist": "Leto",
+    "title": "Pineapple",
+    "url": "https://open.spotify.com/track/4nSweEUxbfUssea5Hj1yw4",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fad4c9ef1ddb1752d0a82ca3",
+    "prevRank": 33
+   },
+   {
+    "rank": 32,
+    "artist": "Jamie Miller",
+    "title": "Babydoll",
+    "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
+    "prevRank": 32
+   },
+   {
+    "rank": 33,
+    "artist": "Djaksparo, Gambi",
+    "title": "Scuba",
+    "url": "https://open.spotify.com/track/3p1NIjk7tUKV57RJlMZtTT",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021bb2a56618d058302a4ee372",
+    "prevRank": 25
+   },
+   {
+    "rank": 34,
     "artist": "Damso",
     "title": "Ε. Signaler",
     "url": "https://open.spotify.com/track/0z0izoGFPCoPJKFi41azyb",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8ab9910c70f649f1498ff61",
-    "prevRank": 31
+    "prevRank": 38
    },
    {
-    "rank": 39,
-    "artist": "Werenoi",
-    "title": "Chemin d'or",
-    "url": "https://open.spotify.com/track/5kfAx6phDHPpz5g8IAPyc2",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454178915a2bb0bb78cfebaf",
-    "prevRank": 46
-   },
-   {
-    "rank": 40,
+    "rank": 35,
     "artist": "Bramsito, Niska",
     "title": "Criminel",
     "url": "https://open.spotify.com/track/6JAezQjLfd5CopZ5klhzHu",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027930486e26f6564be75ac84f",
-    "prevRank": 42
+    "prevRank": 40
    },
    {
-    "rank": 41,
+    "rank": 36,
+    "artist": "Bouss",
+    "title": "Naomi Campbell",
+    "url": "https://open.spotify.com/track/1VClVW9jBWCuggaSXvakPJ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284529020ece11541f62d3a67",
+    "prevRank": 21
+   },
+   {
+    "rank": 37,
+    "artist": "Lagui, Freeze corleone",
+    "title": "Matcha",
+    "url": "https://open.spotify.com/track/3kCbnSnuyn0LrmyZz4QYKi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bc954775a13e5c26a58ac5e4",
+    "prevRank": 35
+   },
+   {
+    "rank": 38,
+    "artist": "Bello&Dallas",
+    "title": "Séminaire",
+    "url": "https://open.spotify.com/track/2m0OFkYLkK2SysSwje4xAd",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ac496ec72329a774430963ce",
+    "prevRank": 29
+   },
+   {
+    "rank": 39,
+    "artist": "Lagui",
+    "title": "Olivia Valere",
+    "url": "https://open.spotify.com/track/6UThEXDDl7N3CWeFxYTMnm",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bad6432f093635a43f4a7777",
+    "prevRank": 31
+   },
+   {
+    "rank": 40,
     "artist": "Nono La Grinta",
     "title": "Paris",
     "url": "https://open.spotify.com/track/3kql0qldZ3x5qUxwmUgYGa",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d51502fea36c21429432c88c",
-    "prevRank": 28
+    "prevRank": 41
+   },
+   {
+    "rank": 41,
+    "artist": "Werenoi",
+    "title": "Chemin d'or",
+    "url": "https://open.spotify.com/track/5kfAx6phDHPpz5g8IAPyc2",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02454178915a2bb0bb78cfebaf",
+    "prevRank": 39
    },
    {
     "rank": 42,
@@ -42271,71 +42271,71 @@
     "title": "VIVE LA MONNAIE",
     "url": "https://open.spotify.com/track/1wNmBZcYBdIf3Dp6P96Vn8",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025213f3f1cfd85a16eddcb720",
-    "prevRank": 40
+    "prevRank": 42
    },
    {
     "rank": 43,
-    "artist": "Niska, litleboy lsbeats767, Miimii KDS",
-    "title": "Allo Doudou",
-    "url": "https://open.spotify.com/track/7ifMy6is2OsYKY21l12BKk",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b5daeb86002d99981b6806c7",
-    "prevRank": 38
-   },
-   {
-    "rank": 44,
-    "artist": "Werenoi, SDM, Vacra",
-    "title": "Jalouse",
-    "url": "https://open.spotify.com/track/5M6bU1A2VHwWoKmHiYjrdU",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f4aec0b976368624d9281ace",
-    "prevRank": -1
-   },
-   {
-    "rank": 45,
     "artist": "SDM",
     "title": "CARTIER SANTOS",
     "url": "https://open.spotify.com/track/1Mzg6bu3hkCwJKEf7v49MN",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0270f8508745ea2e7fff2f510f",
-    "prevRank": 49
+    "prevRank": 45
    },
    {
-    "rank": 46,
-    "artist": "La Rvfleuze, COLORS",
-    "title": "Argent Sale - A COLORS SHOW",
-    "url": "https://open.spotify.com/track/0UbEeYuehzUktmPlhMtfA8",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e18339fa86707ccf2cd59eab",
-    "prevRank": 47
+    "rank": 44,
+    "artist": "Niska, litleboy lsbeats767, Miimii KDS",
+    "title": "Allo Doudou",
+    "url": "https://open.spotify.com/track/7ifMy6is2OsYKY21l12BKk",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b5daeb86002d99981b6806c7",
+    "prevRank": 43
    },
    {
-    "rank": 47,
+    "rank": 45,
     "artist": "Adèle Castillon",
     "title": "Été avec toi",
     "url": "https://open.spotify.com/track/0I6ak8nLMqI4k233VOBVCd",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029e05ef9292400bcdf98d1de2",
-    "prevRank": 44
+    "prevRank": 47
+   },
+   {
+    "rank": 46,
+    "artist": "Temper City",
+    "title": "Self Aware",
+    "url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6c26d2ae723f7ab553d64cc",
+    "prevRank": -1
+   },
+   {
+    "rank": 47,
+    "artist": "La Rvfleuze, COLORS",
+    "title": "Argent Sale - A COLORS SHOW",
+    "url": "https://open.spotify.com/track/0UbEeYuehzUktmPlhMtfA8",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e18339fa86707ccf2cd59eab",
+    "prevRank": 46
    },
    {
     "rank": 48,
-    "artist": "Ninho",
-    "title": "Dis-moi que tu m'aimes",
-    "url": "https://open.spotify.com/track/0u6HzAVFUBiKslzPF9G9vd",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02775d5bf4358f40d20471fafe",
-    "prevRank": -1
-   },
-   {
-    "rank": 49,
-    "artist": "Lagui, Gazo",
-    "title": "La donneuse",
-    "url": "https://open.spotify.com/track/2hocDO698zG9XvNBlAYiqs",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bad6432f093635a43f4a7777",
-    "prevRank": -1
-   },
-   {
-    "rank": 50,
     "artist": "Timal",
     "title": "Sicario",
     "url": "https://open.spotify.com/track/7CQW2QMr6WGaksSqn5Y4Lf",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d5b13db07b016b05c5db198",
-    "prevRank": 43
+    "prevRank": 50
+   },
+   {
+    "rank": 49,
+    "artist": "Tate McRae",
+    "title": "Housewife",
+    "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d3185e46b03c243f60ce53",
+    "prevRank": -1
+   },
+   {
+    "rank": 50,
+    "artist": "Ashe",
+    "title": "Stop The Wedding!",
+    "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
+    "prevRank": -1
    }
   ],
   "spanien": [
@@ -42373,11 +42373,11 @@
    },
    {
     "rank": 5,
-    "artist": "Gonzy, Sech",
-    "title": "CONQUISTADOR",
-    "url": "https://open.spotify.com/track/0hdRWFJXgO7Kul4UjycbHe",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02232f6990c75125ec984e95d3",
-    "prevRank": 6
+    "artist": "Clarent, Quevedo",
+    "title": "Jukiar",
+    "url": "https://open.spotify.com/track/1nnh1lotoDxDMcIgiyB1zi",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c930732daf64ea336e5ff9c",
+    "prevRank": 7
    },
    {
     "rank": 6,
@@ -42385,55 +42385,55 @@
     "title": "YES",
     "url": "https://open.spotify.com/track/1W64BKmImb9ANaVl10mhcD",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
-    "prevRank": 7
+    "prevRank": 6
    },
    {
     "rank": 7,
-    "artist": "Clarent, Quevedo",
-    "title": "Jukiar",
-    "url": "https://open.spotify.com/track/1nnh1lotoDxDMcIgiyB1zi",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c930732daf64ea336e5ff9c",
-    "prevRank": 5
-   },
-   {
-    "rank": 8,
-    "artist": "SHARAPOVA, ENYGMA",
-    "title": "TRAMBOLIKEO",
-    "url": "https://open.spotify.com/track/2lJ98b0Cm4KqveFYeYhw8b",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021350056488efa231b7c19473",
-    "prevRank": 10
-   },
-   {
-    "rank": 9,
     "artist": "Kristina, Quevedo, Came Beats",
     "title": "SOY MEJOR 2.0",
     "url": "https://open.spotify.com/track/0rBmgEXrNfd0Qa9xEDvn6X",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022519de82996f5779dedd8c45",
-    "prevRank": 11
-   },
-   {
-    "rank": 10,
-    "artist": "Lucho RK",
-    "title": "RIGHT NOW",
-    "url": "https://open.spotify.com/track/5DQlWplGHmjCRPZtZyet4i",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
     "prevRank": 9
    },
    {
-    "rank": 11,
+    "rank": 8,
+    "artist": "Gonzy, Sech",
+    "title": "CONQUISTADOR",
+    "url": "https://open.spotify.com/track/0hdRWFJXgO7Kul4UjycbHe",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02232f6990c75125ec984e95d3",
+    "prevRank": 5
+   },
+   {
+    "rank": 9,
+    "artist": "SHARAPOVA, ENYGMA",
+    "title": "TRAMBOLIKEO",
+    "url": "https://open.spotify.com/track/2lJ98b0Cm4KqveFYeYhw8b",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021350056488efa231b7c19473",
+    "prevRank": 8
+   },
+   {
+    "rank": 10,
     "artist": "KAROL G, Judeline, rusowsky",
     "title": "BbY WOW",
     "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-    "prevRank": 8
+    "prevRank": 11
+   },
+   {
+    "rank": 11,
+    "artist": "Lucho RK",
+    "title": "RIGHT NOW",
+    "url": "https://open.spotify.com/track/5DQlWplGHmjCRPZtZyet4i",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 10
    },
    {
     "rank": 12,
-    "artist": "Jay Wheeler, Omar Courtz",
-    "title": "De Lejitos - Remix",
-    "url": "https://open.spotify.com/track/5dgREmLlxVJn6h8U0CofEo",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c132fb4ba462a3859c4f2ff3",
-    "prevRank": 13
+    "artist": "Hey Kid",
+    "title": "saber de ti",
+    "url": "https://open.spotify.com/track/5QSLOVn7evWfLc11BrLTCu",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd513cf73b6de408294673ef",
+    "prevRank": 14
    },
    {
     "rank": 13,
@@ -42441,15 +42441,15 @@
     "title": "Las mas bonitas son p#tas",
     "url": "https://open.spotify.com/track/03mxohHsDtJf7B95DK7gvg",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-    "prevRank": 12
+    "prevRank": 13
    },
    {
     "rank": 14,
-    "artist": "Hey Kid",
-    "title": "saber de ti",
-    "url": "https://open.spotify.com/track/5QSLOVn7evWfLc11BrLTCu",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cd513cf73b6de408294673ef",
-    "prevRank": 17
+    "artist": "Jay Wheeler, Omar Courtz",
+    "title": "De Lejitos - Remix",
+    "url": "https://open.spotify.com/track/5dgREmLlxVJn6h8U0CofEo",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c132fb4ba462a3859c4f2ff3",
+    "prevRank": 12
    },
    {
     "rank": 15,
@@ -42462,37 +42462,45 @@
    {
     "rank": 16,
     "artist": "Lucho RK",
-    "title": "AIRE",
-    "url": "https://open.spotify.com/track/4FNsQDspil49kbpjvI7G3Y",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "title": "SUMISA",
+    "url": "https://open.spotify.com/track/0eGMdy3PE9JcMTFGarNWS3",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
     "prevRank": 19
    },
    {
     "rank": 17,
-    "artist": "mvrk, Quevedo",
-    "title": "Otro Hotel",
-    "url": "https://open.spotify.com/track/6x5guVR2PVKqBtpeftrslI",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
-    "prevRank": 14
+    "artist": "ROA, Anuel AA",
+    "title": "VAMO A VEL",
+    "url": "https://open.spotify.com/track/10NP7LyY0Hs7p6xqAckosJ",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b07de57a12f32ad7493ab300",
+    "prevRank": 21
    },
    {
     "rank": 18,
+    "artist": "Lucho RK",
+    "title": "AIRE",
+    "url": "https://open.spotify.com/track/4FNsQDspil49kbpjvI7G3Y",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
+    "prevRank": 16
+   },
+   {
+    "rank": 19,
     "artist": "Quevedo, Nueva Línea",
     "title": "AL GOLPITO",
     "url": "https://open.spotify.com/track/6LD1tYOKReFqZh5ZdCdxIz",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027b84b5d956376cb8e55425f5",
-    "prevRank": 21
-   },
-   {
-    "rank": 19,
-    "artist": "Lucho RK",
-    "title": "SUMISA",
-    "url": "https://open.spotify.com/track/0eGMdy3PE9JcMTFGarNWS3",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
-    "prevRank": 16
+    "prevRank": 18
    },
    {
     "rank": 20,
+    "artist": "mvrk, Quevedo",
+    "title": "Otro Hotel",
+    "url": "https://open.spotify.com/track/6x5guVR2PVKqBtpeftrslI",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
+    "prevRank": 17
+   },
+   {
+    "rank": 21,
     "artist": "Anuel AA",
     "title": "Vuelve",
     "url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
@@ -42500,15 +42508,15 @@
     "prevRank": 20
    },
    {
-    "rank": 21,
-    "artist": "ROA, Anuel AA",
-    "title": "VAMO A VEL",
-    "url": "https://open.spotify.com/track/10NP7LyY0Hs7p6xqAckosJ",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b07de57a12f32ad7493ab300",
-    "prevRank": 18
+    "rank": 22,
+    "artist": "Anuel AA, Ovy On The Drums",
+    "title": "Neblina",
+    "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 24
    },
    {
-    "rank": 22,
+    "rank": 23,
     "artist": "Lucho RK",
     "title": "SORDO DE UN PIE - interludio",
     "url": "https://open.spotify.com/track/484KFKs3HA4EBKZKXR1p9X",
@@ -42516,47 +42524,31 @@
     "prevRank": 22
    },
    {
-    "rank": 23,
+    "rank": 24,
     "artist": "Ozuna, De La Rose",
     "title": "Malas Ideas",
     "url": "https://open.spotify.com/track/5CeDoSrPFGkXnShucHydZv",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026dbcd18ee367f7a4603cb9ba",
-    "prevRank": 27
-   },
-   {
-    "rank": 24,
-    "artist": "Anuel AA, Ovy On The Drums",
-    "title": "Neblina",
-    "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-    "prevRank": 25
+    "prevRank": 23
    },
    {
     "rank": 25,
-    "artist": "La Pantera, Quevedo",
-    "title": "DOGGY",
-    "url": "https://open.spotify.com/track/5IH0WQO6rQyKaq9s7sKBQD",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255ddb2191873b9177e271492",
-    "prevRank": 24
-   },
-   {
-    "rank": 26,
-    "artist": "Kybba, Ryan Castro, Bad Gyal, Topboy TGR",
-    "title": "Se Le Ve",
-    "url": "https://open.spotify.com/track/0ExNALbmBpY7IAZ2dzupnv",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228f1339fc31bdba46751678d",
-    "prevRank": 29
-   },
-   {
-    "rank": 27,
     "artist": "Lucho RK",
     "title": "CONTIGO",
     "url": "https://open.spotify.com/track/4YfiXtaSvZsRKwHwdI0qcL",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
-    "prevRank": 23
+    "prevRank": 27
    },
    {
-    "rank": 28,
+    "rank": 26,
+    "artist": "La Pantera, Quevedo",
+    "title": "DOGGY",
+    "url": "https://open.spotify.com/track/5IH0WQO6rQyKaq9s7sKBQD",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255ddb2191873b9177e271492",
+    "prevRank": 25
+   },
+   {
+    "rank": 27,
     "artist": "Anuel AA, Blessd, Wisin",
     "title": "Instagram",
     "url": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
@@ -42564,15 +42556,47 @@
     "prevRank": 28
    },
    {
+    "rank": 28,
+    "artist": "Kybba, Ryan Castro, Bad Gyal, Topboy TGR",
+    "title": "Se Le Ve",
+    "url": "https://open.spotify.com/track/0ExNALbmBpY7IAZ2dzupnv",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228f1339fc31bdba46751678d",
+    "prevRank": 26
+   },
+   {
     "rank": 29,
     "artist": "Ya Ice Dilan, Rey Tony, Helabusador, JipMusic Global, Dj Honda",
     "title": "Dichavate",
     "url": "https://open.spotify.com/track/6Ab2trdJulkRRhaJ9zVGQa",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b27ddff7799d494c71b6b308",
-    "prevRank": 33
+    "prevRank": 29
    },
    {
     "rank": 30,
+    "artist": "Lucho RK, La Pantera",
+    "title": "TOCATE SOLA",
+    "url": "https://open.spotify.com/track/1ouj0AkMXny8V1su2tuoci",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dde3d16b29b14773781a0931",
+    "prevRank": 31
+   },
+   {
+    "rank": 31,
+    "artist": "Aitana",
+    "title": "SUPERESTRELLA",
+    "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e9c382b5b9b3221428da47c2",
+    "prevRank": 35
+   },
+   {
+    "rank": 32,
+    "artist": "Anuel AA, Haze",
+    "title": "Amanece",
+    "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+    "prevRank": 33
+   },
+   {
+    "rank": 33,
     "artist": "Køddy G, THE FAVORITES, Fharid On the Beat",
     "title": "Peli De Terror",
     "url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf",
@@ -42580,15 +42604,15 @@
     "prevRank": 30
    },
    {
-    "rank": 31,
-    "artist": "Lucho RK, La Pantera",
-    "title": "TOCATE SOLA",
-    "url": "https://open.spotify.com/track/1ouj0AkMXny8V1su2tuoci",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dde3d16b29b14773781a0931",
+    "rank": 34,
+    "artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
+    "title": "Cuando No Era Cantante RMX - Remix",
+    "url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
     "prevRank": 34
    },
    {
-    "rank": 32,
+    "rank": 35,
     "artist": "Hades66",
     "title": "LNMLDM",
     "url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
@@ -42596,36 +42620,12 @@
     "prevRank": 32
    },
    {
-    "rank": 33,
-    "artist": "Anuel AA, Haze",
-    "title": "Amanece",
-    "url": "https://open.spotify.com/track/3fV4G0Ane0m5VEBu75OrOK",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-    "prevRank": 31
-   },
-   {
-    "rank": 34,
-    "artist": "El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
-    "title": "Cuando No Era Cantante RMX - Remix",
-    "url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
-    "prevRank": 35
-   },
-   {
-    "rank": 35,
-    "artist": "Aitana",
-    "title": "SUPERESTRELLA",
-    "url": "https://open.spotify.com/track/6hpuesKPNa3WhV48O7Fa47",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e9c382b5b9b3221428da47c2",
-    "prevRank": 26
-   },
-   {
     "rank": 36,
     "artist": "Judeline",
     "title": "La Falda",
     "url": "https://open.spotify.com/track/3RskBcs0Iu92bHl4KmRryd",
     "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022519eb3d852c50b8a7891b92",
-    "prevRank": 37
+    "prevRank": 36
    },
    {
     "rank": 37,
@@ -42633,7 +42633,7 @@
     "title": "carita linda ;)",
     "url": "https://open.spotify.com/track/3zbvljUN8GNsqgDWVXUpas",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c98326c2f17d336abc69da",
-    "prevRank": 38
+    "prevRank": 37
    },
    {
     "rank": 38,
@@ -42641,26 +42641,18 @@
     "title": "Dame Hombro",
     "url": "https://open.spotify.com/track/1FXksRH3lFxHPlBauolc3C",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025e0543ee544108c29141901d",
-    "prevRank": 36
+    "prevRank": 38
    },
    {
     "rank": 39,
-    "artist": "La Pantera",
-    "title": "Quiero más",
-    "url": "https://open.spotify.com/track/0P95y11fiaArEEDcT995WF",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca4982d10588f35750f07a7d",
-    "prevRank": 40
-   },
-   {
-    "rank": 40,
     "artist": "Ñengo Flow",
     "title": "Baby Lover",
     "url": "https://open.spotify.com/track/3kWMm2iFysQf0j1857c1vk",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028027684a0bac31a4e2b5f6f3",
-    "prevRank": 42
+    "prevRank": 40
    },
    {
-    "rank": 41,
+    "rank": 40,
     "artist": "Clarent, Omar Courtz",
     "title": "Ojos Brujos",
     "url": "https://open.spotify.com/track/4tAwuKIsQeflnb51Er77cU",
@@ -42668,12 +42660,20 @@
     "prevRank": 41
    },
    {
-    "rank": 42,
-    "artist": "Alleh",
-    "title": "MUY RÁPIDO",
-    "url": "https://open.spotify.com/track/2HoMYpIdOfnnYZp7TbDKM7",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c98326c2f17d336abc69da",
+    "rank": 41,
+    "artist": "La Pantera",
+    "title": "Quiero más",
+    "url": "https://open.spotify.com/track/0P95y11fiaArEEDcT995WF",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ca4982d10588f35750f07a7d",
     "prevRank": 39
+   },
+   {
+    "rank": 42,
+    "artist": "Romeo Santos, Prince Royce",
+    "title": "Dardos",
+    "url": "https://open.spotify.com/track/5SudOD9R1Of6CsJVWZy6CQ",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0291750ed467a5ecc14beaa03f",
+    "prevRank": 45
    },
    {
     "rank": 43,
@@ -42685,22 +42685,30 @@
    },
    {
     "rank": 44,
-    "artist": "W Sound, Hades66, Ovy On The Drums",
-    "title": "Happy Monday - W Sound 10",
-    "url": "https://open.spotify.com/track/3IOUSbYmye1CFqdUjXYLFF",
-    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0205894745af220bbb3eef9272",
-    "prevRank": 45
+    "artist": "Alleh",
+    "title": "MUY RÁPIDO",
+    "url": "https://open.spotify.com/track/2HoMYpIdOfnnYZp7TbDKM7",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c98326c2f17d336abc69da",
+    "prevRank": 42
    },
    {
     "rank": 45,
-    "artist": "Romeo Santos, Prince Royce",
-    "title": "Dardos",
-    "url": "https://open.spotify.com/track/5SudOD9R1Of6CsJVWZy6CQ",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0291750ed467a5ecc14beaa03f",
+    "artist": "Danny Ocean",
+    "title": "Me Rehúso",
+    "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8243a13e6f41310a5fa7b96",
     "prevRank": 47
    },
    {
     "rank": 46,
+    "artist": "W Sound, Hades66, Ovy On The Drums",
+    "title": "Happy Monday - W Sound 10",
+    "url": "https://open.spotify.com/track/3IOUSbYmye1CFqdUjXYLFF",
+    "coverUrl": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0205894745af220bbb3eef9272",
+    "prevRank": 44
+   },
+   {
+    "rank": 47,
     "artist": "Anuel AA, Cosculluela, Chris Jedi",
     "title": "Los Diablos",
     "url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
@@ -42708,36 +42716,28 @@
     "prevRank": 46
    },
    {
-    "rank": 47,
-    "artist": "Danny Ocean",
-    "title": "Me Rehúso",
-    "url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d8243a13e6f41310a5fa7b96",
-    "prevRank": 48
+    "rank": 48,
+    "artist": "La La Love You, Axolotes Mexicanos",
+    "title": "El Fin del Mundo",
+    "url": "https://open.spotify.com/track/6XXQA6e8qXPJ1sZtRxvbws",
+    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b4f15da533537034a532591",
+    "prevRank": -1
    },
    {
-    "rank": 48,
+    "rank": 49,
     "artist": "La Pantera, Lucho RK, Pana YMB",
     "title": "PINKY PROMISE 2",
     "url": "https://open.spotify.com/track/6hFzA2zbArwtGpmTQEsxnn",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029882894bb44d88b498812655",
-    "prevRank": 49
+    "prevRank": 48
    },
    {
-    "rank": 49,
+    "rank": 50,
     "artist": "Conep",
     "title": "After",
     "url": "https://open.spotify.com/track/6xNVBgIRbb9cHKR1ipzIfm",
     "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fc4c6fd337d7bb4ee4602f0d",
-    "prevRank": 50
-   },
-   {
-    "rank": 50,
-    "artist": "Clarent",
-    "title": "Lágrimas De Alegría",
-    "url": "https://open.spotify.com/track/3nhB5nz4O63ohFO000UAvm",
-    "coverUrl": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c930732daf64ea336e5ff9c",
-    "prevRank": -1
+    "prevRank": 49
    }
   ],
   "uk": [
